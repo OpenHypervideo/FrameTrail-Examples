@@ -239,18 +239,30 @@
 
 /* ---------- Player chrome ---------- */
 
-/* The start button: in the dark blue, as everything that can be clicked, and sized with the window. It sits at the centre of the stage; the cover frame of film 1 is composed around it. */
+/* The start button: in the dark blue, as everything that can be clicked, and sized with the window: a disc in a thin light ring, with the play triangle in the light colour. It sits at the centre of the stage; the cover frame of film 1 is composed around it. */
 .hypervideoContainer .videoContainer .videoStartOverlay .playButtonBig {
     --play-button-size: clamp(44px, 7vw, 104px);
-    background-color: var(--xp-on-action);
-    box-shadow: 0 10px 26px rgba(47, 50, 58, .3);
+    background-color: var(--xp-action);
+    box-shadow: inset 0 0 0 calc(var(--play-button-size) * 0.04) var(--xp-on-action), 0 10px 26px rgba(47, 50, 58, .3);
 }
 
-/* The icon is a disc with the triangle cut out of it: the disc takes the dark blue, and the button's own colour shows through as the triangle. */
+/* The triangle is named here (the controls' glyph), so the button looks the same whichever icon FrameTrail puts there itself. */
 .hypervideoContainer .videoContainer .videoStartOverlay .playButtonBig [class^="icon-"]::before {
-    color: var(--xp-action);
-    font-size: calc(var(--play-button-size) * 1.075);
+    content: "\e8a7";
+    display: block;
+    width: 1em;
+    margin: 0;
+    line-height: 1em;
+    translate: 0.06em 0;
+    color: var(--xp-on-action);
+    font-size: calc(var(--play-button-size) * 0.8);
+    text-shadow: none;
     opacity: 1;
+}
+
+/* The cover frame is composed around the button, which has a disc of its own: no tint over the picture before the first play. */
+.hypervideoContainer .videoContainer .hypervideo::after {
+    display: none;
 }
 
 .mainContainer:not(.editActive) .playerContainer .controls :is(.sharingWidget, .annotationSearchButton) {
