@@ -8,7 +8,7 @@
     "userNeedsConfirmation": true,
     "alwaysForceLogin": false,
     "allowUploads": true,
-    "theme": "carbon",
+    "theme": "radar",
     "videoFit": "contain",
     "defaultLanguage": "en",
     "overviewTitle": "Tracking the Ghost Fleet"
