@@ -10,6 +10,6 @@
     "allowUploads": true,
     "theme": "white",
     "videoFit": "contain",
-    "defaultLanguage": "de",
+    "defaultLanguage": "en",
     "overviewMode": "grid"
 }
