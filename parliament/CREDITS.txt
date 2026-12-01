@@ -1,0 +1,44 @@
+Parliament
+==========
+
+Open Parliament TV's player of one speech, rebuilt in FrameTrail: Jan Korte (DIE LINKE) in the Deutscher Bundestag,
+27 January 2021, 19th electoral period, session 205, additional item 1 ("Aktuelle Stunde - Maßnahmen zur Bewältigung
+der COVID-19-Pandemie"). The original: https://de.openparliament.tv/media/DE-0190205029
+
+Video
+    Deutscher Bundestag. Used under the Bundestag's terms of use for its audio and video material
+    (https://www.bundestag.de/nutzungsbedingungen): free for parliamentary reporting and for educational and cultural
+    purposes, not for commercial advertising; passed on with a reference to these terms. Source: http://dbtg.tv/fvid/7498557
+    Encoded again for this example (960 × 540, smaller file); the picture is otherwise unchanged.
+
+Transcript (Protokoll)
+    The plenary protocol of the Deutscher Bundestag (public domain), aligned to the video by Open Parliament TV:
+    https://www.bundestag.de/resource/blob/819494/7e940d1e7c88fd8753c987d13f5ce6ca/19205-data.xml
+
+Data, entities and the markup of the panes and cards
+    Open Parliament TV (https://openparliament.tv), its data under the ODC Open Database License (ODbL) v1.0
+    (https://opendatacommons.org/licenses/odbl/1-0/). Links in the panes and cards lead to Open Parliament TV.
+
+Texts in the entity cards
+    The abstracts are from the German Wikipedia (CC BY-SA 4.0), as Open Parliament TV shows them; each entity's article
+    is linked from its page on Open Parliament TV.
+
+Pictures (as Open Parliament TV credits them; the resource entries carry the same)
+    Jan Korte                Jannis Hutt, CC BY 4.0
+    Dagmar Ziegler           Foto-AG Gymnasium Melle, CC BY-SA
+    Michael Theurer          SKhaksari, CC BY-SA 4.0
+    Tino Sorge               Steffen Prößdorf, CC BY-SA 4.0
+    Armin-Paulus Hampel      blu-news.org, CC BY-SA 2.0
+    Karin Maag               Andreas Krüger, CC BY-SA 3.0 DE
+    Kordula Schulz-Asche     Steffen Prößdorf, CC BY-SA 4.0
+    Thorsten Frei            Foto-AG Gymnasium Melle, CC BY-SA
+    Andreas Scheuer          Foto-AG Gymnasium Melle, CC BY-SA
+    EU                       S. Solberg J., Kolja21, CC BY-SA 3.0
+    Berliner Zeitung         Jeromi Mikhael, public domain
+    Atemschutzmaske          Sgt. John Healy, public domain
+    CDU/CSU, FDP, DIE LINKE, SPD, AfD
+                             the parliamentary groups' logos, public domain (text logos)
+    BMBF                     Bundesministerium für Forschung, Technologie und Raumfahrt, public domain (German coat of arms)
+
+Font
+    Open Sans, The Open Sans Project Authors, SIL Open Font License 1.1 (_data/fonts/OFL.txt).

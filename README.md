@@ -8,6 +8,7 @@ Demos and Examples of FrameTrail Projects
 
 ### Projects
 
+- [Parliament (2026)](https://openhypervideo.github.io/FrameTrail-Examples/parliament/)
 - [Follow the Molecule (2026)](https://openhypervideo.github.io/FrameTrail-Examples/follow-the-molecule/)
 - [Explore the Picture (2026)](https://openhypervideo.github.io/FrameTrail-Examples/explore-the-picture/)
 - [The Weather, in Objects (2026)](https://openhypervideo.github.io/FrameTrail-Examples/weather-in-objects/)

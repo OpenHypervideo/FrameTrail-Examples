@@ -1,0 +1,50 @@
+{
+    "person": {
+        "label": "Person",
+        "description": "Eine Person, die in der Rede vorkommt."
+    },
+    "memberOfParliament": {
+        "label": "Abgeordnete:r",
+        "description": "Mitglied des Bundestages."
+    },
+    "organisation": {
+        "label": "Organisation",
+        "description": "Eine Organisation, die in der Rede vorkommt."
+    },
+    "faction": {
+        "label": "Fraktion",
+        "description": "Eine Fraktion des Bundestages."
+    },
+    "government": {
+        "label": "Regierung",
+        "description": "Eine Stelle der Regierung."
+    },
+    "ngo": {
+        "label": "NGO",
+        "description": "Eine Nichtregierungsorganisation."
+    },
+    "company": {
+        "label": "Unternehmen",
+        "description": "Ein Unternehmen."
+    },
+    "otherOrganisation": {
+        "label": "Andere Organisation",
+        "description": "Eine andere Organisation."
+    },
+    "document": {
+        "label": "Dokument",
+        "description": "Ein Dokument, das in der Rede vorkommt."
+    },
+    "legalDocument": {
+        "label": "Gesetz",
+        "description": "Ein Gesetz oder eine Verordnung."
+    },
+    "term": {
+        "label": "Begriff",
+        "description": "Ein Begriff, der in der Rede vorkommt."
+    },
+    "otherTerm": {
+        "label": "Anderer Begriff",
+        "description": "Ein anderer Begriff."
+    }
+}

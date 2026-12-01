@@ -1,0 +1,699 @@
+/* Open Parliament TV's player, rebuilt: what the theme (white) and the view settings do not cover.
+   Colours come from the theme's variables, so the same rules give OPTV's dark mode with the theme graphite; the fixed
+   ones are OPTV's own (party colours, the yellow of a selection, the light ground behind logos).
+   It styles FrameTrail's internal class names (.layoutArea, .collectionElement, .resourceThumb, .customhtmlContainer,
+   .overlayElement): check it after every version upgrade. */
+
+/* ── Open Sans, as on Open Parliament TV (OFL, fonts/OFL.txt) ── */
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('fonts/open-sans-latin-300-normal.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('fonts/open-sans-latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('fonts/open-sans-latin-600-normal.woff2') format('woff2');
+    font-weight: 500 600;
+    font-style: normal;
+}
+
+.frametrail-body,
+.frametrail-body button,
+.frametrail-body input[type="text"] {
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+/* OPTV's lines (#dfdfdf light, #676970 dark) are its text colour at a fifth over the ground. Declared where the theme's
+   colours are, not on .frametrail-body (a custom property is worked out where it is declared). */
+.layoutArea, .layoutAreaDetails, .overlayContainer {
+    --optv-border: color-mix(in srgb, var(--primary-fg-color) 18%, var(--primary-bg-color));
+}
+
+/* ── Sizes ── */
+
+/* the row above the player: tabs and title */
+.layoutArea.areaTopContainer[data-view-type="CustomHTML"] {
+    --view-size: 90px;
+}
+
+/* the panes: 50 %, 500px in a player 992px wide or more, 600px from 1200px (OPTV's breakpoints, on the player's width) */
+.layoutArea.areaLeftContainer[data-view-type="CustomHTML"][data-size="large"] {
+    --view-size: 50cqw;
+}
+
+@container ft-root (min-width: 992px) {
+    .layoutArea.areaLeftContainer[data-view-type="CustomHTML"][data-size="large"] {
+        --view-size: 500px;
+    }
+}
+
+@container ft-root (min-width: 1200px) {
+    .layoutArea.areaLeftContainer[data-view-type="CustomHTML"][data-size="large"] {
+        --view-size: 600px;
+    }
+}
+
+/* the strip of entities: circles of 44px */
+.layoutArea.areaBottomContainer[data-view-type="TimedContent"][data-size="small"] {
+    --view-size: 52px;
+}
+
+/* ── The row above the player: OPTV's tabs on the left, the speech's title on the right ── */
+
+/* (a strip's contents are as wide as what they hold, so that they scroll: this row is as wide as the player) */
+.layoutArea[data-area="areaTop"] .contentViewContainer.optvTop .contentViewContents {
+    width: 100%;
+}
+
+.contentViewContainer.optvTop .customhtmlContainer {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    padding: 10px 15px 0 15px;
+    height: 100%;
+    overflow: hidden;
+}
+
+.optvTop .optvRow {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 15px;
+    height: 100%;
+    line-height: 26px;
+}
+
+.optvTop .playerTitle {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 70px;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    border: 1px solid var(--optv-border);
+    background: var(--secondary-bg-color);
+    overflow: hidden;
+}
+
+.optvTop .playerTitle .speechMeta {
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.optvTop .playerTitle h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 300;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.optvTop .playerTitle a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.optvTop .playerTitle a:hover {
+    text-decoration: underline;
+}
+
+/* Bootstrap's responsive display utilities of OPTV's markup */
+.optvTop .d-none.d-sm-inline {
+    display: inline;
+}
+
+.optvTop .d-none.d-xl-inline {
+    display: none;
+}
+
+@container ft-root (min-width: 1200px) {
+    .optvTop .d-none.d-xl-inline {
+        display: inline;
+    }
+}
+
+.optvTop .playerTabs {
+    flex: none;
+    height: 80px;
+}
+
+.optvTop .nav-tabs {
+    display: flex;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.optvTop .nav-tabs .nav-link {
+    display: block;
+    box-sizing: border-box;
+    height: 100%;
+    padding: 9px 16px;
+    text-align: center;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
+    color: var(--primary-fg-color);
+    cursor: pointer;
+}
+
+.optvTop .nav-tabs .nav-link:hover {
+    border-color: var(--optv-border);
+}
+
+.optvTop .nav-tabs .nav-link [class^="icon-"] {
+    display: block;
+    font-size: 18px;
+}
+
+.optvTop .nav-tabs .nav-link [class^="icon-"]::before {
+    margin: 0;
+}
+
+.optvTop .nav-tabs .nav-link .tabTitle {
+    display: block;
+}
+
+/* in a player narrower than 768px the title stands above the tabs, as on OPTV, in two lines at most; the tabs stay on
+   the row's lower edge, next to the panes */
+@container ft-root (max-width: 767px) {
+    .layoutArea.areaTopContainer[data-view-type="CustomHTML"] {
+        --view-size: 180px;
+    }
+
+    .optvTop .optvRow {
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .optvTop .playerTitle {
+        flex: none;
+        height: auto;
+    }
+
+    .optvTop .playerTitle h3 {
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+    }
+
+    .optvTop .playerTabs {
+        height: 60px;
+    }
+
+    .optvTop .nav-tabs .nav-link {
+        padding: 3px 10px;
+    }
+}
+
+/* the tab of the pane that is shown (the radio buttons in the left view, see below) */
+.frametrail-body:has(#optvTab-proceedings:checked) .optvTop label[for="optvTab-proceedings"],
+.frametrail-body:has(#optvTab-relationships:checked) .optvTop label[for="optvTab-relationships"],
+.frametrail-body:has(#optvTab-data:checked) .optvTop label[for="optvTab-data"] {
+    border-color: var(--optv-border);
+    background: var(--secondary-bg-color);
+    cursor: default;
+}
+
+/* ── The panes (left): Protokoll, Querverweise, Daten ── */
+
+.contentViewContainer.optvPanes .customhtmlContainer {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    line-height: 1.5;
+}
+
+.optvPanes .optvTabInput {
+    display: none;
+}
+
+.optvPanes .tab-content {
+    height: 100%;
+}
+
+.optvPanes .tab-content .tab-pane {
+    display: none;
+    box-sizing: border-box;
+    height: 100%;
+    padding: 1rem 1rem 1rem 1.2rem;
+    overflow: auto;
+}
+
+.optvPanes .customhtmlContainer:has(#optvTab-proceedings:checked) #proceedings,
+.optvPanes .customhtmlContainer:has(#optvTab-relationships:checked) #relationships,
+.optvPanes .customhtmlContainer:has(#optvTab-data:checked) #data {
+    display: block;
+}
+
+.optvPanes p {
+    margin: 0 0 1rem 0;
+}
+
+.optvPanes a {
+    color: inherit;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/* the transcript: sentences that follow the video (FrameTrail marks the one that is spoken .active, a click seeks) */
+/* (the selectors name FrameTrail's own, .layoutArea .contentViewContainer .contentViewContents .customhtmlContainer, to outweigh them) */
+.layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer .timebased {
+    margin-right: 4px;
+    opacity: .9;
+}
+
+.layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer .timebased:hover,
+.layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer .timebased.active {
+    opacity: 1;
+    color: #000;
+}
+
+.frametrail-body[data-frametrail-theme="graphite"] .layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer .timebased:hover,
+.frametrail-body[data-frametrail-theme="graphite"] .layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer .timebased.active {
+    color: #fff;
+}
+
+.optvPanes .customhtmlContainer .timebased::selection {
+    color: #333;
+    background: #ffeaa7;
+}
+
+/* interjections and applause: quieter, not to be clicked, with a speech bubble */
+.optvPanes p[data-type="comment"] {
+    padding-bottom: 6px;
+    opacity: .7;
+    user-select: none;
+}
+
+.layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer p[data-type="comment"] .timebased {
+    pointer-events: none;
+    border-bottom-color: transparent;
+    color: inherit;
+    opacity: 1;
+}
+
+.optvPanes p[data-type="comment"]::before {
+    font-family: 'FrameTrail';
+    content: '\f0e5';
+    padding-right: 7px;
+}
+
+/* Querverweise: the cards of people and entities */
+.optvPanes hr {
+    border: none;
+    border-top: 1px solid var(--optv-border);
+    margin: 1rem 0;
+}
+
+.optvPanes .relationshipsCategoryHeader {
+    font-weight: 400;
+    margin: -4px 0 10px 3px;
+}
+
+.optvPanes .betaWarning {
+    border-left: 1px solid var(--optv-border);
+    padding-left: 3px;
+    margin-left: 6px;
+    opacity: .8;
+    font-weight: 300;
+}
+
+.optvPanes .relationshipsList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 10px;
+}
+
+.optvPanes .entityContainer {
+    position: relative;
+    height: 100%;
+    box-sizing: border-box;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    background: var(--secondary-bg-color);
+}
+
+.optvPanes .entityContainer:hover {
+    border-color: var(--primary-fg-color);
+}
+
+.optvPanes .entityContainer > a {
+    display: flex;
+    align-items: flex-start;
+    padding: 8px 10px;
+    text-decoration: none;
+}
+
+.optvPanes .entityContainer .thumbnailContainer {
+    flex: none;
+    width: 60px;
+    height: 60px;
+    margin: 0 10px 0 0;
+}
+
+.optvPanes .entityContainer .entityBody {
+    flex: 1;
+    min-width: 0;
+}
+
+.optvPanes .entityContainer .entityTitle {
+    font-weight: 400;
+    hyphens: auto;
+}
+
+.optvPanes .entityContainer .entityContext [class^="icon-"]::before {
+    margin-left: 0;
+    margin-right: .4em;
+}
+
+.optvPanes .entityContainer .entityCount {
+    margin-top: 3px;
+}
+
+.optvPanes .badge {
+    display: inline-block;
+    min-width: 18px;
+    padding: 0 4px;
+    box-sizing: border-box;
+    border-radius: 9px;
+    background: var(--primary-fg-color);
+    color: var(--primary-bg-color);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 18px;
+    text-align: center;
+}
+
+/* round pictures: in the cards and in an entity's card that slides open from the strip */
+:is(.optvPanes, .layoutAreaDetails) .rounded-circle {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background-color: #f9fafb;
+    border: 1px solid var(--optv-border);
+}
+
+:is(.optvPanes, .layoutAreaDetails) .rounded-circle > [class^="icon-"] {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    color: #535263;
+}
+
+:is(.optvPanes, .layoutAreaDetails) .rounded-circle > [class^="icon-"]::before {
+    margin: 0;
+}
+
+:is(.optvPanes, .layoutAreaDetails) .rounded-circle img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+:is(.optvPanes, .layoutAreaDetails) [data-type="organisation"] .rounded-circle img {
+    object-fit: contain;
+    object-position: center;
+}
+
+/* party marks in OPTV's colours (CDU/CSU has none there) */
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator {
+    border-color: #aaaaaa;
+}
+
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicatorInline {
+    display: inline-block;
+    position: relative;
+    top: -1px;
+    margin-left: 6px;
+    padding: 0 6px;
+    border: 1px solid;
+    border-color: #aaaaaa;
+    border-radius: 4px;
+    font-size: 75%;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator[data-faction="Q2207512"] { border-color: #df0b25; }
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator[data-faction="Q1007353"] { border-color: #49932b; }
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator[data-faction="Q1826856"] { border-color: #bc3475; }
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator[data-faction="Q42575708"] { border-color: #1a9fdd; }
+:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator[data-faction="Q1387991"] { border-color: #feeb34; }
+
+/* Daten: the addresses of the API and the source tables */
+.optvPanes .alert {
+    margin-bottom: 1rem;
+    padding: 10px 12px;
+    border: 1px solid color-mix(in srgb, #0dcaf0 35%, var(--secondary-bg-color));
+    border-radius: 6px;
+    background: color-mix(in srgb, #0dcaf0 18%, var(--secondary-bg-color));
+}
+
+.optvPanes .alert b {
+    font-weight: 600;
+}
+
+.optvPanes .input-group {
+    display: flex;
+    align-items: stretch;
+    margin-top: 8px;
+}
+
+.optvPanes .input-group > * {
+    border: 1px solid var(--optv-border);
+    margin: 0;
+}
+
+.optvPanes .input-group > * + * {
+    border-left: none;
+}
+
+.optvPanes .input-group > :first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.optvPanes .input-group > :last-child {
+    border-radius: 0 4px 4px 0;
+}
+
+.optvPanes .input-group-text {
+    display: flex;
+    align-items: center;
+    flex: none;
+    padding: 6px 12px;
+    background: color-mix(in srgb, var(--primary-fg-color) 5%, var(--secondary-bg-color));
+    color: inherit;
+    text-decoration: none;
+}
+
+.optvPanes .input-group-text.fixed-width {
+    width: 7rem;
+    box-sizing: border-box;
+}
+
+.optvPanes .input-group .form-control {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 6px 8px;
+    background: var(--secondary-bg-color);
+    color: inherit;
+    font-size: 14px;
+}
+
+.optvPanes .input-group .btn [class^="icon-"]::before {
+    margin: 0;
+}
+
+.optvPanes .table {
+    width: 100%;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+    background: var(--secondary-bg-color);
+}
+
+.optvPanes .table td {
+    padding: 8px;
+    border: 1px solid var(--optv-border);
+}
+
+.optvPanes .table-striped tr:nth-child(odd) td {
+    background: color-mix(in srgb, var(--primary-fg-color) 5%, transparent);
+}
+
+/* ── The strip of entities (bottom): FrameTrail's round items (itemShape "circle") with OPTV's touches ── */
+
+.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement {
+    opacity: 1;
+}
+
+.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement:not(.active):not(.open) {
+    border-color: var(--optv-border);
+}
+
+.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement:not(.active):not(.open):hover {
+    border-color: var(--primary-fg-color);
+}
+
+/* portraits from the top, logos whole on a light ground, a law without picture as a page */
+.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb.person {
+    background-position: center top;
+}
+
+/* (OPTV's circles keep their light ground in both modes; an icon on it is its grey) */
+.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb:is(.organisation, .term, .document) {
+    --thumb-color: #f3f4f5;
+    --thumb-icon-color: #73747c;
+    background-color: #f3f4f5;
+}
+
+/* (an entity without a picture: its icon in OPTV's grey on that ground, over FrameTrail's quiet pane, which is dark in graphite) */
+.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb:is(.organisation, .term, .document):has(> .resourceTextPreview):not([style*="--thumb-bg"]) {
+    --thumb-color: #f3f4f5;
+    --thumb-icon-color: #73747c;
+}
+
+.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb.organisation {
+    background-size: contain;
+    background-position: center;
+}
+
+.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb.document .resourceIcon [class^="icon-"]::before {
+    content: '\f0f6';
+}
+
+/* an entity's card, slid open from the strip (OPTV's entity preview), in a details area as low as OPTV's */
+.viewVideo.slide-pos-bottom .areaBottomDetails {
+    flex: 0 1 190px;
+    min-height: 190px;
+}
+
+/* an entity's card, slid open from the strip (OPTV's entity preview) */
+.layoutAreaDetails .resourceDetail[data-type="html"] {
+    padding: 14px 16px;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+.layoutAreaDetails .detailsHeader .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.layoutAreaDetails .detailsHeader .col-12 {
+    flex: 0 0 100%;
+}
+
+.layoutAreaDetails .detailsHeader .row > .col {
+    flex: 1 0 0%;
+    min-width: 0;
+}
+
+.layoutAreaDetails .detailsHeader .row > .col.flex-grow-0 {
+    flex: 0 0 70px;
+}
+
+.layoutAreaDetails .detailsHeader h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.layoutAreaDetails .detailsHeader a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.layoutAreaDetails .detailsHeader .mt-2 {
+    margin-top: .5rem;
+}
+
+.layoutAreaDetails .truncate-lines {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.layoutAreaDetails .less-opacity {
+    opacity: .7;
+}
+
+/* ── The source on the video: an info mark at the top right that opens on hover (OPTV's #videoAttribution) ── */
+
+/* (the overlay's box is wide enough for the opened note: everything in it but the note lets clicks through to the video) */
+.overlayElement:has(.copyrightInfo),
+.overlayElement:has(.copyrightInfo) *:not(.copyrightInfo, .copyrightInfo *) {
+    pointer-events: none !important;
+    background: none;
+}
+
+.overlayElement .copyrightInfo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    max-width: 28px;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    border-bottom-left-radius: 10px;
+    background: var(--primary-bg-color);
+    color: var(--primary-fg-color);
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: nowrap;
+    overflow: hidden;
+    opacity: .8;
+    pointer-events: auto !important;
+    transition: max-width 400ms;
+}
+
+.overlayElement .copyrightInfo:hover {
+    max-width: 100%;
+    opacity: 1;
+}
+
+.overlayElement .copyrightInfo .icon-info-circled {
+    margin-right: 6px;
+}
+
+.overlayElement .copyrightInfo .copyrightText {
+    opacity: 0;
+    transition: opacity 400ms;
+}
+
+.overlayElement .copyrightInfo:hover .copyrightText {
+    opacity: 1;
+}
+
+.overlayElement .copyrightInfo .icon-info-circled::before {
+    margin: 0;
+}
+
+.overlayElement .copyrightInfo a {
+    color: inherit;
+}

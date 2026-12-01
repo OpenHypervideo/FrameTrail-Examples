@@ -1,0 +1,851 @@
+[
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.000Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=2.04,19.96"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Michael Theurer",
+            "frametrail:thumb": "1_1796112010_michael-theurer.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q109925\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112010_michael-theurer.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q109925\" target=\"_blank\" rel=\"noopener\"&gt;Michael Theurer&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q109925\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Michael Alexander Theurer ist ein deutscher Politiker der FDP und Volkswirt. Von Dezember 2021 bis September 2024 war er Parlamentarischer Staatssekretär beim Bundesminister für Digitales und Verkehr. Außerdem war er von Januar 2022 bis September 2024 Beauftragter der Bundesregierung für den Schienenverkehr.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "10"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.001Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=206.28,213.28"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Tino Sorge",
+            "frametrail:thumb": "1_1796112012_tino-sorge.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q14946180\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112012_tino-sorge.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q14946180\" target=\"_blank\" rel=\"noopener\"&gt;Tino Sorge&lt;/a&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"partyIndicator partyIndicatorInline ms-2\" data-faction=\"Q1023134\" target=\"_blank\" rel=\"noopener\"&gt;CDU/CSU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q14946180\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Tino Sorge ist ein deutscher Politiker (CDU). Er ist seit 2013 Mitglied des Deutschen Bundestages und seit 2025 Parlamentarischer Staatssekretär bei der Bundesministerin für Gesundheit.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "12"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.002Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=234.36,248.28"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Armin-Paulus Hampel",
+            "frametrail:thumb": "1_1796112014_armin-paulus-hampel.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q16318408\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112014_armin-paulus-hampel.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q16318408\" target=\"_blank\" rel=\"noopener\"&gt;Armin-Paulus Hampel&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q16318408\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Armin-Paul Hampel ist ein deutscher Journalist, Filmautor und Politiker der AfD. Von 2017 bis 2021 war er Mitglied des Deutschen Bundestags, wo er in der Funktion des außenpolitischen Sprechers der AfD-Fraktion tätig war. Er war von November 2013 bis Januar 2018 Landesvorsitzender der AfD Niedersachsen.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "14"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.003Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=65.8,77.48"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Karin Maag",
+            "frametrail:thumb": "1_1796112015_karin-maag.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q1729500\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112015_karin-maag.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q1729500\" target=\"_blank\" rel=\"noopener\"&gt;Karin Maag&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q1729500\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Karin Maag ist eine deutsche Politikerin (CDU) und Rechtsanwältin. Sie war von 2009 bis 2021 Mitglied des Deutschen Bundestages und gesundheitspolitische Sprecherin der CDU/CSU-Bundestagsfraktion.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "15"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.004Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=378.16,383.76"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Kordula Schulz-Asche",
+            "frametrail:thumb": "1_1796112016_kordula-schulz-asche.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q1784303\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112016_kordula-schulz-asche.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q1784303\" target=\"_blank\" rel=\"noopener\"&gt;Kordula Schulz-Asche&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q1784303\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Kordula Anna Paula Schulz-Asche ist eine deutsche Politikerin und Kommunikationswissenschaftlerin. Sie war von 2013 bis 2025 Mitglied des Deutschen Bundestages. und gehört unter anderem dem Gesundheitsausschuss des Bundestages an.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "16"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.005Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=348.68,367.72"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Thorsten Frei",
+            "frametrail:thumb": "1_1796112017_thorsten-frei.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q2429104\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112017_thorsten-frei.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q2429104\" target=\"_blank\" rel=\"noopener\"&gt;Thorsten Frei&lt;/a&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"partyIndicator partyIndicatorInline ms-2\" data-faction=\"Q1023134\" target=\"_blank\" rel=\"noopener\"&gt;CDU/CSU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q2429104\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Thorsten Frei ist ein deutscher Politiker (CDU) und seit dem 6. Mai 2025 Bundesminister für besondere Aufgaben sowie Chef des Bundeskanzleramtes im Kabinett Merz. Seit 2013 ist Frei Mitglied des Deutschen Bundestages und war von 2021 bis 2025 Erster Parlamentarischer Geschäftsführer der CDU/CSU-Bundestagsfraktion. Von 2004 bis 2013 war er Oberbürgermeister von Donaueschingen.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "17"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.006Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "person",
+            "memberOfParliament"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=337.28,348.68"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Andreas Scheuer",
+            "frametrail:thumb": "1_1796112018_andreas-scheuer.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q500381\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112018_andreas-scheuer.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/person/Q500381\" target=\"_blank\" rel=\"noopener\"&gt;Andreas Scheuer&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/person/Q500381\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Andreas Franz „Andi“ Scheuer ist ein deutscher Politiker (CSU). Er war nach Alexander Dobrindt und Christian Schmidt vom 14. März 2018 bis zum 8. Dezember 2021 der dritte Bundesminister für Verkehr und digitale Infrastruktur im Kabinett Merkel IV. Europaweite Bekanntheit erlangte Scheuer durch das von ihm politisch mitzuverantwortende Mautdebakel, das den Staat bzw. die Steuerzahler letztlich 243 Millionen Euro kostete und zu einem parlamentarischen Untersuchungsausschuss führte. Von 2002 bis 2024 war er Mitglied des Deutschen Bundestages.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "18"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.007Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "document",
+            "legalDocument"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=144.56,157.64"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "IfSG",
+            "frametrail:thumb": null,
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/document/7670\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;span class=\"icon-type-document\" style=\"position: absolute;top: 47%;left: 50%;font-size: 28px;transform: translateX(-50%) translateY(-50%);\"&gt;&lt;/span&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/document/7670\" target=\"_blank\" rel=\"noopener\"&gt;IfSG&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Infektionsschutzgesetz&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/document/7670\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Das deutsche Infektionsschutzgesetz (IfSG) ist ein Bundesgesetz gegen gemeingefährliche oder übertragbare Krankheiten bei Menschen. Es trat am 1. Januar 2001 in Kraft und regelt die Mitwirkung und Zusammenarbeit von Behörden des Bundes, der Länder und der Kommunen, von Ärzten, Tierärzten, Krankenhäusern, wissenschaftlichen Einrichtungen sowie sonstigen Beteiligten, um übertragbaren Krankheiten vorzubeugen, Infektionen frühzeitig zu erkennen und ihre Weiterverbreitung zu verhindern.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.008Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=378.16,383.76"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "DIE GRÜNEN",
+            "frametrail:thumb": null,
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1007353\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;span class=\"icon-type-organisation\" style=\"position: absolute;top: 50%;left: 50%;font-size: 28px;transform: translateX(-50%) translateY(-50%);\"&gt;&lt;/span&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1007353\" target=\"_blank\" rel=\"noopener\"&gt;DIE GRÜNEN&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Bundestagsfraktion Bündnis 90/Die Grünen&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1007353\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt; Die Bundestagsfraktion Bündnis 90/Die Grünen ist die Fraktion von Bündnis 90/Die Grünen im Deutschen Bundestag.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.009Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "company"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=213.28,234.36"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Berliner Zeitung",
+            "frametrail:thumb": "1_1796112002_berliner-zeitung.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q10185\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112002_berliner-zeitung.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q10185\" target=\"_blank\" rel=\"noopener\"&gt;Berliner Zeitung&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;BLZ&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q10185\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Berliner Zeitung ist eine Tageszeitung und ein Onlinemedium aus Berlin. Sie wurde 1945 gegründet und 1953 dem Zentralkomitee der SED unterstellt. Die Zeitung erscheint im Berliner Verlag, der seit der deutschen Wiedervereinigung 1990 verschiedene Eigentümerwechsel hinter sich hat: Gruner + Jahr, Georg von Holtzbrinck 2002, BV Deutsche Zeitungsholding, M. DuMont Schauberg und seit 2019 gehört sie, ebenso wie der Berliner Verlag, dem Ehepaar Silke und Holger Friedrich. Der Zeitung wird seither Nähe zu Russlands Präsident Putin vorgeworfen; von einem „rechtslastigen, AfD- und Kreml-freundlichen, ostalgischen Kurs“ ist etwa in der FAZ in die Rede.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "2"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.010Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=65.8,77.48"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "CDU/CSU",
+            "frametrail:thumb": "1_1796112003_cdu-csu.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112003_cdu-csu.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" target=\"_blank\" rel=\"noopener\"&gt;CDU/CSU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;CDU/CSU-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die CDU/CSU-Fraktion im Deutschen Bundestag ist die gemeinsame Fraktion der oft als Unionsparteien bezeichneten Schwesterparteien CDU und CSU im Deutschen Bundestag. Vorsitzender der Fraktion ist Jens Spahn. Erster Stellvertretender Vorsitzender ist Alexander Hoffmann, der zugleich Vorsitzender der CSU-Landesgruppe ist. Elf weitere stellvertretende Vorsitzende sind für spezielle Arbeitsbereiche zuständig. Die Funktion des Ersten Parlamentarischen Geschäftsführers der Fraktion hat Steffen Bilger inne.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "3"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.011Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=206.28,213.28"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "CDU/CSU",
+            "frametrail:thumb": "1_1796112003_cdu-csu.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112003_cdu-csu.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" target=\"_blank\" rel=\"noopener\"&gt;CDU/CSU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;CDU/CSU-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die CDU/CSU-Fraktion im Deutschen Bundestag ist die gemeinsame Fraktion der oft als Unionsparteien bezeichneten Schwesterparteien CDU und CSU im Deutschen Bundestag. Vorsitzender der Fraktion ist Jens Spahn. Erster Stellvertretender Vorsitzender ist Alexander Hoffmann, der zugleich Vorsitzender der CSU-Landesgruppe ist. Elf weitere stellvertretende Vorsitzende sind für spezielle Arbeitsbereiche zuständig. Die Funktion des Ersten Parlamentarischen Geschäftsführers der Fraktion hat Steffen Bilger inne.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "3"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.012Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=348.68,367.72"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "CDU/CSU",
+            "frametrail:thumb": "1_1796112003_cdu-csu.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112003_cdu-csu.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" target=\"_blank\" rel=\"noopener\"&gt;CDU/CSU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;CDU/CSU-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1023134\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die CDU/CSU-Fraktion im Deutschen Bundestag ist die gemeinsame Fraktion der oft als Unionsparteien bezeichneten Schwesterparteien CDU und CSU im Deutschen Bundestag. Vorsitzender der Fraktion ist Jens Spahn. Erster Stellvertretender Vorsitzender ist Alexander Hoffmann, der zugleich Vorsitzender der CSU-Landesgruppe ist. Elf weitere stellvertretende Vorsitzende sind für spezielle Arbeitsbereiche zuständig. Die Funktion des Ersten Parlamentarischen Geschäftsführers der Fraktion hat Steffen Bilger inne.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "3"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.013Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=2.04,19.96"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "FDP",
+            "frametrail:thumb": "1_1796112004_fdp.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1387991\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112004_fdp.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1387991\" target=\"_blank\" rel=\"noopener\"&gt;FDP&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;FDP-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1387991\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Fraktion der Freien Demokraten war die Fraktion der Freien Demokratischen Partei (FDP) im Deutschen Bundestag. Sie befindet sich aktuell in der Liquidation, nachdem die Partei nach der Bundestagswahl 2025 aus dem Bundestag ausschied. Die FDP war von 1949 bis 2013 und von 2017 bis 2025 in Fraktionsstärke im Bundestag vertreten.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "4"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.014Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=65.8,77.48"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "DIE LINKE",
+            "frametrail:thumb": "1_1796112005_die-linke.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112005_die-linke.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" target=\"_blank\" rel=\"noopener\"&gt;DIE LINKE&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Bundestagsfraktion Die Linke&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Fraktion Die Linke im Bundestag war von 2005 bis 2023 und ist erneut ab 2025 die Fraktion der Partei Die Linke im Deutschen Bundestag. Dazwischen war die Partei als Gruppe Die Linke im Bundestag vertreten, nachdem Abgeordnete um das neu gegründete Bündnis Sahra Wagenknecht (BSW) aus der Fraktion austraten und diese damit die notwendige Mitgliederzahl für eine Zusammensetzung als Fraktion verlor. Bei der Bundestagswahl 2025 gelang ein Wiedereinzug in Fraktionsstärke.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "5"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.015Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=77.48,99.2"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "DIE LINKE",
+            "frametrail:thumb": "1_1796112005_die-linke.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112005_die-linke.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" target=\"_blank\" rel=\"noopener\"&gt;DIE LINKE&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Bundestagsfraktion Die Linke&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Fraktion Die Linke im Bundestag war von 2005 bis 2023 und ist erneut ab 2025 die Fraktion der Partei Die Linke im Deutschen Bundestag. Dazwischen war die Partei als Gruppe Die Linke im Bundestag vertreten, nachdem Abgeordnete um das neu gegründete Bündnis Sahra Wagenknecht (BSW) aus der Fraktion austraten und diese damit die notwendige Mitgliederzahl für eine Zusammensetzung als Fraktion verlor. Bei der Bundestagswahl 2025 gelang ein Wiedereinzug in Fraktionsstärke.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "5"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.016Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=206.28,213.28"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "DIE LINKE",
+            "frametrail:thumb": "1_1796112005_die-linke.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112005_die-linke.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" target=\"_blank\" rel=\"noopener\"&gt;DIE LINKE&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Bundestagsfraktion Die Linke&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q1826856\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Fraktion Die Linke im Bundestag war von 2005 bis 2023 und ist erneut ab 2025 die Fraktion der Partei Die Linke im Deutschen Bundestag. Dazwischen war die Partei als Gruppe Die Linke im Bundestag vertreten, nachdem Abgeordnete um das neu gegründete Bündnis Sahra Wagenknecht (BSW) aus der Fraktion austraten und diese damit die notwendige Mitgliederzahl für eine Zusammensetzung als Fraktion verlor. Bei der Bundestagswahl 2025 gelang ein Wiedereinzug in Fraktionsstärke.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "5"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.017Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=77.48,99.2"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "SPD",
+            "frametrail:thumb": "1_1796112006_spd.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q2207512\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112006_spd.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q2207512\" target=\"_blank\" rel=\"noopener\"&gt;SPD&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;SPD-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q2207512\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die SPD-Bundestagsfraktion ist die Fraktion der SPD im Deutschen Bundestag. Nach der Bundestagswahl 2025 setzt sie sich in der 21. Wahlperiode aus 120 Abgeordneten zusammen. Davon sind 50 Frauen und 70 Männer. Die SPD-Fraktion ist die drittgrößte Fraktion im 21. Deutschen Bundestag.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "6"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.018Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "faction"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=286.68,314.88"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "AfD",
+            "frametrail:thumb": "1_1796112007_afd.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q42575708\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112007_afd.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q42575708\" target=\"_blank\" rel=\"noopener\"&gt;AfD&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;AfD-Bundestagsfraktion&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q42575708\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die AfD-Fraktion im Deutschen Bundestag ist die Fraktion der rechtspopulistischen und rechtsextremen Partei Alternative für Deutschland (AfD) im Deutschen Bundestag, die erstmals bei der Bundestagswahl 2017 ins Parlament einzog. Im 21. Deutschen Bundestag ist die Fraktion mit insgesamt 151 Abgeordneten vertreten.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "7"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.019Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "otherOrganisation"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=59.28,63.36"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "EU",
+            "frametrail:thumb": "1_1796112008_eu.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q458\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112008_eu.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q458\" target=\"_blank\" rel=\"noopener\"&gt;EU&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Europäische Union&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q458\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Die Europäische Union (EU) ist ein Staatenverbund aus 27 Staaten, davon 26 in Europa und mit Zypern einem geographisch in Asien. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner. Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache. 2012 wurde die Europäische Union mit dem Friedensnobelpreis ausgezeichnet.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "8"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.020Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "organisation",
+            "otherOrganisation"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=337.28,348.68"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "BMBF",
+            "frametrail:thumb": "1_1796112009_bmbf.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q492234\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112009_bmbf.webp\" alt=\"...\" style=\"position: absolute; object-fit: contain; object-position: center;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/organisation/Q492234\" target=\"_blank\" rel=\"noopener\"&gt;BMBF&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Bundesministerium für Bildung und Forschung&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/organisation/Q492234\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Das Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) ist eine oberste Bundesbehörde der Bundesrepublik Deutschland. Der Hauptsitz bzw. erste Dienstsitz des Bundesministeriums befindet sich in den sogenannten Kreuzbauten in der Bundesstadt Bonn, der zweite Dienstsitz in Berlin. Bundesministerin für Forschung, Technologie und Raumfahrt im Kabinett Merz ist seit dem 6. Mai 2025 Dorothee Bär (CSU).&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "9"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.021Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "term",
+            "otherTerm"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=128.2,135.48"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Atemschutzmaske",
+            "frametrail:thumb": "1_1796112019_atemschutzmaske.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/term/Q754396\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112019_atemschutzmaske.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/term/Q754396\" target=\"_blank\" rel=\"noopener\"&gt;Atemschutzmaske&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Gasmaske&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/term/Q754396\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Eine Atemschutzmaske ist eine das Gesicht teilweise oder ganz bedeckende Schutzmaske. Sie dient dem Schutz des Trägers vor luftgängigen Schadstoffen (Atemgiften) oder Krankheitserregern. Die verschiedenen Geräte werden eingeteilt in Vollmasken und Halb- und Viertelmasken (EN 140). Zu den Halbmasken gehören partikelfiltrierende FFP-Masken. Solche Atemschutzsysteme werden dort benötigt, wo verhindert werden muss, dass gesundheitsgefährdende Stoffe in die Atemwege gelangen; zum Beispiel im Rettungswesen, bei der Feuerwehr, beim Technischen Hilfswerk, bei der Brandermittlung und an Arbeitsplätzen, an welchen Atemgifte auftreten können, z. B. bei Reinigungsarbeiten von Tanks.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "19"
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-12-01T08:01:40.022Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "term",
+            "otherTerm"
+        ],
+        "target": {
+            "type": "Video",
+            "source": "1_1796112001_jan-korte-aktuelle-stunde-covid-19.mp4",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=144.56,157.64"
+            }
+        },
+        "body": {
+            "frametrail:type": "html",
+            "source": "",
+            "frametrail:name": "Atemschutzmaske",
+            "frametrail:thumb": "1_1796112019_atemschutzmaske.webp",
+            "frametrail:attributes": {
+                "text": "&lt;div style=\"height: 100%; overflow: auto;\"&gt;\n\t&lt;div class=\"detailsHeader mb-0 p-0\" style=\"border: none;\"&gt;\n\t\t&lt;div class=\"row\" style=\"position: relative; z-index: 1\"&gt;\n\t\t\t&lt;div class=\"col-12\"&gt;\n\t\t\t\t&lt;div class=\"row\"&gt;\n\t\t\t\t\t&lt;div class=\"col flex-grow-0 detailsThumbnailContainer\" style=\"width: 70px; height: 70px; flex-basis: 70px; overflow: visible;\"&gt;\n\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/term/Q754396\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t&lt;div class=\"rounded-circle\" style=\"top: 1px;\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;img src=\"_data/resources/1_1796112019_atemschutzmaske.webp\" alt=\"...\" style=\"position: absolute; object-fit: cover; object-position: top;\"/&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t\t&lt;div class=\"col\"&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;h3 class=\"mb-0\" style=\"white-space: normal;\"&gt;&lt;a href=\"https://de.openparliament.tv/term/Q754396\" target=\"_blank\" rel=\"noopener\"&gt;Atemschutzmaske&lt;/a&gt;&lt;/h3&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;div class=\"less-opacity\"&gt;Gasmaske&lt;/div&gt;\n\t\t\t\t\t\t\t\t\t\t\t\t\t&lt;a href=\"https://de.openparliament.tv/term/Q754396\" class=\"text-decoration-none\" target=\"_blank\" rel=\"noopener\"&gt;\n\t\t\t\t\t\t\t\t&lt;div class=\"mt-2 truncate-lines\" style=\"-webkit-line-clamp: 5;\"&gt;Eine Atemschutzmaske ist eine das Gesicht teilweise oder ganz bedeckende Schutzmaske. Sie dient dem Schutz des Trägers vor luftgängigen Schadstoffen (Atemgiften) oder Krankheitserregern. Die verschiedenen Geräte werden eingeteilt in Vollmasken und Halb- und Viertelmasken (EN 140). Zu den Halbmasken gehören partikelfiltrierende FFP-Masken. Solche Atemschutzsysteme werden dort benötigt, wo verhindert werden muss, dass gesundheitsgefährdende Stoffe in die Atemwege gelangen; zum Beispiel im Rettungswesen, bei der Feuerwehr, beim Technischen Hilfswerk, bei der Brandermittlung und an Arbeitsplätzen, an welchen Atemgifte auftreten können, z. B. bei Reinigungsarbeiten von Tanks.&lt;/div&gt;\n\t\t\t\t\t\t\t&lt;/a&gt;\n\t\t\t\t\t\t\t\t\t\t\t&lt;/div&gt;\n\t\t\t\t&lt;/div&gt;\n\t\t\t&lt;/div&gt;\n\t\t&lt;/div&gt;\n\t&lt;/div&gt;\n&lt;/div&gt;"
+            },
+            "frametrail:resourceId": "19"
+        }
+    }
+]
