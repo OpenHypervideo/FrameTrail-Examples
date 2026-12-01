@@ -37,24 +37,26 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
     opacity: .25;
 }
 
-/* The line drawing of runways, taxiways and terminal, placed on the photo as in the original. */
-.overviewMap .overviewMapStage::after {
+/* The vignette. The original darkens the photo before it veils it, so its edges keep the veil's blue and the line drawing above stays clear. In the veil's colour over the veiled photo, this comes to the same; it reaches 10 px past the window, as the original's does. */
+.overviewMap .overviewMapFrame::after {
     content: "";
     position: absolute;
+    inset: -10px;
+    background: radial-gradient(ellipse at center, rgba(2, 5, 15, 0) 0%, rgba(2, 5, 15, .65) 100%);
+    pointer-events: none;
+}
+
+/* The line drawing of runways, taxiways and terminal, placed on the photo as in the original. z-index 1 lifts it above the vignette, and as it comes before the pins (z-index 1 too) it stays below them. */
+.overviewMap .overviewMapStage::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
     left: 20.309%;
     top: 11.599%;
     width: 60.173%;
     height: 76.211%;
     background: url("resources/1_1556097985_overview-vector.svg") center / 100% 100% no-repeat;
     opacity: .25;
-    pointer-events: none;
-}
-
-.overviewMap .overviewMapFrame::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, .65) 100%);
     pointer-events: none;
 }
 
@@ -103,26 +105,73 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
     66% { transform: rotate(-3deg); }
 }
 
-/* Hover: the original's amber glow behind the figure. */
-.overviewMap .overviewMapMarker::before {
+/* Behind each figure the original's shadow, and behind the open episode's figure and the hovered one its pulse: two amber discs that swell and fade together every 3 s, in place of FrameTrail's ring round the open hypervideo's pin. As in the original, the inner disc takes the shadow's place. Sized from the pin in the original's proportions (its pins are 86 px): the shadow 60 x 20 px, 10 px below the pin and from its left edge; the discs from a quarter to half, and from half to nearly all of the figure's height. */
+.overviewMap .overviewMapMarker::before,
+.overviewMap .overviewMapMarker::after {
     content: "";
     position: absolute;
     left: 50%;
     top: 50%;
-    width: 100%;
-    height: 100%;
+    z-index: -1;
     border-radius: 50%;
-    background: rgba(254, 197, 112, .5);
-    box-shadow: 0 0 0 14px rgba(254, 197, 112, .25);
-    transform: translate(-50%, -50%) scale(.3);
+    transform: translate(-50%, -50%);
     opacity: 0;
-    transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
     pointer-events: none;
 }
 
+.overviewMap .overviewMapMarker::before {
+    left: 0;
+    top: auto;
+    bottom: -11.6%;
+    width: 69.8%;
+    height: 23.3%;
+    border-radius: 0;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, .65) 0%, rgba(0, 0, 0, 0) 60%);
+    transform: none;
+    opacity: .5;
+}
+
+.overviewMap .overviewMapMarker::after {
+    width: 93%;
+    height: 93%;
+    background: rgba(254, 197, 112, .25);
+}
+
+.overviewMap .overviewMapMarker.activeHypervideo::before,
 .overviewMap:not(.editActive) .overviewMapMarker:hover::before {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(.8);
+    left: 50%;
+    top: 50%;
+    bottom: auto;
+    width: 46.5%;
+    height: 46.5%;
+    border-radius: 50%;
+    background: rgba(254, 197, 112, .5);
+    transform: translate(-50%, -50%);
+}
+
+.overviewMap .overviewMapMarker.activeHypervideo::before,
+.overviewMap .overviewMapMarker.activeHypervideo::after,
+.overviewMap:not(.editActive) .overviewMapMarker:hover::before,
+.overviewMap:not(.editActive) .overviewMapMarker:hover::after {
+    opacity: .9;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .overviewMap .overviewMapMarker.activeHypervideo::before,
+    .overviewMap .overviewMapMarker.activeHypervideo::after,
+    .overviewMap:not(.editActive) .overviewMapMarker:hover::before,
+    .overviewMap:not(.editActive) .overviewMapMarker:hover::after {
+        animation: fieldTripPulse 3s infinite;
+    }
+}
+
+@keyframes fieldTripPulse {
+    0%, 100% { opacity: .2; transform: translate(-50%, -50%) scale(.5); }
+    50% { opacity: .9; transform: translate(-50%, -50%) scale(1); }
+}
+
+.overviewMap .overviewMapMarker.activeHypervideo .overviewMapMarkerBody::after {
+    content: none;
 }
 
 /* Titles show on hover only, as the original kept the map free of text; the popup names the episode. While the map is being arranged they stay on. */
@@ -153,11 +202,11 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
 
 /* ---------- Popup: the round portrait of the original ---------- */
 
-/* The round card is FrameTrail's own: "cardShape": "circle" in the map's settings (overviewMap in hypervideos/_index.json) makes the disc, puts the play icon in its middle and the title below it. These rules only give it the original's size and colours. They repeat the selector of FrameTrail's rules for the round card, so that they outweigh them. */
+/* The round card is FrameTrail's own: "cardShape": "circle" in the map's settings (overviewMap in hypervideos/_index.json) makes the disc, puts the play icon in its middle and the title below it. These rules only give it the original's size and look, measured on the live site: a disc of 290 px at .8 in a pin at .8, without a border. They repeat the selector of FrameTrail's rules for the round card, so that they outweigh them. */
 .overviewMap.cardShape-circle .overviewMapPopup .hypervideoThumb.mapCard {
-    width: 232px;
-    height: 232px;
-    border: 4px solid var(--fieldtrip-accent);
+    width: 186px;
+    height: 186px;
+    border: 0;
     background-color: rgba(5, 3, 5, .75);
     box-shadow: 0 0 15px 5px rgba(0, 0, 0, .15);
     cursor: pointer;
@@ -168,27 +217,35 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
     box-shadow: none;
 }
 
+/* The original's icon: the outlined triangle of its own icon font (glyph "right"), 24 x 26 px, centred. It stays a triangle on the open hypervideo's card, where FrameTrail shows a pause glyph. */
 .overviewMap.cardShape-circle .overviewMapPopup .hypervideoThumb.mapCard .hypervideoIcon [class^="icon-"]::before,
 .overviewMap.cardShape-circle .overviewMapPopup .hypervideoThumb.mapCard .hypervideoIcon [class*=" icon-"]::before {
-    color: var(--fieldtrip-accent);
-    background: transparent;
-    font-size: 56px;
-    text-shadow: 0 0 20px rgba(0, 0, 0, .6);
+    content: "";
+    width: .95em;
+    height: 1em;
+    margin-left: -.475em;
+    margin-top: -.5em;
+    font-size: 25.6px;
+    translate: none;
+    scale: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 973 1024'%3E%3Cpath fill='%23fec570' fill-rule='evenodd' transform='matrix(1 0 0 -1 0 960)' d='M113.778 772.267l614.4-324.267-614.4-324.267v648.533zM0 960v-1024l972.8 512-972.8 512z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    text-shadow: none;
 }
 
-/* One line, however long the title (FrameTrail wraps it at the card's width), and set like the pins' titles. */
+/* One line, however long the title (FrameTrail wraps it at the card's width), and set like the original's: its 22 px at .8 in a pin at .8. */
 .overviewMap.cardShape-circle .overviewMapPopup .hypervideoThumb.mapCard .hypervideoTitle {
     max-width: none;
-    margin-top: 16.5px;
-    padding: 6px 10px;
+    margin-top: 10px;
+    padding: 4px 6px;
     border-radius: 0;
     background: rgba(12, 0, 12, .65);
     color: #ffffff;
     font-size: 14px;
     font-weight: 600;
     line-height: 1.25em;
-    letter-spacing: 1px;
+    letter-spacing: .64px;
     text-transform: uppercase;
+    text-shadow: 0 0 5px rgba(0, 0, 0, .15);
     white-space: nowrap;
     box-shadow: none;
 }
@@ -210,14 +267,6 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
 /* A link is an animated GIF with an invisible hotspot over it. The hotspot's glow would draw a frame around the figure. */
 .overlayContainer .overlayElement .hotspot-element {
     box-shadow: none;
-}
-
-/* A hotspot with a label ("Skip intro"), set like the original's buttons. */
-.overlayContainer .overlayElement .hotspot-element .hotspot-label {
-    font-family: Rubik, sans-serif;
-    font-weight: 600;
-    letter-spacing: 1px;
-    text-transform: uppercase;
 }
 
 /* The figure stands a little smaller and grows when its link is hovered, as in the original. */
@@ -279,6 +328,11 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
     display: none !important;
 }
 
+/* The ring in the episode (extensions/progress) is the player's control, as in the original: the bar keeps captions, volume and fullscreen. While editing, the bar is FrameTrail's. */
+.mainContainer:not(.editActive) .playerContainer :is(.controls .playButton, .controls .timeDisplay, .controls .timeDisplayFull, .playerProgress) {
+    display: none !important;
+}
+
 .playerContainer .playerProgress .ui-slider-range {
     background: var(--fieldtrip-accent);
 }
@@ -287,26 +341,4 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
     border: 3px solid var(--fieldtrip-accent);
     background-color: rgba(5, 3, 5, .45);
     color: var(--fieldtrip-accent);
-}
-
-/* ---------- Narrow portrait screens ---------- */
-
-/* The video and the map fill the screen and are cropped to it, so on a phone held upright most of the picture, the text cards and the pins are cut off. The original asked for the phone to be turned, and so does this. */
-@media screen and (max-width: 480px) and (orientation: portrait) {
-    .frametrail-body::after {
-        content: "Please turn smartphone";
-        position: fixed;
-        inset: 0;
-        z-index: 100000;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 0 10vw;
-        background: #000000;
-        color: #ffffff;
-        font-family: Inconsolata, monospace;
-        font-size: 6vw;
-        line-height: 1.15;
-        text-align: center;
-    }
 }

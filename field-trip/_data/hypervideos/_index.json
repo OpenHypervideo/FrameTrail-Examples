@@ -1,5 +1,5 @@
 {
-    "hypervideo-increment": 15,
+    "hypervideo-increment": 14,
     "hypervideos": {
         "1": "./1",
         "2": "./2",
@@ -14,8 +14,7 @@
         "11": "./11",
         "12": "./12",
         "13": "./13",
-        "14": "./14",
-        "15": "./15"
+        "14": "./14"
     },
     "overviewMap": {
         "background": "1_1556097868_overview-map-desktop.jpg",

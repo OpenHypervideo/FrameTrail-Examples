@@ -1,0 +1,66 @@
+/* Pointer: the original's cursor point (#ftPointer), a 13 px amber dot that follows the mouse 0.2 s behind and becomes a 40 px ring over what can be clicked. */
+
+.ftPointer {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    z-index: 2147483000;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.ftPointer.visible {
+    opacity: 1;
+    visibility: visible;
+    transition: transform .2s linear;
+}
+
+.ftPointer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 13px;
+    height: 13px;
+    box-sizing: border-box;
+    border: 0 solid #fec570;
+    border-radius: 50%;
+    background-color: #fec570;
+    transform: translate(-50%, -50%);
+    transition: width .2s ease, height .2s ease, background-color .2s ease, border-width .2s ease;
+}
+
+.ftPointer.outline::before {
+    width: 44px;
+    height: 44px;
+    border-width: 2px;
+    background-color: transparent;
+}
+
+/* With the controls when the viewer is idle, and not while editing. */
+.userinactive .ftPointer,
+.ftPointer.editing {
+    opacity: 0;
+    visibility: hidden;
+    transition: visibility 1.5s, opacity 1.5s;
+}
+
+.ftPointer.editing {
+    transition: none;
+}
+
+@media (hover: none) {
+    .ftPointer {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ftPointer.visible,
+    .ftPointer::before {
+        transition: none;
+    }
+}

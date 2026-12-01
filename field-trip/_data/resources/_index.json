@@ -1,19 +1,6 @@
 {
-    "resources-increment": 379,
+    "resources-increment": 378,
     "resources": {
-        "1": {
-            "name": "Intro",
-            "type": "video",
-            "src": "https://interaktiv.tagesspiegel.de/fieldtrip/videos/6276642023001.mp4",
-            "thumb": "1_1556092260_thumb_intro.jpg",
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1556092260,
-            "licenseType": "Copyright",
-            "licenseAttribution": "Field Trip GbR/ronjafilm",
-            "attributes": {}
-        },
         "2": {
             "name": "Episode 1 - Mustafa Sebnem",
             "type": "video",
@@ -766,19 +753,6 @@
             "created": 1560762516,
             "licenseType": "CC-BY-SA-3.0",
             "licenseAttribution": "Filippo Letizi, Animator, macaia.com",
-            "attributes": {}
-        },
-        "379": {
-            "name": "Intro poster",
-            "type": "image",
-            "src": "1_1795006800_intro-video-poster.jpg",
-            "thumb": null,
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1795006800,
-            "licenseType": "Copyright",
-            "licenseAttribution": "Field Trip GbR/ronjafilm",
             "attributes": {}
         }
     }

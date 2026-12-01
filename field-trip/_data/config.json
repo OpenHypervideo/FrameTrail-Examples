@@ -19,6 +19,16 @@
             "name": "wind",
             "script": "extensions/wind/wind.js",
             "style": "extensions/wind/wind.css"
+        },
+        {
+            "name": "progress",
+            "script": "extensions/progress/progress.js",
+            "style": "extensions/progress/progress.css"
+        },
+        {
+            "name": "pointer",
+            "script": "extensions/pointer/pointer.js",
+            "style": "extensions/pointer/pointer.css"
         }
     ]
 }
