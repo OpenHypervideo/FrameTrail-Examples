@@ -72,11 +72,6 @@
     }
 }
 
-/* the strip of entities: circles of 44px */
-.layoutArea.areaBottomContainer[data-view-type="TimedContent"][data-size="small"] {
-    --view-size: 52px;
-}
-
 /* ── The row above the player: OPTV's tabs on the left, the speech's title on the right ── */
 
 /* (a strip's contents are as wide as what they hold, so that they scroll: this row is as wide as the player) */
