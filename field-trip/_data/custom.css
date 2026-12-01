@@ -15,11 +15,8 @@
 @font-face { font-family: "Rubik"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/rubik-v18-latin-ext_latin-600.woff2") format("woff2"); }
 @font-face { font-family: "Rubik"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/rubik-v18-latin-ext_latin-700.woff2") format("woff2"); }
 
+/* The player's font. FrameTrail keeps its own font in the editing interface, and gives the dialogs opened from the player (previews, Share) the font of where they were opened. */
 .frametrail-body,
-.ft-dialog,
-body > .contentViewPreview,
-body > .timelineElement.previewPopupWrapper,
-.ft-drag-clone,
 button, input[type="submit"], input[type="button"], .button,
 input[type="text"], input[type="password"], textarea, input[type="number"], input[type="time"], input[type="email"] {
     font-family: Rubik, TitilliumWeb, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -262,7 +259,8 @@ input[type="text"], input[type="password"], textarea, input[type="number"], inpu
 
 /* ---------- Title bar and player controls ---------- */
 
-.titlebar .titlebarTitle {
+/* only in the player: while editing the title is FrameTrail's */
+.titlebar:not(.editActive) .titlebarTitle {
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;

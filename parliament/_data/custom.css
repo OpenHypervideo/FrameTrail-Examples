@@ -27,9 +27,16 @@
     font-style: normal;
 }
 
-.frametrail-body,
-.frametrail-body button,
-.frametrail-body input[type="text"] {
+/* The player's font. FrameTrail keeps its own font in the editing interface, and gives the dialogs opened from the player (the previews) the font of where they were opened. */
+.frametrail-body {
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+/* Buttons and fields as everything else, in the player only: the title bar outside editing, the main container in the player and in Preview, the video in every edit mode, the dialogs opened from the player, the sign-in box. :where() keeps the selectors as specific as .frametrail-body button / input[type="text"]. */
+.frametrail-body :where(.titlebar:not(.editActive), .mainContainer:not(.editActive), .mainContainer[data-edit-mode="preview"], .videoContainer, .ft-dialog.inheritsTheme, .userLoginOverlay) button,
+.frametrail-body :where(.titlebar:not(.editActive), .mainContainer:not(.editActive), .mainContainer[data-edit-mode="preview"], .videoContainer, .ft-dialog.inheritsTheme, .userLoginOverlay) input[type="text"] {
     font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
     font-weight: 300;
     font-size: 14px;
