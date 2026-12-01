@@ -7,3 +7,8 @@
 .overlayElement .resourceDetail[data-type="text"]:hover {
 	cursor: pointer;
 }
+
+/* Until FrameTrail's next release (fixed on develop): in v1.5.4 the slide area could be scrolled, and Firefox's PDF viewer in the bottom area's PDFs scrolled the whole player out of view at load. Drop this rule once the pin is past v1.5.4. */
+.viewVideo .slideArea {
+	overflow: clip;
+}
