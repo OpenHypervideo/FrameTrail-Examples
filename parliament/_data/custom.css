@@ -1,8 +1,10 @@
 /* Open Parliament TV's player, rebuilt: what the theme (white) and the view settings do not cover.
    Colours come from the theme's variables, so the same rules give OPTV's dark mode with the theme graphite; the fixed
    ones are OPTV's own (party colours, the yellow of a selection, the light ground behind logos).
-   It styles FrameTrail's internal class names (.layoutArea, .collectionElement, .resourceThumb, .customhtmlContainer,
-   .overlayElement): check it after every version upgrade. */
+   It styles FrameTrail's internal class names (.titlebar, .mainContainer, .slideArea, .playerContainer, .hypervideoContainer,
+   .videoContainer, .layoutArea, .contentViewContents, .customhtmlContainer, .collectionElement, .resourceThumb,
+   .areaBottomDetails, .overlayElement) and states (.inFullscreen, .editActive, .sidebarOpen): check it after every
+   version upgrade. */
 
 /* ── Open Sans, as on Open Parliament TV (OFL, fonts/OFL.txt) ── */
 
@@ -31,20 +33,18 @@
 .frametrail-body {
     font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
     font-weight: 300;
-    font-size: 14px;
 }
 
-/* Buttons and fields as everything else, in the player only: the title bar outside editing, the main container in the player and in Preview, the video in every edit mode, the dialogs opened from the player, the sign-in box. :where() keeps the selectors as specific as .frametrail-body button / input[type="text"]. */
+/* Buttons and fields as everything else, in the player only: the title bar outside editing, the main container in the player and in Preview, the video in every edit mode, the dialogs opened from the player, the sign-in box. :where() keeps the selectors as specific as .frametrail-body button / input[type="text"]. No size: these rules are as specific as FrameTrail's for particular buttons (the title bar's 19px icons), and would shrink them. */
 .frametrail-body :where(.titlebar:not(.editActive), .mainContainer:not(.editActive), .mainContainer[data-edit-mode="preview"], .videoContainer, .ft-dialog.inheritsTheme, .userLoginOverlay) button,
 .frametrail-body :where(.titlebar:not(.editActive), .mainContainer:not(.editActive), .mainContainer[data-edit-mode="preview"], .videoContainer, .ft-dialog.inheritsTheme, .userLoginOverlay) input[type="text"] {
     font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Roboto, Arial, sans-serif;
     font-weight: 300;
-    font-size: 14px;
 }
 
 /* OPTV's lines (#dfdfdf light, #676970 dark) are its text colour at a fifth over the ground. Declared where the theme's
    colours are, not on .frametrail-body (a custom property is worked out where it is declared). */
-.layoutArea, .layoutAreaDetails, .overlayContainer {
+.titlebar, .slideArea, .layoutArea, .layoutAreaDetails, .overlayContainer {
     --optv-border: color-mix(in srgb, var(--primary-fg-color) 18%, var(--primary-bg-color));
 }
 
@@ -72,18 +72,83 @@
     }
 }
 
-/* ── The row above the player: OPTV's tabs on the left, the speech's title on the right ── */
+/* ── The ground and frame around the player: OPTV's page has 30px around it (15px in a narrow window, none in
+   fullscreen), and a thin line on the left, right and bottom of the player, which starts below the row of tabs and
+   title. In the player only: FrameTrail's own layout in fullscreen and while editing. ── */
 
-/* (a strip's contents are as wide as what they hold, so that they scroll: this row is as wide as the player) */
-.layoutArea[data-area="areaTop"] .contentViewContainer.optvTop .contentViewContents {
-    width: 100%;
+/* the title bar as OPTV's bar at the top of the page, in the colour of the title box: the panels' colour over the
+   ground, and a line below it (a shadow, so the bar keeps its 40px) */
+.titlebar:not(.editActive) {
+    background: linear-gradient(var(--secondary-bg-color), var(--secondary-bg-color)), var(--primary-bg-color);
+    box-shadow: inset 0 -1px 0 var(--optv-border);
 }
 
-.contentViewContainer.optvTop .customhtmlContainer {
+/* A margin, not a padding: FrameTrail sizes the slide area from the main container's offsetHeight, which a padding would
+   be part of. The width has to be given (a size container has none of its own); the ground of the theme is a spread
+   shadow over the margin (.frametrail-body itself has the default palette's colours). */
+.frametrail-body:not(.inFullscreen) > .mainContainer:not(.editActive, .sidebarOpen) {
+    --optv-gap: 30px;
+    flex: 1 1 0;
+    width: calc(100% - 2 * var(--optv-gap));
+    margin: var(--optv-gap);
+    box-shadow: 0 0 0 var(--optv-gap) var(--primary-bg-color);
+}
+
+@container ft-root (max-width: 768px) {
+    .frametrail-body:not(.inFullscreen) > .mainContainer:not(.editActive, .sidebarOpen) {
+        --optv-gap: 15px;
+    }
+}
+
+/* The line is an inset shadow in a padding of 1px, not a border: the slide area clips its content at the padding's edge,
+   so the row above the player could not cover a border, and does cover the shadow (below). Border-box keeps the height
+   FrameTrail gives it right. */
+.frametrail-body:not(.inFullscreen) > .mainContainer:not(.editActive, .sidebarOpen) .slideArea {
+    box-sizing: border-box;
+    padding: 0 1px 1px 1px;
+    box-shadow: inset 1px 0 0 var(--optv-border), inset -1px 0 0 var(--optv-border), inset 0 -1px 0 var(--optv-border);
+}
+
+/* the row above the player lies over the line, on the ground: the line starts below it, and the title's border lies on
+   its right end */
+.frametrail-body:not(.inFullscreen) > .mainContainer:not(.editActive, .sidebarOpen) .areaTopContainer {
+    width: calc(100% + 2px);
+    margin-inline: -1px;
+    background: var(--primary-bg-color);
+}
+
+/* FrameTrail gives the video's box the width of the page less the side areas: in a narrow player, where the video is
+   a row of its own, that is wider than the frame */
+.frametrail-body:not(.inFullscreen) > .mainContainer:not(.editActive, .sidebarOpen) .hypervideoContainer > .videoContainer {
+    max-width: 100%;
+}
+
+/* the panes start right below the row (FrameTrail leaves 10px above the player, and reads this margin for its layout) */
+.mainContainer:not(.editActive) .playerContainer {
+    margin-top: 0;
+}
+
+/* ── The row above the player: OPTV's tabs on the left, the speech's title on the right ── */
+
+/* (a strip's contents are as wide as what they hold, so that they scroll: this row is as wide as the player, and the
+   tabs are 15px inside it, as on OPTV) */
+.layoutArea[data-area="areaTop"] .contentViewContainer.optvTop .contentViewContents {
+    width: 100%;
+    padding-left: 0;
+}
+
+/* on the ground, as on OPTV: the tab that is shown and the title are white */
+.layoutArea .contentViewContainer.optvTop {
+    background: transparent;
+}
+
+/* (FrameTrail's selector, so that this outweighs its margin, padding, height and overflow; no padding on the right, so
+   the title reaches the frame) */
+.layoutArea .contentViewContainer.optvTop .contentViewContents .customhtmlContainer {
     flex: 1 1 auto;
     min-width: 0;
     margin: 0;
-    padding: 10px 15px 0 15px;
+    padding: 10px 0 0 15px;
     height: 100%;
     overflow: hidden;
 }
@@ -116,7 +181,6 @@
 }
 
 .optvTop .playerTitle h3 {
-    margin: 0;
     font-size: 16px;
     font-weight: 300;
     white-space: nowrap;
@@ -133,11 +197,7 @@
     text-decoration: underline;
 }
 
-/* Bootstrap's responsive display utilities of OPTV's markup */
-.optvTop .d-none.d-sm-inline {
-    display: inline;
-}
-
+/* Bootstrap's responsive display utility of OPTV's markup that hides something (its .d-sm-inline only shows) */
 .optvTop .d-none.d-xl-inline {
     display: none;
 }
@@ -156,8 +216,6 @@
 .optvTop .nav-tabs {
     display: flex;
     height: 100%;
-    margin: 0;
-    padding: 0;
     list-style: none;
 }
 
@@ -170,7 +228,6 @@
     border: 1px solid transparent;
     border-bottom: none;
     border-radius: 6px 6px 0 0;
-    color: var(--primary-fg-color);
     cursor: pointer;
 }
 
@@ -237,7 +294,8 @@
 
 /* ── The panes (left): Protokoll, Querverweise, Daten ── */
 
-.contentViewContainer.optvPanes .customhtmlContainer {
+/* (FrameTrail's selector, so that this outweighs its margin, padding, height and overflow) */
+.layoutArea .contentViewContainer.optvPanes .contentViewContents .customhtmlContainer {
     margin: 0;
     padding: 0;
     height: 100%;
@@ -273,7 +331,6 @@
 
 .optvPanes a {
     color: inherit;
-    text-decoration: underline;
     overflow-wrap: anywhere;
 }
 
@@ -443,10 +500,6 @@
 }
 
 /* party marks in OPTV's colours (CDU/CSU has none there) */
-:is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicator {
-    border-color: #aaaaaa;
-}
-
 :is(.optvTop, .optvPanes, .layoutAreaDetails) .partyIndicatorInline {
     display: inline-block;
     position: relative;
@@ -476,10 +529,6 @@
     background: color-mix(in srgb, #0dcaf0 18%, var(--secondary-bg-color));
 }
 
-.optvPanes .alert b {
-    font-weight: 600;
-}
-
 .optvPanes .input-group {
     display: flex;
     align-items: stretch;
@@ -488,7 +537,6 @@
 
 .optvPanes .input-group > * {
     border: 1px solid var(--optv-border);
-    margin: 0;
 }
 
 .optvPanes .input-group > * + * {
@@ -509,7 +557,6 @@
     flex: none;
     padding: 6px 12px;
     background: color-mix(in srgb, var(--primary-fg-color) 5%, var(--secondary-bg-color));
-    color: inherit;
     text-decoration: none;
 }
 
@@ -524,7 +571,6 @@
     padding: 6px 8px;
     background: var(--secondary-bg-color);
     color: inherit;
-    font-size: 14px;
 }
 
 .optvPanes .input-group .btn [class^="icon-"]::before {
@@ -534,7 +580,6 @@
 .optvPanes .table {
     width: 100%;
     margin-bottom: 1rem;
-    border-collapse: collapse;
     background: var(--secondary-bg-color);
 }
 
@@ -553,24 +598,16 @@
     opacity: 1;
 }
 
-.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement:not(.active):not(.open) {
-    border-color: var(--optv-border);
+/* the thin line FrameTrail draws round each picture darkens under the pointer, as OPTV's does */
+.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement:not(.active):not(.open):hover .resourceThumb {
+    box-shadow: inset 0 0 0 1px var(--primary-fg-color);
 }
 
-.layoutArea.areaBottomContainer[data-view-style="circle"] .collectionElement:not(.active):not(.open):hover {
-    border-color: var(--primary-fg-color);
-}
-
-/* portraits from the top, logos whole on a light ground, a law without picture as a page */
-.layoutArea[data-view-style="circle"] .collectionElement .resourceThumb.person {
-    background-position: center top;
-}
-
+/* logos whole on a light ground, a law without picture as a page (portraits are drawn from the top by FrameTrail) */
 /* (OPTV's circles keep their light ground in both modes; an icon on it is its grey) */
 .layoutArea[data-view-style="circle"] .collectionElement .resourceThumb:is(.organisation, .term, .document) {
     --thumb-color: #f3f4f5;
     --thumb-icon-color: #73747c;
-    background-color: #f3f4f5;
 }
 
 /* (an entity without a picture: its icon in OPTV's grey on that ground, over FrameTrail's quiet pane, which is dark in graphite) */
@@ -621,13 +658,17 @@
 }
 
 .layoutAreaDetails .detailsHeader h3 {
-    margin: 0;
     font-size: 16px;
     font-weight: 400;
 }
 
-.layoutAreaDetails .detailsHeader a {
+/* the name and its links in the card's text colour, as on OPTV (FrameTrail gives the headings and links of an html item
+   the theme's colour, with a selector this one names to outweigh it) */
+.layoutAreaDetails .resourceDetail[data-type="html"] .detailsHeader :is(h3, a) {
     color: inherit;
+}
+
+.layoutAreaDetails .detailsHeader a {
     text-decoration: none;
 }
 
@@ -694,8 +735,4 @@
 
 .overlayElement .copyrightInfo .icon-info-circled::before {
     margin: 0;
-}
-
-.overlayElement .copyrightInfo a {
-    color: inherit;
 }
