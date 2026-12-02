@@ -13,7 +13,6 @@ Demos and Examples of FrameTrail Projects
 - [Explore the Picture (2026)](https://openhypervideo.github.io/FrameTrail-Examples/explore-the-picture/)
 - [The Weather, in Objects (2026)](https://openhypervideo.github.io/FrameTrail-Examples/weather-in-objects/)
 - [Fold-Along (2026)](https://openhypervideo.github.io/FrameTrail-Examples/fold-along/)
-- [As Long as You Like (2026)](https://openhypervideo.github.io/FrameTrail-Examples/as-long-as-you-like/)
 - [Layers of a Painting (2026)](https://openhypervideo.github.io/FrameTrail-Examples/layers-of-a-painting/)
 - [A Map as the Story (2026)](https://openhypervideo.github.io/FrameTrail-Examples/a-map-as-the-story/)
 - [How We Know: The Beirut Port Explosion (2026)](https://openhypervideo.github.io/FrameTrail-Examples/how-we-know-beirut/)
