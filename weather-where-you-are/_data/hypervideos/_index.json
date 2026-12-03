@@ -1,0 +1,334 @@
+{
+    "hypervideo-increment": 1,
+    "hypervideos": {
+        "1": "./1"
+    },
+    "id": "p-the-weather-where-you-are",
+    "variables": {
+        "place": {
+            "label": "Where the viewer is tomorrow",
+            "description": "Asked once, at the start. The forecast extension asks the weather service for this place.",
+            "values": [
+                {
+                    "value": "berlin",
+                    "label": "Berlin"
+                },
+                {
+                    "value": "hamburg",
+                    "label": "Hamburg"
+                },
+                {
+                    "value": "munich",
+                    "label": "Munich"
+                },
+                {
+                    "value": "vienna",
+                    "label": "Vienna"
+                },
+                {
+                    "value": "here",
+                    "label": "Where the viewer is now"
+                }
+            ]
+        },
+        "forecast.status": {
+            "label": "Forecast: where it comes from",
+            "description": "Set by the forecast extension: whether the film shows the service's answer or its stored sample.",
+            "values": [
+                {
+                    "value": "sample",
+                    "label": "The film's sample"
+                },
+                {
+                    "value": "loading",
+                    "label": "Being asked for"
+                },
+                {
+                    "value": "live",
+                    "label": "The service's answer"
+                }
+            ],
+            "default": "sample",
+            "remember": false
+        },
+        "forecast.sky": {
+            "label": "Forecast: sky",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "clear",
+                    "label": "Clear"
+                },
+                {
+                    "value": "cloudy",
+                    "label": "Cloudy"
+                },
+                {
+                    "value": "rain",
+                    "label": "Rain"
+                },
+                {
+                    "value": "snow",
+                    "label": "Snow"
+                }
+            ],
+            "default": "cloudy",
+            "remember": false
+        },
+        "forecast.temp": {
+            "label": "Forecast: temperature",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "cold",
+                    "label": "Cold (below 5°)"
+                },
+                {
+                    "value": "mild",
+                    "label": "Mild (below 15°)"
+                },
+                {
+                    "value": "warm",
+                    "label": "Warm (below 25°)"
+                },
+                {
+                    "value": "hot",
+                    "label": "Hot"
+                }
+            ],
+            "default": "mild",
+            "remember": false
+        },
+        "forecast.wind": {
+            "label": "Forecast: wind",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "calm",
+                    "label": "Calm (gusts below 30 km/h)"
+                },
+                {
+                    "value": "breezy",
+                    "label": "Breezy (below 55 km/h)"
+                },
+                {
+                    "value": "stormy",
+                    "label": "Stormy"
+                }
+            ],
+            "default": "breezy",
+            "remember": false
+        },
+        "forecast.rain-time": {
+            "label": "Forecast: rain",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "none",
+                    "label": "None"
+                },
+                {
+                    "value": "morning",
+                    "label": "In the morning"
+                },
+                {
+                    "value": "afternoon",
+                    "label": "In the afternoon"
+                },
+                {
+                    "value": "all-day",
+                    "label": "All day"
+                }
+            ],
+            "default": "none",
+            "remember": false
+        },
+        "forecast.trend": {
+            "label": "Forecast: the days after",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "warmer",
+                    "label": "Warmer"
+                },
+                {
+                    "value": "cooler",
+                    "label": "Cooler"
+                },
+                {
+                    "value": "same",
+                    "label": "Much the same"
+                }
+            ],
+            "default": "same",
+            "remember": false
+        },
+        "forecast.day2.sky": {
+            "label": "Forecast: sky in 2 days",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "clear",
+                    "label": "Clear"
+                },
+                {
+                    "value": "cloudy",
+                    "label": "Cloudy"
+                },
+                {
+                    "value": "rain",
+                    "label": "Rain"
+                },
+                {
+                    "value": "snow",
+                    "label": "Snow"
+                }
+            ],
+            "default": "cloudy",
+            "remember": false
+        },
+        "forecast.day3.sky": {
+            "label": "Forecast: sky in 3 days",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "clear",
+                    "label": "Clear"
+                },
+                {
+                    "value": "cloudy",
+                    "label": "Cloudy"
+                },
+                {
+                    "value": "rain",
+                    "label": "Rain"
+                },
+                {
+                    "value": "snow",
+                    "label": "Snow"
+                }
+            ],
+            "default": "rain",
+            "remember": false
+        },
+        "forecast.day4.sky": {
+            "label": "Forecast: sky in 4 days",
+            "description": "Set by the forecast extension from the service's answer. The default is the film's stored sample.",
+            "values": [
+                {
+                    "value": "clear",
+                    "label": "Clear"
+                },
+                {
+                    "value": "cloudy",
+                    "label": "Cloudy"
+                },
+                {
+                    "value": "rain",
+                    "label": "Rain"
+                },
+                {
+                    "value": "snow",
+                    "label": "Snow"
+                }
+            ],
+            "default": "clear",
+            "remember": false
+        },
+        "place.name": {
+            "label": "The place's name",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.date": {
+            "label": "Forecast: Tomorrow's date",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.tmax": {
+            "label": "Forecast: Highest temperature",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.tmin": {
+            "label": "Forecast: Lowest temperature",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.gusts": {
+            "label": "Forecast: Strongest gust, km/h",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.wind-chart": {
+            "label": "Forecast: Gusts through the day (chart lines)",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.rain": {
+            "label": "Forecast: Rain, mm",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.rain-chart": {
+            "label": "Forecast: Rain per three hours (chart lines)",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.sunhours": {
+            "label": "Forecast: Hours of sunshine",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.sun-ring": {
+            "label": "Forecast: Share of sunshine (chart line)",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.sunrise": {
+            "label": "Forecast: Sunrise",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.sunset": {
+            "label": "Forecast: Sunset",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.updated": {
+            "label": "Forecast: When the forecast was read",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day2.date": {
+            "label": "Forecast: In 2 days: the date",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day2.tmax": {
+            "label": "Forecast: In 2 days: highest temperature",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day3.date": {
+            "label": "Forecast: In 3 days: the date",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day3.tmax": {
+            "label": "Forecast: In 3 days: highest temperature",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day4.date": {
+            "label": "Forecast: In 4 days: the date",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        },
+        "forecast.day4.tmax": {
+            "label": "Forecast: In 4 days: highest temperature",
+            "description": "Set by the forecast extension. Without a value the film shows what is stored in it.",
+            "remember": false
+        }
+    }
+}

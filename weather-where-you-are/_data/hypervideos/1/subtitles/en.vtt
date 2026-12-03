@@ -1,0 +1,95 @@
+WEBVTT
+
+{"now.daypart": "morning"}
+00:00:00.900 --> 00:00:02.070
+Good morning.
+
+{"now.daypart": "afternoon"}
+00:00:00.900 --> 00:00:02.264
+Good afternoon.
+
+{"now.daypart": ["evening", "night"]}
+00:00:00.900 --> 00:00:02.087
+Good evening.
+
+00:00:02.464 --> 00:00:04.825
+Here is tomorrow's weather, where you are.
+
+{"forecast.sky": "clear"}
+00:00:08.900 --> 00:00:11.019
+Tomorrow, the sky stays clear.
+
+{"forecast.sky": "cloudy"}
+00:00:08.900 --> 00:00:10.619
+Tomorrow stays cloudy.
+
+{"forecast.sky": "rain"}
+00:00:08.900 --> 00:00:10.553
+Tomorrow brings rain.
+
+{"forecast.sky": "snow"}
+00:00:08.900 --> 00:00:10.493
+Tomorrow brings snow.
+
+{"forecast.temp": "cold"}
+00:00:11.219 --> 00:00:13.479
+It will be cold, so wrap up well.
+
+{"forecast.temp": "mild"}
+00:00:11.219 --> 00:00:12.950
+Temperatures stay mild.
+
+{"forecast.temp": "warm"}
+00:00:11.219 --> 00:00:12.958
+It gets pleasantly warm.
+
+{"forecast.temp": "hot"}
+00:00:11.219 --> 00:00:13.471
+It will be hot, so look for shade.
+
+{"forecast.wind": "calm"}
+00:00:16.900 --> 00:00:18.649
+There is hardly any wind.
+
+{"forecast.wind": "breezy"}
+00:00:16.900 --> 00:00:19.090
+A fresh breeze blows through the day.
+
+{"forecast.wind": "stormy"}
+00:00:16.900 --> 00:00:20.083
+Strong gusts are on the way. Take care outside.
+
+{"forecast.rain-time": "none"}
+00:00:23.900 --> 00:00:26.071
+You can leave the umbrella at home.
+
+{"forecast.rain-time": "morning"}
+00:00:23.900 --> 00:00:26.250
+Rain is most likely in the morning.
+
+{"forecast.rain-time": "afternoon"}
+00:00:23.900 --> 00:00:26.408
+Rain is most likely in the afternoon.
+
+{"forecast.rain-time": "all-day"}
+00:00:23.900 --> 00:00:26.252
+Expect rain on and off, all day.
+
+00:00:29.900 --> 00:00:33.181
+Sunshine, sunrise and sunset are on your screen.
+
+{"forecast.trend": "warmer"}
+00:00:36.900 --> 00:00:38.808
+The days after get warmer.
+
+{"forecast.trend": "cooler"}
+00:00:36.900 --> 00:00:38.751
+The days after get cooler.
+
+{"forecast.trend": "same"}
+00:00:36.900 --> 00:00:39.129
+The days after stay much the same.
+
+00:00:39.329 --> 00:00:41.715
+That is your weather. Until tomorrow.
+

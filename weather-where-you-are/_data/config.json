@@ -1,0 +1,48 @@
+{
+    "updateServiceURL": "https://update.frametrail.org",
+    "autoUpdate": false,
+    "allowCaching": false,
+    "captureUserTraces": false,
+    "userTracesStartAction": "",
+    "userTracesEndAction": "",
+    "userNeedsConfirmation": true,
+    "alwaysForceLogin": false,
+    "allowUploads": true,
+    "theme": "ocean",
+    "videoFit": "contain",
+    "defaultLanguage": "en",
+    "overviewTitle": "The Weather, Where You Are",
+    "extensions": [
+        {
+            "name": "forecast",
+            "script": "extensions/forecast/forecast.js",
+            "settings": {
+                "api": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&timezone=auto&forecast_days=5&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,sunshine_duration,wind_gusts_10m_max&hourly=precipitation,wind_gusts_10m",
+                "places": {
+                    "berlin": {
+                        "name": "Berlin",
+                        "lat": 52.52,
+                        "lon": 13.41
+                    },
+                    "hamburg": {
+                        "name": "Hamburg",
+                        "lat": 53.55,
+                        "lon": 9.99
+                    },
+                    "munich": {
+                        "name": "Munich",
+                        "lat": 48.14,
+                        "lon": 11.58
+                    },
+                    "vienna": {
+                        "name": "Vienna",
+                        "lat": 48.21,
+                        "lon": 16.37
+                    }
+                },
+                "hereName": "Where you are",
+                "timeout": 8
+            }
+        }
+    ]
+}

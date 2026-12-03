@@ -12,6 +12,7 @@ Demos and Examples of FrameTrail Projects
 - [Follow the Molecule (2026)](https://openhypervideo.github.io/FrameTrail-Examples/follow-the-molecule/)
 - [Explore the Picture (2026)](https://openhypervideo.github.io/FrameTrail-Examples/explore-the-picture/)
 - [The Weather, in Objects (2026)](https://openhypervideo.github.io/FrameTrail-Examples/weather-in-objects/)
+- [The Weather, Where You Are (2026)](https://openhypervideo.github.io/FrameTrail-Examples/weather-where-you-are/)
 - [The Room Decides (2026)](https://openhypervideo.github.io/FrameTrail-Examples/the-room-decides/)
 - [Fold-Along (2026)](https://openhypervideo.github.io/FrameTrail-Examples/fold-along/)
 - [Layers of a Painting (2026)](https://openhypervideo.github.io/FrameTrail-Examples/layers-of-a-painting/)

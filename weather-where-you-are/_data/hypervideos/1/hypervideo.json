@@ -1,0 +1,4455 @@
+{
+    "meta": {
+        "name": "The Weather, Where You Are",
+        "description": "A weather forecast for your own place, with nothing of it in the film: say where you are, a weather service is asked, and the film's objects show its answer. Numbers count to it, charts draw it, and the narrator picks her sentences by it.",
+        "thumb": "1_1796300001_sky.svg",
+        "creator": "demo",
+        "creatorId": "1",
+        "created": 1796300100000,
+        "lastchanged": 1796300100000
+    },
+    "config": {
+        "slidingMode": "adjust",
+        "slidingTrigger": "key",
+        "autohideControls": false,
+        "captionsVisible": true,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "src": "",
+            "duration": 45.0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0,
+            "title": "Where you are"
+        },
+        {
+            "start": 8.0,
+            "title": "Sky and temperature"
+        },
+        {
+            "start": 16.0,
+            "title": "Wind"
+        },
+        {
+            "start": 23.0,
+            "title": "Rain"
+        },
+        {
+            "start": 29.0,
+            "title": "Sun"
+        },
+        {
+            "start": 36.0,
+            "title": "The days after"
+        }
+    ],
+    "subtitles": [
+        {
+            "src": "en.vtt",
+            "srclang": "en"
+        },
+        {
+            "src": "de.vtt",
+            "srclang": "de"
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.001Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:0,0,100,100"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300001_sky.svg",
+                "frametrail:name": "The sky",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "1",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 800
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 0
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.002Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.9,1.97&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300007_01.mp3",
+                "frametrail:name": "Narration: Good morning.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "7",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "now.daypart": "morning"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.003Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.9,2.164&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300008_02.mp3",
+                "frametrail:name": "Narration: Good afternoon.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "8",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "now.daypart": "afternoon"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.004Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.9,1.987&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300009_03.mp3",
+                "frametrail:name": "Narration: Good evening.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "9",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "now.daypart": [
+                    "evening",
+                    "night"
+                ]
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.005Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2.464,4.725&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300010_04.mp3",
+                "frametrail:name": "Narration: Here is tomorrow's weather, where you are.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "10",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.006Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,10.919&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300011_05.mp3",
+                "frametrail:name": "Narration: Tomorrow, the sky stays clear.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "11",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.007Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,10.519&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300012_06.mp3",
+                "frametrail:name": "Narration: Tomorrow stays cloudy.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "12",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.008Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,10.453&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300013_07.mp3",
+                "frametrail:name": "Narration: Tomorrow brings rain.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "13",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.009Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,10.393&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300014_08.mp3",
+                "frametrail:name": "Narration: Tomorrow brings snow.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "14",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.010Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.219,13.379&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300015_09.mp3",
+                "frametrail:name": "Narration: It will be cold, so wrap up well.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "15",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.temp": "cold"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.011Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.219,12.85&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300016_10.mp3",
+                "frametrail:name": "Narration: Temperatures stay mild.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "16",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.temp": "mild"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.012Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.219,12.858&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300017_11.mp3",
+                "frametrail:name": "Narration: It gets pleasantly warm.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "17",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.temp": "warm"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.013Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.219,13.371&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300018_12.mp3",
+                "frametrail:name": "Narration: It will be hot, so look for shade.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "18",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.temp": "hot"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.014Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,18.549&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300019_13.mp3",
+                "frametrail:name": "Narration: There is hardly any wind.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "19",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "calm"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.015Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,18.99&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300020_14.mp3",
+                "frametrail:name": "Narration: A fresh breeze blows through the day.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "20",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "breezy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.016Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,19.983&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300021_15.mp3",
+                "frametrail:name": "Narration: Strong gusts are on the way. Take care outside.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "21",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "stormy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.017Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,25.971&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300022_16.mp3",
+                "frametrail:name": "Narration: You can leave the umbrella at home.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "22",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "none"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.018Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,26.15&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300023_17.mp3",
+                "frametrail:name": "Narration: Rain is most likely in the morning.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "23",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "morning"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.019Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,26.308&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300024_18.mp3",
+                "frametrail:name": "Narration: Rain is most likely in the afternoon.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "24",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "afternoon"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.020Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,26.152&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300025_19.mp3",
+                "frametrail:name": "Narration: Expect rain on and off, all day.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "25",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "all-day"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.021Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=29.9,33.081&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300026_20.mp3",
+                "frametrail:name": "Narration: Sunshine, sunrise and sunset are on your screen.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "26",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.022Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.9,38.708&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300027_21.mp3",
+                "frametrail:name": "Narration: The days after get warmer.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "27",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.trend": "warmer"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.023Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.9,38.651&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300028_22.mp3",
+                "frametrail:name": "Narration: The days after get cooler.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "28",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.trend": "cooler"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.024Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.9,39.029&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300029_23.mp3",
+                "frametrail:name": "Narration: The days after stay much the same.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "29",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.trend": "same"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.025Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=39.329,41.615&xywh=percent:0,99,1,1"
+                }
+            },
+            "body": {
+                "frametrail:type": "audio",
+                "source": "1_1796300030_24.mp3",
+                "frametrail:name": "Narration: That is your weather. Until tomorrow.",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Synthetic voice, see CREDITS.txt",
+                "frametrail:resourceId": "30",
+                "frametrail:attributes": {
+                    "autoPlay": true,
+                    "opacity": 0
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.026Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:3.5,4,60,16"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Place and day",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 36px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;place.name&quot;&gt;Somewhere&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;&lt;span data-var=&quot;forecast.date&quot; data-var-format=&quot;date&quot;&gt;Tomorrow&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.027Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:66,4.5,30.5,5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Status: live",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;font-size: 14px; font-weight: 700; color: #9ff0b4;&quot;&gt;Live forecast · read at &lt;span data-var=&quot;forecast.updated&quot;&gt;–&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#9ff0b4"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.status": "live"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.028Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:66,4.5,30.5,5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Status: sample",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;font-size: 14px; font-weight: 700; color: #ffcf4a;&quot;&gt;Sample forecast&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffcf4a"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.status": "sample"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.029Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:66,4.5,30.5,5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Status: loading",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;font-size: 14px; font-weight: 700; color: #ffffff;&quot;&gt;Asking for the forecast …&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.status": "loading"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.030Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:66,9.5,30.5,5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Your time",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Your time: &lt;span data-var=&quot;now.time&quot;&gt;–&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.031Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1,6.6&xywh=percent:3.5,30,46,40"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "What this is",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 19px; font-weight: 700;&quot;&gt;Nothing here is a video, and nothing here is fixed.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Say where you are. A weather service is asked for your place, and its answer becomes this film: the numbers count to it, the charts draw it, and the narrator picks her sentences by it.&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.032Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=7,7.8&xywh=percent:56,24,40,64"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "quiz",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Where are you?",
+                "frametrail:attributes": {
+                    "questionType": "multipleChoice",
+                    "question": "Where are you tomorrow?",
+                    "answers": [
+                        {
+                            "text": "Berlin",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "place": "berlin"
+                            }
+                        },
+                        {
+                            "text": "Hamburg",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "place": "hamburg"
+                            }
+                        },
+                        {
+                            "text": "Munich",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "place": "munich"
+                            }
+                        },
+                        {
+                            "text": "Vienna",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "place": "vienna"
+                            }
+                        },
+                        {
+                            "text": "Where I am now",
+                            "correct": false,
+                            "action": "",
+                            "set": {
+                                "place": "here"
+                            }
+                        }
+                    ],
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 400
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:pause": true,
+            "frametrail:condition": {
+                "place": null
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.033Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.2,15.7&xywh=percent:3.5,22,50,12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part: Sky and temperature",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;SKY AND TEMPERATURE&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.034Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.6,15.7&xywh=percent:9.9375,33,28.125,50"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300002_sun.svg",
+                "frametrail:name": "Sun",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "2",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.035Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,15.6&xywh=percent:56,26,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Sky: Clear",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE SKY&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Clear&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.036Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.6,15.7&xywh=percent:9.9375,33,28.125,50"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300003_cloud.svg",
+                "frametrail:name": "Cloud",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "3",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.037Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,15.6&xywh=percent:56,26,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Sky: Cloudy",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE SKY&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Cloudy&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.038Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.6,15.7&xywh=percent:9.9375,33,28.125,50"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.039Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,15.6&xywh=percent:56,26,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Sky: Rain",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE SKY&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Rain&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.040Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.6,15.7&xywh=percent:9.9375,33,28.125,50"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300005_snow.svg",
+                "frametrail:name": "Snow",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.041Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=8.9,15.6&xywh=percent:56,26,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Sky: Snow",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE SKY&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Snow&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.042Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.219,15.6&xywh=percent:56,47,24,24"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Highest temperature",
+                "frametrail:attributes": {
+                    "from": 0,
+                    "to": 6,
+                    "decimals": 0,
+                    "prefix": "",
+                    "suffix": "°",
+                    "duration": 1300,
+                    "ease": "power2Out",
+                    "style": "count",
+                    "color": "#ffffff",
+                    "weight": 700,
+                    "align": "left",
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 450
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:bindings": {
+                "to": "forecast.tmax"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.043Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=11.719,15.6&xywh=percent:56,72,40,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Lowest temperature",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;At night down to &lt;span data-var=&quot;forecast.tmin&quot;&gt;1&lt;/span&gt;°&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.044Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.2,22.7&xywh=percent:3.5,22,50,12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part: Wind",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;WIND&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.045Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,22.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Wind: Calm",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE WIND&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Calm&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "calm"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.046Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,22.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Wind: A fresh breeze",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;THE WIND&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;A fresh breeze&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "breezy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.047Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,22.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Wind: Strong gusts",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px; color: #0c2f4a;&quot;&gt;THE WIND&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700; color: #0c2f4a;&quot;&gt;Strong gusts&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "#ffcf4a",
+                        "radius": 12,
+                        "padding": 16,
+                        "textColor": "#0c2f4a"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": "stormy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.048Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=17,22.6&xywh=percent:8,60,16,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Wind",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": null,
+                "frametrail:licenseAttribution": null,
+                "frametrail:attributes": {
+                    "shape": "arrow",
+                    "direction": "right",
+                    "curve": "curved",
+                    "color": "#ffffff",
+                    "borderWidth": 6,
+                    "pulse": false,
+                    "action": "",
+                    "actionTarget": "",
+                    "text": "",
+                    "animation": {
+                        "in": {
+                            "preset": "draw",
+                            "duration": 900
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2200,
+                            "iterations": 0
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": [
+                    "breezy",
+                    "stormy"
+                ]
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.049Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=17.35,22.6&xywh=percent:18,69,19,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Wind",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": null,
+                "frametrail:licenseAttribution": null,
+                "frametrail:attributes": {
+                    "shape": "arrow",
+                    "direction": "right",
+                    "curve": "curved",
+                    "color": "#ffffff",
+                    "borderWidth": 6,
+                    "pulse": false,
+                    "action": "",
+                    "actionTarget": "",
+                    "text": "",
+                    "animation": {
+                        "in": {
+                            "preset": "draw",
+                            "duration": 900
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2200,
+                            "iterations": 0
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": [
+                    "breezy",
+                    "stormy"
+                ]
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.050Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=17.7,22.6&xywh=percent:6,78,15,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Wind",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": null,
+                "frametrail:licenseAttribution": null,
+                "frametrail:attributes": {
+                    "shape": "arrow",
+                    "direction": "right",
+                    "curve": "curved",
+                    "color": "#ffffff",
+                    "borderWidth": 6,
+                    "pulse": false,
+                    "action": "",
+                    "actionTarget": "",
+                    "text": "",
+                    "animation": {
+                        "in": {
+                            "preset": "draw",
+                            "duration": 900
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2200,
+                            "iterations": 0
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.wind": [
+                    "breezy",
+                    "stormy"
+                ]
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.051Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=16.9,22.6&xywh=percent:56,24,40,6"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Gusts",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;STRONGEST GUST, KM/H&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.052Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=17.3,22.6&xywh=percent:56,29,24,15"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "counter",
+                "format": "application/x-frametrail-counter",
+                "frametrail:name": "Gusts",
+                "frametrail:attributes": {
+                    "from": 0,
+                    "to": 38,
+                    "decimals": 0,
+                    "prefix": "",
+                    "suffix": "",
+                    "duration": 1500,
+                    "ease": "power2Out",
+                    "style": "count",
+                    "color": "#ffffff",
+                    "weight": 700,
+                    "align": "left",
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 450
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:bindings": {
+                "to": "forecast.gusts"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.053Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=17.2,22.6&xywh=percent:56,46,40,40"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Gusts through the day",
+                "frametrail:attributes": {
+                    "chartType": "line",
+                    "data": "6h: 22\n9h: 30\n12h: 38\n15h: 34\n18h: 26\n21h: 18",
+                    "unit": "",
+                    "color": "#7fd0ff",
+                    "textColor": "#ffffff",
+                    "highlight": 2,
+                    "showValues": true,
+                    "duration": 1500,
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:bindings": {
+                "data": "forecast.wind-chart"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.054Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.2,28.7&xywh=percent:3.5,22,50,12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part: Rain",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;RAIN&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.055Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,28.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rain: Dry all day",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;TOMORROW&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Dry all day&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "none"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.056Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24.2,28.6&xywh=percent:14.6875,59,14.625,26"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300002_sun.svg",
+                "frametrail:name": "Sun",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "2",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "none"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.057Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,28.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rain: Rain in the morning",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;TOMORROW&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Rain in the morning&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "morning"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.058Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24.2,28.6&xywh=percent:14.6875,59,14.625,26"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "dropIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "morning"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.059Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,28.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rain: Rain in the afternoon",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;TOMORROW&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Rain in the afternoon&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "afternoon"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.060Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24.2,28.6&xywh=percent:14.6875,59,14.625,26"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "dropIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "afternoon"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.061Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=23.9,28.6&xywh=percent:3.5,36,40,17"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rain: Rain on and off",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;TOMORROW&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 24px; font-weight: 700;&quot;&gt;Rain on and off&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "all-day"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.062Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24.2,28.6&xywh=percent:14.6875,59,14.625,26"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "dropIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        },
+                        "emphasis": {
+                            "preset": "float",
+                            "duration": 2600,
+                            "iterations": 0
+                        }
+                    },
+                    "zIndex": 4
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.rain-time": "all-day"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.063Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24,28.6&xywh=percent:56,24,40,6"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Rain per three hours",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;RAIN PER THREE HOURS, &lt;span data-var=&quot;forecast.rain&quot; data-var-format=&quot;number:1&quot;&gt;0&lt;/span&gt; MM IN ALL&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.064Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=24.2,28.6&xywh=percent:56,32,40,52"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Rain per three hours: chart",
+                "frametrail:attributes": {
+                    "chartType": "bars",
+                    "data": "6h: 0\n9h: 0\n12h: 0\n15h: 0\n18h: 0",
+                    "unit": " mm",
+                    "color": "#7fd0ff",
+                    "textColor": "#ffffff",
+                    "highlight": -1,
+                    "showValues": true,
+                    "duration": 1500,
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:bindings": {
+                "data": "forecast.rain-chart"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.065Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=29.2,35.7&xywh=percent:3.5,22,50,12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part: Sun",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;SUN&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.066Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=29.6,35.6&xywh=percent:8,30,24,42"
+                }
+            },
+            "body": {
+                "type": "Dataset",
+                "frametrail:type": "chart",
+                "format": "application/x-frametrail-chart",
+                "frametrail:name": "Share of sunshine",
+                "frametrail:attributes": {
+                    "chartType": "ring",
+                    "data": "Sunshine: 35",
+                    "unit": "%",
+                    "color": "#ffcf4a",
+                    "textColor": "#ffffff",
+                    "highlight": -1,
+                    "showValues": true,
+                    "duration": 1500,
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    }
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:bindings": {
+                "data": "forecast.sun-ring"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.067Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30.4,35.6&xywh=percent:3.5,74,33,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Hours of sunshine",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;&lt;span data-var=&quot;forecast.sunhours&quot;&gt;3&lt;/span&gt; hours of sunshine&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.068Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30.1,35.6&xywh=percent:56,34,40,30"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Sunrise and sunset",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;SUNRISE&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 30px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.sunrise&quot; data-var-format=&quot;time&quot;&gt;7:58&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;SUNSET&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 30px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.sunset&quot; data-var-format=&quot;time&quot;&gt;15:54&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromRight",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.62)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.069Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.2,44.7&xywh=percent:3.5,22,50,12"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Part: The days after",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;THE DAYS AFTER&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromLeft",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.070Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.2,44.8&xywh=percent:0,0,100,100"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scrim",
+                "frametrail:attributes": {
+                    "text": "",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 600
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 500
+                        }
+                    },
+                    "zIndex": 2,
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "rgba(8, 28, 48, 0.5)"
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.071Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=36.9,44.7&xywh=percent:12,32,23,50"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Day 2",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 20px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day2.date&quot; data-var-format=&quot;weekday&quot;&gt;In two days&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 34px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day2.tmax&quot;&gt;5&lt;/span&gt;°&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromBottom",
+                            "duration": 550
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.86)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.072Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.15,44.7&xywh=percent:17.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300002_sun.svg",
+                "frametrail:name": "Sun",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "2",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day2.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.073Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.15,44.7&xywh=percent:17.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300003_cloud.svg",
+                "frametrail:name": "Cloud",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "3",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day2.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.074Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.15,44.7&xywh=percent:17.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day2.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.075Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.15,44.7&xywh=percent:17.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300005_snow.svg",
+                "frametrail:name": "Snow",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day2.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.076Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.35,44.7&xywh=percent:39,32,23,50"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Day 3",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 20px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day3.date&quot; data-var-format=&quot;weekday&quot;&gt;In three days&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 34px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day3.tmax&quot;&gt;4&lt;/span&gt;°&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromBottom",
+                            "duration": 550
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.86)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.077Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.6,44.7&xywh=percent:44.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300002_sun.svg",
+                "frametrail:name": "Sun",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "2",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day3.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.078Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.6,44.7&xywh=percent:44.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300003_cloud.svg",
+                "frametrail:name": "Cloud",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "3",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day3.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.079Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.6,44.7&xywh=percent:44.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day3.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.080Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.6,44.7&xywh=percent:44.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300005_snow.svg",
+                "frametrail:name": "Snow",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day3.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.081Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=37.8,44.7&xywh=percent:66,32,23,50"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Day 4",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 20px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day4.date&quot; data-var-format=&quot;weekday&quot;&gt;In four days&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 34px; font-weight: 700;&quot;&gt;&lt;span data-var=&quot;forecast.day4.tmax&quot;&gt;7&lt;/span&gt;°&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "slideFromBottom",
+                            "duration": 550
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "background": "rgba(8, 32, 54, 0.86)",
+                        "radius": 14,
+                        "padding": 18,
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.082Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=38.05,44.7&xywh=percent:71.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300002_sun.svg",
+                "frametrail:name": "Sun",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "2",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day4.sky": "clear"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.083Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=38.05,44.7&xywh=percent:71.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300003_cloud.svg",
+                "frametrail:name": "Cloud",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "3",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day4.sky": "cloudy"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.084Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=38.05,44.7&xywh=percent:71.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300004_rain.svg",
+                "frametrail:name": "Rain",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "4",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day4.sky": "rain"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.085Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=38.05,44.7&xywh=percent:71.875,43,11.25,20"
+                }
+            },
+            "body": {
+                "type": "Image",
+                "frametrail:type": "image",
+                "format": "image/svg+xml",
+                "source": "1_1796300005_snow.svg",
+                "frametrail:name": "Snow",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": "CC0",
+                "frametrail:licenseAttribution": "Made for this example",
+                "frametrail:resourceId": "5",
+                "frametrail:attributes": {
+                    "animation": {
+                        "in": {
+                            "preset": "popIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 300
+                        }
+                    },
+                    "zIndex": 8
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.day4.sky": "snow"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.086Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0.3,45&xywh=percent:3.5,88,19,7.5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "hotspot",
+                "format": "text/html",
+                "frametrail:name": "Change place",
+                "frametrail:thumb": null,
+                "frametrail:licenseType": null,
+                "frametrail:licenseAttribution": null,
+                "frametrail:attributes": {
+                    "text": "Change place",
+                    "shape": "rounded",
+                    "borderRadius": 30,
+                    "color": "#ffffff",
+                    "borderWidth": 2,
+                    "textColor": "#ffffff",
+                    "backgroundColor": "rgba(8, 32, 54, 0.7)",
+                    "pulse": false,
+                    "zIndex": 20,
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "set": {
+                        "place": null
+                    },
+                    "action": "jumpToTime",
+                    "actionTarget": 7.05
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "place": {
+                    "not": null
+                }
+            }
+        }
+    ]
+}

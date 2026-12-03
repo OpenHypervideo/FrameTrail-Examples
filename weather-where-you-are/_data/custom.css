@@ -1,0 +1,30 @@
+/* The Weather, Where You Are */
+
+/* Text on the sky stays readable */
+.overlayContainer .resourceDetail[data-type="text"] .textOverlayBody,
+.overlayContainer .resourceDetail[data-type="counter"] {
+    text-shadow: 0 2px 10px rgba(6, 28, 48, .55);
+}
+
+/* The question */
+.overlayContainer .resourceDetail[data-type="quiz"] .resourceContent {
+    border-radius: 14px;
+    background: rgba(8, 32, 54, .9);
+    padding: 16px;
+}
+.overlayContainer .resourceDetail[data-type="quiz"] .resourceQuizQuestion {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* The button on the sky: what takes clicks reads as a button */
+.overlayContainer .resourceDetail[data-type="hotspot"][data-shape="rounded"] .hotspot-label {
+    font-size: 1.35em;
+    font-weight: 600;
+}
+
+/* A value the forecast fills in keeps the look of the text around it; figures do not jump as they change */
+.overlayContainer [data-var] {
+    font-variant-numeric: tabular-nums;
+}

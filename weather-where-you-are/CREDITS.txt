@@ -1,0 +1,15 @@
+The Weather, Where You Are
+==========================
+
+Sky and weather symbols
+    Drawn in code for this example. Public domain (CC0).
+
+Narration
+    Text written for this example (CC0), German captions included. Spoken by a synthetic voice:
+    Kokoro-82M (Apache License 2.0), voice "af_heart", through kokoro-onnx (MIT).
+
+Forecast
+    Asked for by the viewer's browser, for the place they choose, from the weather service named in
+    _data/config.json (extensions → forecast → settings → api). The place's coordinates are sent to it;
+    for "Where I am now" those are the viewer's own position, rounded to about a kilometre.
+    When no forecast comes, the film shows a sample that is stored in it, and says so.

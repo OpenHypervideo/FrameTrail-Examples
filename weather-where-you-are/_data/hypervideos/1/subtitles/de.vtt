@@ -1,0 +1,95 @@
+WEBVTT
+
+{"now.daypart": "morning"}
+00:00:00.900 --> 00:00:02.070
+Guten Morgen.
+
+{"now.daypart": "afternoon"}
+00:00:00.900 --> 00:00:02.264
+Guten Tag.
+
+{"now.daypart": ["evening", "night"]}
+00:00:00.900 --> 00:00:02.087
+Guten Abend.
+
+00:00:02.464 --> 00:00:04.825
+Hier ist das Wetter von morgen, dort, wo Sie sind.
+
+{"forecast.sky": "clear"}
+00:00:08.900 --> 00:00:11.019
+Morgen bleibt der Himmel klar.
+
+{"forecast.sky": "cloudy"}
+00:00:08.900 --> 00:00:10.619
+Morgen bleibt es bewölkt.
+
+{"forecast.sky": "rain"}
+00:00:08.900 --> 00:00:10.553
+Morgen gibt es Regen.
+
+{"forecast.sky": "snow"}
+00:00:08.900 --> 00:00:10.493
+Morgen gibt es Schnee.
+
+{"forecast.temp": "cold"}
+00:00:11.219 --> 00:00:13.479
+Es wird kalt, ziehen Sie sich warm an.
+
+{"forecast.temp": "mild"}
+00:00:11.219 --> 00:00:12.950
+Die Temperaturen bleiben mild.
+
+{"forecast.temp": "warm"}
+00:00:11.219 --> 00:00:12.958
+Es wird angenehm warm.
+
+{"forecast.temp": "hot"}
+00:00:11.219 --> 00:00:13.471
+Es wird heiß, suchen Sie den Schatten.
+
+{"forecast.wind": "calm"}
+00:00:16.900 --> 00:00:18.649
+Es weht kaum Wind.
+
+{"forecast.wind": "breezy"}
+00:00:16.900 --> 00:00:19.090
+Tagsüber weht eine frische Brise.
+
+{"forecast.wind": "stormy"}
+00:00:16.900 --> 00:00:20.083
+Es kommen starke Böen. Seien Sie draußen vorsichtig.
+
+{"forecast.rain-time": "none"}
+00:00:23.900 --> 00:00:26.071
+Den Schirm können Sie zu Hause lassen.
+
+{"forecast.rain-time": "morning"}
+00:00:23.900 --> 00:00:26.250
+Regen ist am Vormittag am wahrscheinlichsten.
+
+{"forecast.rain-time": "afternoon"}
+00:00:23.900 --> 00:00:26.408
+Regen ist am Nachmittag am wahrscheinlichsten.
+
+{"forecast.rain-time": "all-day"}
+00:00:23.900 --> 00:00:26.252
+Rechnen Sie den ganzen Tag immer wieder mit Regen.
+
+00:00:29.900 --> 00:00:33.181
+Sonnenschein, Sonnenaufgang und Sonnenuntergang sehen Sie im Bild.
+
+{"forecast.trend": "warmer"}
+00:00:36.900 --> 00:00:38.808
+Die Tage danach werden wärmer.
+
+{"forecast.trend": "cooler"}
+00:00:36.900 --> 00:00:38.751
+Die Tage danach werden kühler.
+
+{"forecast.trend": "same"}
+00:00:36.900 --> 00:00:39.129
+Die Tage danach bleiben ähnlich.
+
+00:00:39.329 --> 00:00:41.715
+Das war Ihr Wetter. Bis morgen.
+
