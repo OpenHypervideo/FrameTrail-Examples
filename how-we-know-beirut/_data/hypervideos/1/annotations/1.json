@@ -119,7 +119,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=7,24"
+                "value": "t=7,16"
             }
         },
         "body": {
@@ -198,7 +198,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=16,30"
+                "value": "t=16,24"
             }
         },
         "body": {
