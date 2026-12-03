@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta http-equiv="cache-control" content="no-cache">
+    <title>Annotation Explorer (2021) - FrameTrail Demo</title>
+    <link rel="stylesheet" href="frametrail/frametrail.min.css">
+    <link rel="stylesheet" href="explorer/explorer.css">
+    <script src="frametrail/frametrail.min.js"></script>
+    <script src="explorer/explorer.js" defer></script>
+</head>
+<body data-legend="true" data-colors="true" data-scale="false" data-charts="true" data-view="movie">
+
+    <header id="xpHeader">
+        <div class="xpBrand">
+            <h1>Annotation Explorer</h1>
+            <a href="index.html" title="The same films as FrameTrail hypervideos">Film Analysis</a>
+        </div>
+        <div id="xpPills" aria-label="Queries"></div>
+        <div class="xpTools" id="xpTools" hidden>
+            <button type="button" class="xpButton" id="xpClear">Clear Workspace</button>
+            <label class="xpSwitch"><input type="checkbox" data-ui="legend"><span></span>Legend</label>
+            <label class="xpSwitch"><input type="checkbox" data-ui="colors"><span></span>Colors</label>
+            <label class="xpSwitch"><input type="checkbox" data-ui="scale"><span></span>Scale</label>
+            <label class="xpSwitch"><input type="checkbox" data-ui="charts"><span></span>Charts</label>
+            <button type="button" class="xpButton xpIconButton" id="xpOrder" title="Order in Timeline"><span class="icon-list-numbered"></span></button>
+            <div class="xpPair" role="group" aria-label="View">
+                <button type="button" class="xpButton" data-view="list">List</button>
+                <button type="button" class="xpButton" data-view="movie">Player</button>
+            </div>
+            <div class="xpPair" role="group" aria-label="Unit">
+                <button type="button" class="xpButton" data-unit="scene">Scenes</button>
+                <button type="button" class="xpButton" data-unit="movie">Movie</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="xpBody">
+
+        <aside id="xpSidebar">
+            <div class="xpSidebarScroll">
+                <div class="xpTabs" role="tablist">
+                    <button type="button" role="tab" data-tab="movie" aria-selected="true" title="Annotations of movies, scenes and types"><span class="icon-hypervideo"></span></button>
+                    <button type="button" role="tab" data-tab="text" aria-selected="false" title="Text search"><span class="icon-search"></span></button>
+                    <button type="button" role="tab" data-tab="value" aria-selected="false" title="Value search"><span class="icon-tag"></span></button>
+                </div>
+                <form class="xpPanel" data-panel="movie">
+                    <label>Movies<div data-field="movies"></div></label>
+                    <label>Scenes<div data-field="scenes"></div></label>
+                    <label>Annotation types<div data-field="types"></div></label>
+                    <button type="submit" class="xpButton xpSubmit">Show annotations</button>
+                </form>
+                <form class="xpPanel" data-panel="text" hidden>
+                    <label>Movies<div data-field="textMovies"></div></label>
+                    <label>Text<input type="text" id="xpText" placeholder="Search in annotation texts" autocomplete="off"></label>
+                    <label class="xpCheck"><input type="checkbox" id="xpWhole"> Whole words only</label>
+                    <button type="submit" class="xpButton xpSubmit">Search text</button>
+                </form>
+                <form class="xpPanel" data-panel="value" hidden>
+                    <label>Movies<div data-field="valueMovies"></div></label>
+                    <div id="xpValueFields"></div>
+                    <button type="button" class="xpLink" id="xpAddValue">+ and at the same time</button>
+                    <button type="submit" class="xpButton xpSubmit">Search values</button>
+                </form>
+
+                <section class="xpTree">
+                    <h2>Movies</h2>
+                    <p class="xpTreeLinks" data-tree="movies"><button type="button" data-do="all">Select all</button><button type="button" data-do="none">none</button><button type="button" data-do="open">Expand</button><button type="button" data-do="close">collapse</button></p>
+                    <ul id="xpMovieTree"></ul>
+                </section>
+                <section class="xpTree">
+                    <h2>Annotation Types and Values</h2>
+                    <p class="xpTreeLinks" data-tree="types"><button type="button" data-do="all">Select all</button><button type="button" data-do="none">none</button><button type="button" data-do="open">Expand</button><button type="button" data-do="close">collapse</button></p>
+                    <ul id="xpTypeTree"></ul>
+                </section>
+            </div>
+            <button type="button" id="xpSidebarToggle" title="Hide or show the sidebar"><span class="icon-angle-left"></span></button>
+        </aside>
+
+        <main id="xpMain">
+
+            <section id="xpIntro">
+                <h2>Query, compare and read film annotations</h2>
+                <p>This is a rebuild of the <a href="https://projectada.github.io/" target="_blank" rel="noopener">AdA project</a>'s Annotation Explorer on today's FrameTrail, with six films of its corpus. To see annotations, choose one or more annotation types of one or more movies and scenes on the left, or search for text or for values that occur at the same time.</p>
+                <p>The two Occupy Wall Street films can be played. The four feature films are protected by copyright: their annotations are shown without a picture. A large query (all types of a whole feature film) takes a few seconds.</p>
+                <p class="xpSmall">The original Annotation Explorer was a joint work of the Semantic Technologies group of HPI Potsdam, the film studies department of FU Berlin, and Joscha Jäger, the author of FrameTrail. Annotations and ontology: AdA project, CC BY-SA 3.0.</p>
+                <h3>Example queries</h3>
+                <div id="xpExamples"></div>
+            </section>
+
+            <section id="xpResults" hidden>
+                <div id="xpStage"></div>
+                <footer id="xpFooter" hidden>
+                    <button type="button" class="xpButton xpIconButton" id="xpPrev" title="Previous"><span class="icon-angle-left"></span></button>
+                    <div id="xpIndicators"></div>
+                    <button type="button" class="xpButton xpIconButton" id="xpNext" title="Next"><span class="icon-angle-right"></span></button>
+                    <span id="xpCount"></span>
+                </footer>
+            </section>
+
+            <div id="xpEngines" aria-hidden="true"></div>
+
+            <div id="xpLoading" hidden><span class="xpSpinner"></span><span id="xpLoadingText">Loading …</span></div>
+
+        </main>
+
+    </div>
+
+    <dialog id="xpOrderDialog">
+        <h2>Order in Timeline</h2>
+        <p>Annotation types listed here come first, in this order. The others follow in the order of the ontology.</p>
+        <ol id="xpOrderList"></ol>
+        <p><select id="xpOrderAdd"><option value="">Add an annotation type …</option></select></p>
+        <p class="xpDialogButtons"><button type="button" class="xpButton" id="xpOrderReset">Reset</button><button type="button" class="xpButton" id="xpOrderClose">Done</button></p>
+    </dialog>
+
+</body>
+</html>

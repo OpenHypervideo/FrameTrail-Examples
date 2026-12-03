@@ -1,0 +1,1610 @@
+{
+    "levels": [
+        {
+            "id": "Segmentation",
+            "name": "Segmentation",
+            "description": "Perceived units that structure the flow of film experience. ‘Perceived’ aims at excluding intended structural units from paratexts (DVD chapters, screenplays) and focuses instead on experienced figurations. These units can appear on the meso-level (scenes), as well as on the micro-level (cinematic expressive movements, see Kappelhoff: Matrix der Gefühle, 2004, Kappelhoff: Kognition und Reflexion, 2018).",
+            "types": [
+                {
+                    "id": "ada-scene",
+                    "fullName": "Seg | Scene",
+                    "number": 77
+                }
+            ]
+        },
+        {
+            "id": "Language",
+            "name": "Language",
+            "description": "Semantic dimension of language use: transcriptions of all significant instances of written or spoken word. Background murmurs and text inserts too complex or too small are excluded.",
+            "types": [
+                {
+                    "id": "ada-dialoguetext",
+                    "fullName": "Lg | Dialogue Text",
+                    "number": 48
+                },
+                {
+                    "id": "ada-textdiegetic",
+                    "fullName": "Lg | Text Diegetic",
+                    "number": 49
+                },
+                {
+                    "id": "ada-textnondiegetic",
+                    "fullName": "Lg | Text Nondiegetic",
+                    "number": 50
+                }
+            ]
+        },
+        {
+            "id": "ImageComposition",
+            "name": "Image Composition",
+            "description": "Aesthetic parameters that concern individual (and segments of) shots as graphic surfaces – as arrangements and connections of formal elements. From visual patterns and colour design to the movements of the objects within the frame. All visual effects that refer directly to the camera as viewer and agent are annotated in ‘camera’.",
+            "types": [
+                {
+                    "id": "ada-fieldsize",
+                    "fullName": "ImCo | Field Size",
+                    "number": 33
+                },
+                {
+                    "id": "ada-imagebrightness",
+                    "fullName": "ImCo | Image Brightness",
+                    "number": 34
+                },
+                {
+                    "id": "ada-colourrange",
+                    "fullName": "ImCo | Colour Range",
+                    "number": 39
+                },
+                {
+                    "id": "ada-imageintrinsicmovement",
+                    "fullName": "ImCo | Image Intrinsic Movement",
+                    "number": 45
+                },
+                {
+                    "id": "ada-dominantmovementdirection",
+                    "fullName": "ImCo | Dominant Movement Direction",
+                    "number": 46
+                }
+            ]
+        },
+        {
+            "id": "Camera",
+            "name": "Camera",
+            "description": "Visual traits that refer directly to the camera view as a sensory extension with its own corporeality: from interactions of the camera in its surroundings (e.g. camera movements) to image traits that refer directly to the mechanical eye (e.g. focus shifts or fast forwards). Crucial here is the viewing impression and not the production techniques, therefore the (digital or analogue) simulation of camera views is included.",
+            "types": [
+                {
+                    "id": "ada-recordingplaybackspeed",
+                    "fullName": "Cam | Recording/Playback Speed",
+                    "number": 22
+                },
+                {
+                    "id": "ada-cameramovementdirection",
+                    "fullName": "Cam | Camera Movement Direction",
+                    "number": 28
+                },
+                {
+                    "id": "ada-cameraangle",
+                    "fullName": "Cam | Camera Angle",
+                    "number": 29
+                }
+            ]
+        },
+        {
+            "id": "Montage",
+            "name": "Montage",
+            "description": "Staging strategies that only result from the interrelation of two or more shots. Montage refers here to the cutting of subsequent or co-occurring shots, as well as to the assemblage of sequences as temporal gestalts. The emphasis is on the visual editing, sound editing is primarily annotated under ‘acoustics’.",
+            "types": [
+                {
+                    "id": "ada-shot",
+                    "fullName": "Montg | Shot",
+                    "number": 51
+                },
+                {
+                    "id": "ada-shotduration",
+                    "fullName": "Montg | Shot Duration",
+                    "number": 52
+                },
+                {
+                    "id": "ada-montagefiguremacro",
+                    "fullName": "Montg | Montage Figure Macro",
+                    "number": 53
+                }
+            ]
+        },
+        {
+            "id": "Acoustics",
+            "name": "Acoustics",
+            "description": "This level encompasses all annotation types that refer to the staging of expressive acoustic phenomena like music, sound design, or the expressive qualities of spoken language.",
+            "types": [
+                {
+                    "id": "ada-volume",
+                    "fullName": "As | Volume",
+                    "number": 0
+                },
+                {
+                    "id": "ada-dialogueemotion",
+                    "fullName": "As | Dialogue Emotion",
+                    "number": 1
+                },
+                {
+                    "id": "ada-soundgesturedynamics",
+                    "fullName": "As | Sound Gesture Dynamics",
+                    "number": 4
+                },
+                {
+                    "id": "ada-musicmood",
+                    "fullName": "As | Music Mood",
+                    "number": 14
+                }
+            ]
+        },
+        {
+            "id": "BodilyExpressivity",
+            "name": "Bodily Expressivity",
+            "description": "Expressivity of bodies that are perceived as communicating bodies (e.g. humans, animals, anthropomorphic machines). The expressivity is not understood as a speculation about an assumed subjectivity, but as perceived surface phenomena of gestures, facial expressions and postures.",
+            "types": [
+                {
+                    "id": "ada-bodylanguageemotion",
+                    "fullName": "BodExp | Body Language Emotion",
+                    "number": 20
+                }
+            ]
+        },
+        {
+            "id": "Motifs",
+            "name": "Motifs",
+            "description": "Basic categorisation of representation, e.g. objects, figures, and places, within a film. From motif classifications (person, group, mass, etc.) to persons of interest (e.g. George W. Bush, Michael Moore, Judith Rakers) to research-question-specific key visuals and sounds (recurring motifs within a corpus).",
+            "types": [
+                {
+                    "id": "ada-setting",
+                    "fullName": "Motf | Setting",
+                    "number": 60
+                },
+                {
+                    "id": "ada-imagecontent",
+                    "fullName": "Motf | Image Content",
+                    "number": 61
+                }
+            ]
+        },
+        {
+            "id": "AutomatedAnalysis",
+            "name": "Automated Video Analysis",
+            "description": "Annotations generated by AdA audio-visual analysis tools.",
+            "types": [
+                {
+                    "id": "ada-shotdetection",
+                    "fullName": "Auto | shotdetection",
+                    "number": 100
+                },
+                {
+                    "id": "ada-motiondynamics",
+                    "fullName": "Auto | motion_dynamics",
+                    "number": 101
+                },
+                {
+                    "id": "ada-deepspeech",
+                    "fullName": "Auto | deepspeech",
+                    "number": 102
+                },
+                {
+                    "id": "ada-im2txt",
+                    "fullName": "Auto | im2txt",
+                    "number": 104
+                },
+                {
+                    "id": "ada-densecap",
+                    "fullName": "Auto | densecap",
+                    "number": 105
+                },
+                {
+                    "id": "ada-soundenvelope",
+                    "fullName": "Auto | soundenvelope",
+                    "number": 106
+                },
+                {
+                    "id": "ada-yamnetmusic",
+                    "fullName": "Auto | yamnet_music",
+                    "number": 107
+                },
+                {
+                    "id": "ada-yamnetspeech",
+                    "fullName": "Auto | yamnet_speech",
+                    "number": 108
+                },
+                {
+                    "id": "ada-yamnetsilence",
+                    "fullName": "Auto | yamnet_silence",
+                    "number": 109
+                },
+                {
+                    "id": "ada-yamnetother",
+                    "fullName": "Auto | yamnet_other",
+                    "number": 110
+                }
+            ]
+        }
+    ],
+    "corpusTypes": [
+        "ada-dialogueemotion",
+        "ada-musicmood",
+        "ada-soundgesturedynamics",
+        "ada-volume",
+        "ada-bodylanguageemotion",
+        "ada-cameraangle",
+        "ada-cameramovementdirection",
+        "ada-recordingplaybackspeed",
+        "ada-colourrange",
+        "ada-dominantmovementdirection",
+        "ada-fieldsize",
+        "ada-imagebrightness",
+        "ada-imageintrinsicmovement",
+        "ada-dialoguetext",
+        "ada-montagefiguremacro",
+        "ada-shot",
+        "ada-shotduration",
+        "ada-imagecontent",
+        "ada-setting",
+        "ada-scene"
+    ],
+    "autoTypes": [
+        "ada-shotdetection",
+        "ada-motiondynamics",
+        "ada-deepspeech",
+        "ada-im2txt",
+        "ada-densecap",
+        "ada-soundenvelope",
+        "ada-yamnetmusic",
+        "ada-yamnetspeech",
+        "ada-yamnetsilence",
+        "ada-yamnetother"
+    ],
+    "valueNumbers": {
+        "ada-fieldsize-extreme-long-shot": 141,
+        "ada-fieldsize-long-shot": 142,
+        "ada-fieldsize-medium-long-shot": 143,
+        "ada-fieldsize-medium-shot": 144,
+        "ada-fieldsize-medium-closeup": 145,
+        "ada-fieldsize-shoulder-closeup": 146,
+        "ada-fieldsize-closeup": 147,
+        "ada-fieldsize-extreme-closeup": 148,
+        "ada-fieldsize-neither": 149,
+        "ada-imagebrightness-dark": 150,
+        "ada-imagebrightness-medium": 151,
+        "ada-imagebrightness-bright": 152,
+        "ada-imagebrightness-bright-dark": 153,
+        "ada-colourrange-red": 177,
+        "ada-colourrange-darkred": 178,
+        "ada-colourrange-tomato": 179,
+        "ada-colourrange-firebrick": 180,
+        "ada-colourrange-crimson": 181,
+        "ada-colourrange-blue": 182,
+        "ada-colourrange-skyblue": 183,
+        "ada-colourrange-royalblue": 184,
+        "ada-colourrange-darkblue": 185,
+        "ada-colourrange-steelblue": 186,
+        "ada-colourrange-cyan": 187,
+        "ada-colourrange-darkcyan": 188,
+        "ada-colourrange-aquamarine": 189,
+        "ada-colourrange-green": 190,
+        "ada-colourrange-darkgreen": 191,
+        "ada-colourrange-greenyellow": 192,
+        "ada-colourrange-olivedrab": 193,
+        "ada-colourrange-darkolivegreen": 194,
+        "ada-colourrange-khaki": 195,
+        "ada-colourrange-darkkhaki": 196,
+        "ada-colourrange-saddlebrown": 197,
+        "ada-colourrange-sandybrown": 198,
+        "ada-colourrange-gold": 199,
+        "ada-colourrange-goldenrod": 200,
+        "ada-colourrange-yellow": 201,
+        "ada-colourrange-orange": 202,
+        "ada-colourrange-darkorange": 203,
+        "ada-colourrange-coral": 204,
+        "ada-colourrange-salmon": 205,
+        "ada-colourrange-pink": 206,
+        "ada-colourrange-deeppink": 207,
+        "ada-colourrange-violet": 208,
+        "ada-colourrange-purple": 209,
+        "ada-colourrange-purple4": 210,
+        "ada-colourrange-magenta": 211,
+        "ada-colourrange-wheat1": 212,
+        "ada-colourrange-antiquewhite": 213,
+        "ada-colourrange-ivory": 214,
+        "ada-colourrange-white": 215,
+        "ada-colourrange-grey": 216,
+        "ada-colourrange-lightgrey": 217,
+        "ada-colourrange-dimgrey": 218,
+        "ada-colourrange-silver": 219,
+        "ada-colourrange-black": 220,
+        "ada-imageintrinsicmovement-0": 298,
+        "ada-imageintrinsicmovement-1": 299,
+        "ada-imageintrinsicmovement-2": 300,
+        "ada-imageintrinsicmovement-3": 301,
+        "ada-dominantmovementdirection-left": 302,
+        "ada-dominantmovementdirection-right": 303,
+        "ada-dominantmovementdirection-up": 304,
+        "ada-dominantmovementdirection-down": 305,
+        "ada-dominantmovementdirection-towards": 306,
+        "ada-dominantmovementdirection-away": 307,
+        "ada-dominantmovementdirection-undirected": 308,
+        "ada-dominantmovementdirection-inward": 309,
+        "ada-dominantmovementdirection-outward": 310,
+        "ada-dominantmovementdirection-spin": 311,
+        "ada-recordingplaybackspeed-slow-motion": 89,
+        "ada-recordingplaybackspeed-timelapse": 90,
+        "ada-recordingplaybackspeed-still": 91,
+        "ada-recordingplaybackspeed-freeze": 92,
+        "ada-recordingplaybackspeed-backwards": 93,
+        "ada-recordingplaybackspeed-normal": 94,
+        "ada-cameramovementdirection-left": 115,
+        "ada-cameramovementdirection-right": 116,
+        "ada-cameramovementdirection-up": 117,
+        "ada-cameramovementdirection-down": 118,
+        "ada-cameramovementdirection-forward": 119,
+        "ada-cameramovementdirection-back": 120,
+        "ada-cameramovementdirection-circle": 121,
+        "ada-cameramovementdirection-canted": 122,
+        "ada-cameramovementdirection-undirected": 123,
+        "ada-cameraangle-extreme-high-angle": 124,
+        "ada-cameraangle-high-angle": 125,
+        "ada-cameraangle-straight-angle": 126,
+        "ada-cameraangle-low-angle": 127,
+        "ada-cameraangle-extreme-low-angle": 128,
+        "ada-cameraangle-neither": 129,
+        "ada-montagefiguremacro-cross-cut": 316,
+        "ada-montagefiguremacro-shot-reverse-shot": 317,
+        "ada-montagefiguremacro-continuity": 318,
+        "ada-montagefiguremacro-montage": 319,
+        "ada-montagefiguremacro-circular": 320,
+        "ada-montagefiguremacro-framing": 321,
+        "ada-montagefiguremacro-sequence-shot": 322,
+        "ada-dialogueemotion-neutral": 0,
+        "ada-dialogueemotion-angry": 1,
+        "ada-dialogueemotion-caring": 2,
+        "ada-dialogueemotion-confident": 3,
+        "ada-dialogueemotion-disgusted": 4,
+        "ada-dialogueemotion-insecure": 5,
+        "ada-dialogueemotion-joyful": 6,
+        "ada-dialogueemotion-relaxed": 7,
+        "ada-dialogueemotion-sad": 8,
+        "ada-dialogueemotion-scared": 9,
+        "ada-dialogueemotion-suffering": 10,
+        "ada-dialogueemotion-surprised": 11,
+        "ada-soundgesturedynamics-swell": 23,
+        "ada-soundgesturedynamics-subside": 24,
+        "ada-soundgesturedynamics-whirring": 25,
+        "ada-soundgesturedynamics-explosive": 26,
+        "ada-soundgesturedynamics-pause": 27,
+        "ada-musicmood-neutral": 47,
+        "ada-musicmood-tense": 48,
+        "ada-musicmood-happy": 49,
+        "ada-musicmood-sad": 50,
+        "ada-musicmood-aggressive": 51,
+        "ada-bodylanguageemotion-neutral": 72,
+        "ada-bodylanguageemotion-angry": 73,
+        "ada-bodylanguageemotion-caring": 74,
+        "ada-bodylanguageemotion-confident": 75,
+        "ada-bodylanguageemotion-disgusted": 76,
+        "ada-bodylanguageemotion-insecure": 77,
+        "ada-bodylanguageemotion-joyful": 78,
+        "ada-bodylanguageemotion-relaxed": 79,
+        "ada-bodylanguageemotion-sad": 80,
+        "ada-bodylanguageemotion-scared": 81,
+        "ada-bodylanguageemotion-suffering": 82,
+        "ada-bodylanguageemotion-surprised": 83,
+        "ada-setting-interior": 369,
+        "ada-setting-exterior": 370,
+        "ada-setting-day": 371,
+        "ada-setting-night": 372,
+        "ada-setting-twilight": 373,
+        "ada-setting-nature": 374,
+        "ada-setting-rural": 375,
+        "ada-setting-suburban": 376,
+        "ada-setting-urban": 377,
+        "ada-imagecontent-person": 378,
+        "ada-imagecontent-group": 379,
+        "ada-imagecontent-mass": 380,
+        "ada-imagecontent-object": 381,
+        "ada-imagecontent-non-human-being": 382,
+        "ada-imagecontent-writing": 383,
+        "ada-imagecontent-location": 384,
+        "ada-imagecontent-graphics": 385
+    },
+    "films": [
+        {
+            "id": "1",
+            "ada": "39953b6ccea8c49b0a119f1715aab20818e4564cc4b2c2e8567722c9f418f1b9",
+            "number": 74,
+            "title": "Occupy Wall Street",
+            "year": 2011,
+            "director": "Sem Maltsev",
+            "category": "Documentary",
+            "abstract": "Occupy Wall Street (OWS) is an ongoing series of demonstrations in New York City based in Zuccotti Park in the Wall Street financial district. Initiated by the Canadian activist group Adbusters, the protests were inspired by the Arab Spring movement, especially Cairo's Tahrir Square protests, and the Spanish Indignants. The participants' slogan \"We are the 99%\" refers to the difference in wealth between the top 1% and the other citizens of the United States. They are mainly protesting social and economic inequality, corporate greed, and the power and influence of corporations, particularly from the financial service sector, and of lobbyists, over government. By October 9, similar demonstrations were either ongoing or had been held in 70 major cities and over 600 communities in the U.S., including the estimated 100,000 people who demonstrated on October 15.Internationally, other \"Occupy\" protests have modeled themselves after Occupy Wall Street, in over 900 cities worldwide.",
+            "duration": 96.317,
+            "annotations": 701,
+            "counts": {
+                "ada-scene": 1,
+                "ada-dialoguetext": 24,
+                "ada-textdiegetic": 1,
+                "ada-textnondiegetic": 1,
+                "ada-fieldsize": 48,
+                "ada-imagebrightness": 48,
+                "ada-colourrange": 18,
+                "ada-imageintrinsicmovement": 48,
+                "ada-dominantmovementdirection": 14,
+                "ada-recordingplaybackspeed": 1,
+                "ada-cameramovementdirection": 42,
+                "ada-cameraangle": 44,
+                "ada-shot": 48,
+                "ada-shotduration": 48,
+                "ada-montagefiguremacro": 1,
+                "ada-volume": 1,
+                "ada-dialogueemotion": 24,
+                "ada-musicmood": 2,
+                "ada-bodylanguageemotion": 30,
+                "ada-setting": 33,
+                "ada-imagecontent": 45,
+                "ada-shotdetection": 48,
+                "ada-motiondynamics": 1,
+                "ada-deepspeech": 31,
+                "ada-im2txt": 45,
+                "ada-densecap": 39,
+                "ada-soundenvelope": 1,
+                "ada-yamnetmusic": 4,
+                "ada-yamnetspeech": 3,
+                "ada-yamnetsilence": 2,
+                "ada-yamnetother": 5
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Occupy Wall Street",
+                    "start": 0.0,
+                    "end": 96.317,
+                    "ada": "267f1338-7180-11e9-8f47-0242ac130003"
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "ada": "6ffaf51e5040724cd40c4411fcb872474b653710e9c88271ec98efe549c71e01",
+            "number": 75,
+            "title": "Where Do We Go From Here? Occupy Wall St.",
+            "year": 2011,
+            "director": "Ed David",
+            "category": "Documentary",
+            "abstract": "\"Where Do We Go From Here?\" On the one month anniversary of Occupy Wall Street, I went to Liberty Plaza to find out where the movement will go next.",
+            "duration": 191.584,
+            "annotations": 533,
+            "counts": {
+                "ada-scene": 1,
+                "ada-dialoguetext": 13,
+                "ada-fieldsize": 39,
+                "ada-imagebrightness": 14,
+                "ada-colourrange": 13,
+                "ada-imageintrinsicmovement": 39,
+                "ada-dominantmovementdirection": 38,
+                "ada-recordingplaybackspeed": 1,
+                "ada-cameramovementdirection": 39,
+                "ada-cameraangle": 40,
+                "ada-shot": 40,
+                "ada-shotduration": 40,
+                "ada-montagefiguremacro": 6,
+                "ada-volume": 2,
+                "ada-dialogueemotion": 13,
+                "ada-soundgesturedynamics": 2,
+                "ada-musicmood": 1,
+                "ada-setting": 1,
+                "ada-imagecontent": 39,
+                "ada-shotdetection": 44,
+                "ada-motiondynamics": 1,
+                "ada-im2txt": 40,
+                "ada-densecap": 37,
+                "ada-soundenvelope": 2,
+                "ada-yamnetmusic": 16,
+                "ada-yamnetspeech": 6,
+                "ada-yamnetother": 6
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Where do we go from here?",
+                    "start": 0.0,
+                    "end": 191.583,
+                    "ada": "2709ecb4-d630-11ea-93ad-001c426b8427"
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "ada": "294704ee3bd55a6888235ae7721120c29522eddd3cc273cc8365fa0eef2ac56d",
+            "number": 60,
+            "title": "The Company Men",
+            "year": 2010,
+            "director": "John Wells",
+            "category": "Feature Film",
+            "abstract": "The story centers on a year in the life of three men trying to survive a round of corporate downsizing at a major company - and how that affects them, their families, and their communities.",
+            "duration": 6033.323,
+            "annotations": 7904,
+            "counts": {
+                "ada-dialoguetext": 1022,
+                "ada-textdiegetic": 3,
+                "ada-fieldsize": 1205,
+                "ada-imagebrightness": 361,
+                "ada-imageintrinsicmovement": 1162,
+                "ada-shotduration": 1205,
+                "ada-volume": 61,
+                "ada-dialogueemotion": 1084,
+                "ada-musicmood": 50,
+                "ada-shotdetection": 1255,
+                "ada-motiondynamics": 1,
+                "ada-deepspeech": 2,
+                "ada-soundenvelope": 61,
+                "ada-yamnetmusic": 138,
+                "ada-yamnetspeech": 294
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Getting ready for work in times of crisis",
+                    "start": 0.0,
+                    "end": 137.9,
+                    "ada": "ed4b9528-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "02",
+                    "title": "Bobby getting fired",
+                    "start": 137.9,
+                    "end": 257.82,
+                    "ada": "ed4df9f8-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "03",
+                    "title": "Expecting no growth",
+                    "start": 257.82,
+                    "end": 355.58,
+                    "ada": "ed4f8a2a-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "04",
+                    "title": "Packing up and leaving the office",
+                    "start": 355.58,
+                    "end": 452.42,
+                    "ada": "ed504550-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "05",
+                    "title": "Genes confronts the big boss",
+                    "start": 452.42,
+                    "end": 599.38,
+                    "ada": "ed51436a-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "06",
+                    "title": "Bobby and his wife",
+                    "start": 599.38,
+                    "end": 724.58,
+                    "ada": "ed52818a-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "07",
+                    "title": "Phil and his wife",
+                    "start": 724.58,
+                    "end": 846.5,
+                    "ada": "ed536cf8-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "08",
+                    "title": "Gene and his wife",
+                    "start": 846.5,
+                    "end": 899.62,
+                    "ada": "ed5446f0-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "09",
+                    "title": "Barbecue at Jack’s ",
+                    "start": 899.62,
+                    "end": 1001.18,
+                    "ada": "ed54c940-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "10",
+                    "title": "Man of the year",
+                    "start": 1001.18,
+                    "end": 1080.94,
+                    "ada": "ed559dfc-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "11",
+                    "title": "Dealing with dismissals",
+                    "start": 1080.94,
+                    "end": 1320.82,
+                    "ada": "ed568492-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "12",
+                    "title": "Bobby being angry",
+                    "start": 1320.82,
+                    "end": 1502.22,
+                    "ada": "ed5a3e16-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "13",
+                    "title": "Gene having doubts",
+                    "start": 1502.22,
+                    "end": 1624.82,
+                    "ada": "ed5bb6f6-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "14",
+                    "title": "Fear for the job, fear for the house",
+                    "start": 1624.82,
+                    "end": 1765.82,
+                    "ada": "ed5cc5aa-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "15",
+                    "title": "Bobby IS highly employable",
+                    "start": 1765.82,
+                    "end": 1872.1,
+                    "ada": "ed5db140-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "16",
+                    "title": "Gene's \"lunch\" with Sally",
+                    "start": 1872.1,
+                    "end": 1943.5,
+                    "ada": "ed5e7c4c-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "17",
+                    "title": "New motivation for Bobby",
+                    "start": 1943.5,
+                    "end": 2049.22,
+                    "ada": "ed5f1eb8-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "18",
+                    "title": "New headquarters for the bosses",
+                    "start": 2049.22,
+                    "end": 2113.14,
+                    "ada": "ed604540-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "19",
+                    "title": "Don't worry about dad",
+                    "start": 2113.14,
+                    "end": 2239.3,
+                    "ada": "ed608ee2-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "20",
+                    "title": "We lost Royal Caribbean",
+                    "start": 2239.3,
+                    "end": 2260.1,
+                    "ada": "ed61161e-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "21",
+                    "title": "God, please help daddy find a job",
+                    "start": 2260.1,
+                    "end": 2414.82,
+                    "ada": "ed61541c-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "22",
+                    "title": "I'm not selling the building",
+                    "start": 2414.82,
+                    "end": 2510.62,
+                    "ada": "ed6338a4-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "23",
+                    "title": "Pillow talk I",
+                    "start": 2510.62,
+                    "end": 2625.66,
+                    "ada": "ed64d024-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "24",
+                    "title": "Pillow talk II",
+                    "start": 2625.66,
+                    "end": 2683.82,
+                    "ada": "ed65210a-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "25",
+                    "title": "We can't afford golf",
+                    "start": 2683.82,
+                    "end": 2873.46,
+                    "ada": "ed659f4a-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "26",
+                    "title": "Ethics - who should be fired?",
+                    "start": 2873.46,
+                    "end": 2922.58,
+                    "ada": "ed671398-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "27",
+                    "title": "Bobby's last pay check",
+                    "start": 2922.58,
+                    "end": 3103.86,
+                    "ada": "ed67d6c0-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "28",
+                    "title": "You too? Phil and Gene get fired",
+                    "start": 3103.86,
+                    "end": 3299.923,
+                    "ada": "ed69aca2-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "29",
+                    "title": "Phil at the outplacement office",
+                    "start": 3299.923,
+                    "end": 3422.14,
+                    "ada": "ed6ac902-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "30",
+                    "title": "Bobby can't pay the bills﻿",
+                    "start": 3422.14,
+                    "end": 3513.7,
+                    "ada": "ed6c6ca8-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "31",
+                    "title": "Working hard as a carpenter",
+                    "start": 3513.7,
+                    "end": 3765.18,
+                    "ada": "ed6c8e72-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "32",
+                    "title": "Jobless Gene",
+                    "start": 3765.18,
+                    "end": 3809.94,
+                    "ada": "ed6e5f0e-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "33",
+                    "title": "Phil waiting in line for job interviews",
+                    "start": 3809.94,
+                    "end": 3841.66,
+                    "ada": "ed6e80d8-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "34",
+                    "title": "Bobby's first pay check",
+                    "start": 3841.66,
+                    "end": 3893.66,
+                    "ada": "ed6ea6d0-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "35",
+                    "title": "Gene wining",
+                    "start": 3893.66,
+                    "end": 3916.62,
+                    "ada": "ed6efb62-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "36",
+                    "title": "Moving back to the parents' house",
+                    "start": 3916.62,
+                    "end": 3995.7,
+                    "ada": "ed6f3e10-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "37",
+                    "title": "Gene discussing his future with his son",
+                    "start": 3995.7,
+                    "end": 4063.5,
+                    "ada": "ed6fbdc2-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "38",
+                    "title": "Contruction work promotion",
+                    "start": 4063.5,
+                    "end": 4210.18,
+                    "ada": "ed7071d6-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "39",
+                    "title": "Pubtalk",
+                    "start": 4210.18,
+                    "end": 4301.7,
+                    "ada": "ed72a79e-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "40",
+                    "title": "Wrong date",
+                    "start": 4301.7,
+                    "end": 4496.5,
+                    "ada": "ed72f79e-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "41",
+                    "title": "My life is over and no one noticed",
+                    "start": 4496.5,
+                    "end": 4715.549,
+                    "ada": "ed741764-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "42",
+                    "title": "A good boss cares for his employees",
+                    "start": 4715.549,
+                    "end": 4767.42,
+                    "ada": "ed752aa0-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "43",
+                    "title": "Everything is gone",
+                    "start": 4767.42,
+                    "end": 5076.66,
+                    "ada": "ed7550a2-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "44",
+                    "title": "Sorry, I let you down, Maggie",
+                    "start": 5076.66,
+                    "end": 5166.54,
+                    "ada": "ed766726-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "45",
+                    "title": "My best friend fired me",
+                    "start": 5166.54,
+                    "end": 5256.46,
+                    "ada": "ed770a64-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "46",
+                    "title": "You better take the job",
+                    "start": 5256.46,
+                    "end": 5497.78,
+                    "ada": "ed780950-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "47",
+                    "title": "New office",
+                    "start": 5497.78,
+                    "end": 5593.38,
+                    "ada": "ed7a8fae-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "48",
+                    "title": "New job",
+                    "start": 5593.38,
+                    "end": 5777.82,
+                    "ada": "ed7b58d0-717f-11e9-99b8-0242ac130003"
+                },
+                {
+                    "number": "49",
+                    "title": "Credits",
+                    "start": 5777.82,
+                    "end": 6033.32,
+                    "ada": "ed7d06f8-717f-11e9-99b8-0242ac130003"
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "ada": "57a276ad236a9924396744531911aafaebb3bbeb592011801872c05490c72af6",
+            "number": 3,
+            "title": "Capitalism: A Love Story",
+            "year": 2009,
+            "director": "Michael Moore",
+            "category": "Documentary",
+            "abstract": "An examination of the social costs of corporate interests pursuing profits at the expense of the public good.",
+            "duration": 7335.0,
+            "annotations": 2353,
+            "counts": {
+                "ada-dialoguetext": 28,
+                "ada-fieldsize": 104,
+                "ada-dialogueemotion": 1461,
+                "ada-musicmood": 108,
+                "ada-setting": 15,
+                "ada-deepspeech": 20,
+                "ada-yamnetmusic": 399,
+                "ada-yamnetspeech": 218
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Credits",
+                    "start": 0.0,
+                    "end": 34.44,
+                    "ada": "9448f99e-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "02",
+                    "title": "Intro: Warnings and Robberies",
+                    "start": 34.44,
+                    "end": 148.628,
+                    "ada": "038a7056-f0bb-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "03",
+                    "title": "The Fall of Rome/Washington",
+                    "start": 148.628,
+                    "end": 238.56,
+                    "ada": "2cd4482e-f0bb-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "04",
+                    "title": "Loosing Homes to Vultures",
+                    "start": 238.56,
+                    "end": 764.48,
+                    "ada": "417ee036-f0bb-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "05",
+                    "title": "What is Capitalism?",
+                    "start": 764.48,
+                    "end": 879.36,
+                    "ada": "9448f9a2-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "06",
+                    "title": "Decline of American Capitalism (Postwar-Reagan)",
+                    "start": 879.36,
+                    "end": 1309.2,
+                    "ada": "e54ad4b0-8ea2-11ea-8ada-001c4241fea7"
+                },
+                {
+                    "number": "07",
+                    "title": "GM in Flint, Michigan",
+                    "start": 1309.2,
+                    "end": 1599.32,
+                    "ada": "471eeeba-8ea3-11ea-8ada-001c4241fea7"
+                },
+                {
+                    "number": "08",
+                    "title": "Being fired under Bush",
+                    "start": 1599.32,
+                    "end": 1767.62,
+                    "ada": "da068cfa-f0bb-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "09",
+                    "title": "Capitalism in the juvenile justice system",
+                    "start": 1767.62,
+                    "end": 2042.679,
+                    "ada": "eb0457da-f0bb-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "10",
+                    "title": "Pennies for Pilots",
+                    "start": 2042.679,
+                    "end": 2354.08,
+                    "ada": "122d760c-f0bc-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "11",
+                    "title": "Profit from a dead employee",
+                    "start": 2354.08,
+                    "end": 2819.52,
+                    "ada": "253ea766-f0bc-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "12",
+                    "title": "Is Capitalism a sin?",
+                    "start": 2819.52,
+                    "end": 3161.48,
+                    "ada": "9448f9a9-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "13",
+                    "title": "Capitalism, Democracy, Equality",
+                    "start": 3161.48,
+                    "end": 3552.8,
+                    "ada": "9448f9aa-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "14",
+                    "title": "Products for the good",
+                    "start": 3552.8,
+                    "end": 3821.66,
+                    "ada": "9448f9ab-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "15",
+                    "title": "The Housing Mafia",
+                    "start": 3821.66,
+                    "end": 4245.88,
+                    "ada": "9448f9ac-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "16",
+                    "title": " The VIP Guy",
+                    "start": 4245.88,
+                    "end": 4418.72,
+                    "ada": "9448f9ad-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "17",
+                    "title": "Bill Black – the investigator",
+                    "start": 4418.72,
+                    "end": 4506.28,
+                    "ada": "9448f9ae-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "18",
+                    "title": "Collapse",
+                    "start": 4506.28,
+                    "end": 4738.76,
+                    "ada": "9448f9af-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "19",
+                    "title": "Who got rich during the crisis?",
+                    "start": 4738.76,
+                    "end": 4876.84,
+                    "ada": "deeecf88-f0bc-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "20",
+                    "title": "Bailout (financial coup d'etat)",
+                    "start": 4876.84,
+                    "end": 5401.52,
+                    "ada": "9448f9b1-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "21",
+                    "title": "Where is our money? (citizen arrest)",
+                    "start": 5401.52,
+                    "end": 5607.726,
+                    "ada": "9448f9b2-eea1-11e9-9dff-001c4241fea7"
+                },
+                {
+                    "number": "22",
+                    "title": "Change & Socialism",
+                    "start": 5607.726,
+                    "end": 5923.76,
+                    "ada": "78081486-f0bd-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "23",
+                    "title": "Little Revolutions by the people",
+                    "start": 5923.76,
+                    "end": 6542.04,
+                    "ada": "a404199a-f0bd-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "24",
+                    "title": "Roosevelt's unfulfilled dream",
+                    "start": 6542.04,
+                    "end": 6932.135,
+                    "ada": "b6011eb8-f0bd-11e9-852c-a08cfdc6ff91"
+                },
+                {
+                    "number": "25",
+                    "title": "Plea for Democracy and End Credits",
+                    "start": 6932.135,
+                    "end": 7335.0,
+                    "ada": "9448f9b6-eea1-11e9-9dff-001c4241fea7"
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "ada": "d6c2efb49d4430489e5c2029f6afa38032017395fe7498808ab08a4ed02524c9",
+            "number": 63,
+            "title": "Margin Call",
+            "year": 2011,
+            "director": "J.C. Chandor",
+            "category": "Feature Film",
+            "abstract": "Follows the key people at an investment bank, over a 24-hour period, during the early stages of the 2008 financial crisis.",
+            "duration": 6391.382,
+            "annotations": 6238,
+            "counts": {
+                "ada-fieldsize": 10,
+                "ada-musicmood": 2,
+                "ada-shotdetection": 834,
+                "ada-motiondynamics": 1,
+                "ada-deepspeech": 2128,
+                "ada-im2txt": 809,
+                "ada-densecap": 789,
+                "ada-soundenvelope": 64,
+                "ada-yamnetmusic": 118,
+                "ada-yamnetspeech": 323,
+                "ada-yamnetsilence": 411,
+                "ada-yamnetother": 749
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Scene 1: Introduction Manhattan",
+                    "start": 0.0,
+                    "end": 70.083,
+                    "ada": "916110ba-4ce6-11ea-8124-a08cfdc6ff91"
+                },
+                {
+                    "number": "02",
+                    "title": "Scene 2: Getting fired",
+                    "start": 70.083,
+                    "end": 677.677,
+                    "ada": "ea594d46-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "03",
+                    "title": "Scene 3: Sam's pepp talk",
+                    "start": 677.677,
+                    "end": 894.921,
+                    "ada": "ea594d47-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "04",
+                    "title": "Scene 4: Night hours - something's wrong",
+                    "start": 894.958,
+                    "end": 1208.854,
+                    "ada": "ff5fc2a8-4cf2-11ea-8124-a08cfdc6ff91"
+                },
+                {
+                    "number": "05",
+                    "title": "Scene 5: Everybody back to the office - finding out what's wrong",
+                    "start": 1208.854,
+                    "end": 1682.444,
+                    "ada": "ea594d48-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "06",
+                    "title": "Scene 6: Getting \"The Kid\" back",
+                    "start": 1682.444,
+                    "end": 1887.576,
+                    "ada": "ea594d49-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "07",
+                    "title": "Scene 7: First Meeting: Evaluating the Situation ",
+                    "start": 1887.576,
+                    "end": 2319.739,
+                    "ada": "ea594d4a-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "08",
+                    "title": "Scene 8: On the rooftops",
+                    "start": 2319.739,
+                    "end": 2512.801,
+                    "ada": "ea594d4b-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "09",
+                    "title": "Scene 9:  Contingency plan?",
+                    "start": 2512.801,
+                    "end": 2652.645,
+                    "ada": "ea594d4c-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "10",
+                    "title": "Scene 10: Meet the boss - How to survive the crash?",
+                    "start": 2652.645,
+                    "end": 3313.211,
+                    "ada": "ea594d4d-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "11",
+                    "title": "Scene 11: In private - no one will ever trust us again",
+                    "start": 3313.211,
+                    "end": 3474.822,
+                    "ada": "ea594d4e-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "12",
+                    "title": "Scene 12: In the elevator - we are going down together",
+                    "start": 3474.822,
+                    "end": 3577.903,
+                    "ada": "ea594d4f-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "13",
+                    "title": "Scene 13: Dinner while waiting",
+                    "start": 3577.903,
+                    "end": 3712.187,
+                    "ada": "ea594d50-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "14",
+                    "title": "Scene 14: She will be the scapegoat",
+                    "start": 3712.187,
+                    "end": 3851.678,
+                    "ada": "ea594d51-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "15",
+                    "title": "Scene 15: Deep level garage",
+                    "start": 3851.678,
+                    "end": 3938.683,
+                    "ada": "ea594d52-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "16",
+                    "title": "Scene 16: Calm before the storm",
+                    "start": 3938.683,
+                    "end": 4069.484,
+                    "ada": "ea594d53-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "17",
+                    "title": "Scene 17: Eric's bridge story",
+                    "start": 4069.484,
+                    "end": 4401.957,
+                    "ada": "ea594d54-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "18",
+                    "title": "Scene 18: Loyality or bribe",
+                    "start": 4401.957,
+                    "end": 4545.985,
+                    "ada": "ea594d55-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "19",
+                    "title": "Scene 19: Seth - Am I getting fired? ",
+                    "start": 4545.985,
+                    "end": 4687.912,
+                    "ada": "ea594d56-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "20",
+                    "title": "Scene 20: Cigarette talk",
+                    "start": 4687.912,
+                    "end": 4855.347,
+                    "ada": "ea594d57-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "21",
+                    "title": "Scene 21: Crying in the bathroom",
+                    "start": 4855.347,
+                    "end": 4992.957,
+                    "ada": "ea594d58-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "22",
+                    "title": "Scene 22: Wait and get paid",
+                    "start": 4992.957,
+                    "end": 5130.977,
+                    "ada": "ea594d59-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "23",
+                    "title": "Scene 23: Pepp talk before firesale",
+                    "start": 5130.977,
+                    "end": 5404.679,
+                    "ada": "ea594d5a-e191-11ea-a803-001c4241fea7"
+                },
+                {
+                    "number": "24",
+                    "title": "Scene 24: The trading day",
+                    "start": 5404.679,
+                    "end": 5546.91,
+                    "ada": "71dd1c79-98e9-11ea-a9da-001c426b8427"
+                },
+                {
+                    "number": "25",
+                    "title": "Scene 25: Sam's decision - I need the money",
+                    "start": 5546.91,
+                    "end": 5927.854,
+                    "ada": "71dd1c7a-98e9-11ea-a9da-001c426b8427"
+                },
+                {
+                    "number": "26",
+                    "title": "Scene 26: Burrying the dog",
+                    "start": 5927.854,
+                    "end": 6391.372,
+                    "ada": "71dd1c7b-98e9-11ea-a9da-001c426b8427"
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "ada": "072067b902fe73ec598fc9ca5a4f26ce0c20c1d6b21ef27c00e74dd1cbfb2a99",
+            "number": 59,
+            "title": "The Big Short",
+            "year": 2015,
+            "director": "Adam McKay",
+            "category": "Feature Film",
+            "abstract": "In 2006-2007 a group of investors bet against the US mortgage market. In their research they discover how flawed and corrupt the market is.",
+            "duration": 7815.851,
+            "annotations": 6065,
+            "counts": {
+                "ada-dialoguetext": 1793,
+                "ada-fieldsize": 76,
+                "ada-musicmood": 8,
+                "ada-setting": 1,
+                "ada-shotdetection": 1966,
+                "ada-motiondynamics": 1,
+                "ada-deepspeech": 13,
+                "ada-im2txt": 1615,
+                "ada-soundenvelope": 79,
+                "ada-yamnetmusic": 258,
+                "ada-yamnetspeech": 255
+            },
+            "scenes": [
+                {
+                    "number": "01",
+                    "title": "Prologue (\"Based on a true story\")",
+                    "start": 0.0,
+                    "end": 290.0,
+                    "ada": "26352bd7-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "02",
+                    "title": "Introducing Michael Burry (childhood scenes)",
+                    "start": 290.0,
+                    "end": 564.583,
+                    "ada": "791c4c44-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "03",
+                    "title": "Crushing the group therapy",
+                    "start": 564.583,
+                    "end": 676.25,
+                    "ada": "a1585568-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "04",
+                    "title": "Fault in the system",
+                    "start": 676.25,
+                    "end": 947.563,
+                    "ada": "b970d846-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "05",
+                    "title": "Always looking for the failure",
+                    "start": 947.563,
+                    "end": 1143.063,
+                    "ada": "cf856c28-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "06",
+                    "title": "Starting the gamble",
+                    "start": 1143.063,
+                    "end": 1559.521,
+                    "ada": "dda6da1c-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "07",
+                    "title": "Wrong number leading to a big deal",
+                    "start": 1559.521,
+                    "end": 2244.25,
+                    "ada": "26352bdd-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "08",
+                    "title": "Job refusement leading to a big deal",
+                    "start": 2244.25,
+                    "end": 2574.479,
+                    "ada": "f9ebf9c8-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "09",
+                    "title": "The real estates chernobyl",
+                    "start": 2574.479,
+                    "end": 2746.343,
+                    "ada": "0934ca90-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "10",
+                    "title": "Give me my money back",
+                    "start": 2746.343,
+                    "end": 2976.688,
+                    "ada": "26352be0-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "11",
+                    "title": "Investigating the housing market",
+                    "start": 2976.688,
+                    "end": 3284.479,
+                    "ada": "26352be1-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "12",
+                    "title": "Making the deal ",
+                    "start": 3284.479,
+                    "end": 3421.874,
+                    "ada": "4652758a-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "13",
+                    "title": "Ben opening the doors to the business",
+                    "start": 3421.874,
+                    "end": 3695.593,
+                    "ada": "24623fb2-a236-11e9-a683-001c420f9a46"
+                },
+                {
+                    "number": "14",
+                    "title": "Time standing still",
+                    "start": 3695.593,
+                    "end": 3719.986,
+                    "ada": "69c0f820-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "15",
+                    "title": "What about the rating agencies?",
+                    "start": 3719.986,
+                    "end": 3851.02,
+                    "ada": "26352be5-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "16",
+                    "title": "Hypocracy",
+                    "start": 3851.02,
+                    "end": 4016.396,
+                    "ada": "9df3ac0a-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "17",
+                    "title": "The big bet",
+                    "start": 4016.396,
+                    "end": 4252.938,
+                    "ada": "aaf28112-a86d-11e9-8f12-001c420f9a46"
+                },
+                {
+                    "number": "18",
+                    "title": "Going to Las Vegas",
+                    "start": 4252.938,
+                    "end": 4623.229,
+                    "ada": "26352be8-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "19",
+                    "title": "Is the system fraud?",
+                    "start": 4623.229,
+                    "end": 4764.02,
+                    "ada": "26352be9-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "20",
+                    "title": "Las Vegas: the system is fraud",
+                    "start": 4764.02,
+                    "end": 5393.229,
+                    "ada": "cde602e6-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "21",
+                    "title": "The truth hits hard: taking measures",
+                    "start": 5393.229,
+                    "end": 5650.77,
+                    "ada": "26352beb-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "22",
+                    "title": "Time standing still 2",
+                    "start": 5650.77,
+                    "end": 5680.729,
+                    "ada": "ea030190-969a-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "23",
+                    "title": "The crash is happening",
+                    "start": 5680.729,
+                    "end": 6075.897,
+                    "ada": "26352bed-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "24",
+                    "title": "Morgan Stanley going down",
+                    "start": 6075.897,
+                    "end": 6330.479,
+                    "ada": "26352bee-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "25",
+                    "title": "Selling everything: making profit of the crisis",
+                    "start": 6330.479,
+                    "end": 6574.646,
+                    "ada": "0fe037c0-969b-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "26",
+                    "title": "Panel discussion",
+                    "start": 6574.646,
+                    "end": 6856.188,
+                    "ada": "26352bf0-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "27",
+                    "title": "September 15th: the consequences",
+                    "start": 6856.188,
+                    "end": 6954.146,
+                    "ada": "26352bf1-9699-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "28",
+                    "title": "Making money is dirty",
+                    "start": 6954.146,
+                    "end": 7425.684,
+                    "ada": "4a6c0d10-969b-11e9-a3e5-001c420f9a46"
+                },
+                {
+                    "number": "29",
+                    "title": "Credits",
+                    "start": 7425.684,
+                    "end": 7815.872,
+                    "ada": "26352bf3-9699-11e9-a3e5-001c420f9a46"
+                }
+            ]
+        }
+    ],
+    "users": {
+        "2": {
+            "name": "ada",
+            "color": "cf8f4a"
+        },
+        "3": {
+            "name": "ada207",
+            "color": "d1b86e"
+        },
+        "4": {
+            "name": "adatsche",
+            "color": "ef967c"
+        },
+        "5": {
+            "name": "anton",
+            "color": "77b49c"
+        },
+        "7": {
+            "name": "jstratil",
+            "color": "af50ff"
+        },
+        "8": {
+            "name": "name",
+            "color": "ea80ff"
+        },
+        "9": {
+            "name": "parallels",
+            "color": "bcc887"
+        },
+        "10": {
+            "name": "pc-linux",
+            "color": "eca96e"
+        },
+        "11": {
+            "name": "qwer",
+            "color": "93a8b6"
+        },
+        "21": {
+            "name": "deepspeech",
+            "color": "cdad00"
+        },
+        "22": {
+            "name": "densecap",
+            "color": "cdad00"
+        },
+        "23": {
+            "name": "im2txt",
+            "color": "cdad00"
+        },
+        "24": {
+            "name": "motion_dynamics",
+            "color": "cdad00"
+        },
+        "25": {
+            "name": "shotdetection",
+            "color": "cdad00"
+        },
+        "26": {
+            "name": "soundenvelope",
+            "color": "cdad00"
+        },
+        "27": {
+            "name": "yamnet_music",
+            "color": "cdad00"
+        },
+        "28": {
+            "name": "yamnet_other",
+            "color": "cdad00"
+        },
+        "29": {
+            "name": "yamnet_silence",
+            "color": "cdad00"
+        },
+        "30": {
+            "name": "yamnet_speech",
+            "color": "cdad00"
+        }
+    }
+}

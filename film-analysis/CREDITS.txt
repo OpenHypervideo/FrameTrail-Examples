@@ -20,5 +20,9 @@ Films that are not shown
 Pictures of the analysis
     The overview's pictures of the films that are not shown are drawn from their annotations by the generator (stripes of their most annotated values, or of music and speech; their sound envelope as a curve): part of this example's data, CC BY-SA 3.0.
 
+Annotation Explorer
+    explorer.html is a rebuild of the AdA Annotation Explorer (version 1.0.2, April 2021), a joint work of the Semantic Technologies group of the Hasso Plattner Institute (Potsdam), the film studies department of Freie Universität Berlin, and Joscha Jäger, the author of FrameTrail. It is written anew for this example (explorer/explorer.js, explorer/explorer.css) and has none of the original's code. What it offers, the form of its addresses and the texts of its nine example queries are the original's; the texts are those of the exports in the AdA repository (annotations/export samples/queries_annotation explorer/README.md), CC BY-SA 3.0.
+    explorer/index.json holds what the page needs beside the example's data, from the same exports: the levels of the AdA Filmontology with their annotation types, the scenes and metadata of the six films, and the numbers AdA's addresses name films, types and values by. Like the data, it is licensed under CC BY-SA 3.0.
+
 FrameTrail
     film-analysis/frametrail/ is a build of FrameTrail (https://github.com/OpenHypervideo/FrameTrail), licensed under the MIT License; its licence and the notices of the libraries it bundles are beside it (LICENSE.md, THIRD-PARTY-NOTICES.md).
