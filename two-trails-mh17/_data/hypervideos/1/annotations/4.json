@@ -60,7 +60,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=175,213"
+                "value": "t=175,194"
             }
         },
         "body": {
@@ -98,7 +98,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=214,245"
+                "value": "t=214,230"
             }
         },
         "body": {
@@ -174,7 +174,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=311,345"
+                "value": "t=311,325"
             }
         },
         "body": {
@@ -250,7 +250,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=615,633"
+                "value": "t=615,627"
             }
         },
         "body": {

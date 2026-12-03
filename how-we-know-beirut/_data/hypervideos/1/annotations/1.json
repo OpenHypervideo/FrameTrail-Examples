@@ -22,7 +22,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=1,22"
+                "value": "t=1,14"
             }
         },
         "body": {
@@ -67,7 +67,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=2,24"
+                "value": "t=2,14"
             }
         },
         "body": {
@@ -119,7 +119,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=7,30"
+                "value": "t=7,24"
             }
         },
         "body": {
@@ -157,181 +157,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=8,30"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "urlpreview",
-            "format": "text/html",
-            "source": "https://x.com/Natsecjeff/status/1290997506852126720",
-            "frametrail:name": "FJ: Video 100 from Beirut, the moment of the explosion",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "originalType": "xtwitter",
-                "description": "VIDEO # 100 from Beirut, Lebanon: We have hit 100 videos now. This footage from yesterday shows moment of mega explosion. pic.twitter.com/TQboTH3PDG",
-                "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">VIDEO # 100 from Beirut, Lebanon:<br><br>We have hit 100 videos now. This footage from yesterday shows moment of mega explosion. <a href=\"https://t.co/TQboTH3PDG\">pic.twitter.com/TQboTH3PDG</a></p>&mdash; FJ (@Natsecjeff) <a href=\"https://x.com/Natsecjeff/status/1290997506852126720?ref_src=twsrc%5Etfw\">August 5, 2020</a></blockquote>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.005Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=10,32"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "urlpreview",
-            "format": "text/html",
-            "source": "https://x.com/ConflictsW/status/1290715886819696640",
-            "frametrail:name": "CNW: the explosion, filmed from inside the port",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "originalType": "xtwitter",
-                "description": "Footage of the explosion at Beirut port from people within the port #Lebanon #Beirut https://t.co/VCgQr7gmMg",
-                "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">Footage of the explosion at Beirut port from people within the port <a href=\"https://x.com/hashtag/Lebanon?src=hash&amp;ref_src=twsrc%5Etfw\">#Lebanon</a> <a href=\"https://x.com/hashtag/Beirut?src=hash&amp;ref_src=twsrc%5Etfw\">#Beirut</a>  <a href=\"https://t.co/VCgQr7gmMg\">https://t.co/VCgQr7gmMg</a></p>&mdash; CNW (@ConflictsW) <a href=\"https://x.com/ConflictsW/status/1290715886819696640?ref_src=twsrc%5Etfw\">August 4, 2020</a></blockquote>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.006Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=14,36"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Forensic_Architecture",
-            "frametrail:name": "Forensic Architecture",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Forensic_Architecture",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Multidisciplinary research group",
-                "extract": "Forensic Architecture (FA) is a multidisciplinary research group based at Goldsmiths, University of London that uses architectural techniques and technologies to investigate cases of state violence and violations of human rights around the world. The group is led by architect Eyal Weizman. He received a Peabody Award in 2021 for his work with FA.",
-                "extract_html": "<p><b>Forensic Architecture</b> (<b>FA</b>) is a multidisciplinary research group based at Goldsmiths, University of London that uses architectural techniques and technologies to investigate cases of state violence and violations of human rights around the world. The group is led by architect Eyal Weizman. He received a Peabody Award in 2021 for his work with FA.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.007Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=14,36"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Mada_Masr",
-            "frametrail:name": "Mada Masr",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mada_Masr_Logo.svg/330px-Mada_Masr_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Mada_Masr",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Independent Egyptian online newspaper",
-                "extract": "Mada Masr (Arabic: مدى مصر) is an independent Egyptian online newspaper, founded in June 2013 by former journalists of the English-language newspaper Egypt Independent following the shutting down of its editorial operations in April 2013. Its editorial alignment has been described as liberal.",
-                "extract_html": "<p><i><b>Mada Masr</b></i> (Arabic: مدى مصر) is an independent Egyptian online newspaper, founded in June 2013 by former journalists of the English-language newspaper <i>Egypt Independent</i> following the shutting down of its editorial operations in April 2013. Its editorial alignment has been described as liberal.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.008Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=15,40"
+                "value": "t=15,30"
             }
         },
         "body": {
@@ -359,7 +185,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.009Z",
+        "created": "2026-11-24T12:00:00.005Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -372,7 +198,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=16,40"
+                "value": "t=16,30"
             }
         },
         "body": {
@@ -400,52 +226,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.010Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=18,40"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Open-source_intelligence",
-            "frametrail:name": "Open-source intelligence",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Open-source_intelligence",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Data collected from publicly available sources to be used in an intelligence context",
-                "extract": "Open-source intelligence (OSINT) is the collection and analysis of data gathered from 'open sources' (overt sources and publicly available information) to produce intelligence. OSINT is primarily used in national security, law enforcement, and business intelligence and is used by analysts to answer classified, unclassified, or proprietary intelligence requirements.",
-                "extract_html": "<p><b>Open-source intelligence</b> (<b>OSINT</b>) is the collection and analysis of data gathered from 'open sources' (overt sources and publicly available information) to produce intelligence. OSINT is primarily used in national security, law enforcement, and business intelligence and is used by analysts to answer classified, unclassified, or proprietary intelligence requirements.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.011Z",
+        "created": "2026-11-24T12:00:00.006Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -458,89 +239,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=19,42"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://forensic-architecture.org/methodology/osint",
-            "frametrail:name": "How Forensic Architecture works with open sources",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "allowed",
-                "description": "The research group on investigating with material that is already public."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.012Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=22,44"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://forensic-architecture.org/methodology/3d-modelling",
-            "frametrail:name": "3D modelling as a method",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "allowed",
-                "description": "Forensic Architecture on building models from images and using them to place cameras."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.013Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=24,46"
+                "value": "t=24,34"
             }
         },
         "body": {
@@ -568,7 +267,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.014Z",
+        "created": "2026-11-24T12:00:00.007Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -581,7 +280,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=30,50"
+                "value": "t=30,40"
             }
         },
         "body": {
@@ -609,7 +308,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.015Z",
+        "created": "2026-11-24T12:00:00.008Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -651,7 +350,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.016Z",
+        "created": "2026-11-24T12:00:00.009Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -664,7 +363,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=40,62"
+                "value": "t=40,57"
             }
         },
         "body": {
@@ -692,7 +391,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.017Z",
+        "created": "2026-11-24T12:00:00.010Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -744,52 +443,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.018Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=58,80"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Port_of_Beirut",
-            "frametrail:name": "Port of Beirut",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hafen_von_Beirut.jpg/330px-Hafen_von_Beirut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Port_of_Beirut",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Port in Lebanon and quarter of Beirut",
-                "extract": "The Port of Beirut (Arabic: مرفأ بيروت) is the main port in Lebanon on the eastern part of the Saint George Bay on Beirut's northern Mediterranean coast, west of the Beirut River. It is one of the largest and busiest ports on the Eastern Mediterranean. On 4 August 2020, a large explosion, caused by improperly stored ammonium nitrate, occurred at the port, killing at least 218 people, injuring more than 7,000 and rendering 300,000 others homeless. Large sections of the port and its infrastructure were destroyed, including most of Beirut's grain reserves, and billions of dollars in damages were inflicted across the city. The Port of Beirut was forced to close, due to the large-scale damage caused by the explosions, with cargo being redirected to smaller ports, such as Tripoli and Tyre. Prior to the disaster, about 60 percent of Lebanon's imports came through the port, according to an S&P Global estimate.",
-                "extract_html": "<p>The <b>Port of Beirut</b> (Arabic: مرفأ بيروت) is the main port in Lebanon on the eastern part of the Saint George Bay on Beirut's northern Mediterranean coast, west of the Beirut River. It is one of the largest and busiest ports on the Eastern Mediterranean.</p><p>On 4 August 2020, a large explosion, caused by improperly stored ammonium nitrate, occurred at the port, killing at least 218 people, injuring more than 7,000 and rendering 300,000 others homeless. Large sections of the port and its infrastructure were destroyed, including most of Beirut's grain reserves, and billions of dollars in damages were inflicted across the city. The Port of Beirut was forced to close, due to the large-scale damage caused by the explosions, with cargo being redirected to smaller ports, such as Tripoli and Tyre. Prior to the disaster, about 60 percent of Lebanon's imports came through the port, according to an S&amp;P Global estimate.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.019Z",
+        "created": "2026-11-24T12:00:00.011Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -830,52 +484,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.020Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=100,122"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Saint_George_Hospital_University_Medical_Center",
-            "frametrail:name": "Saint George Hospital University Medical Center",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Saint_George_Hospital_University_Medical_Center",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Hospital in Beirut, Lebanon",
-                "extract": "Saint George Hospital University Medical Center, also known as Al-Roum Hospital, is the oldest Lebanese Christian teaching hospital founded in 1878. It is affiliated with Saint George University of Beirut and one of the three leading Lebanese medical centres. It is located in Rmeil, Beirut.",
-                "extract_html": "<p><b>Saint George Hospital University Medical Center</b>, also known as <b>Al-Roum Hospital</b>, is the oldest Lebanese Christian teaching hospital founded in 1878. It is affiliated with Saint George University of Beirut and one of the three leading Lebanese medical centres. It is located in Rmeil, Beirut.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.021Z",
+        "created": "2026-11-24T12:00:00.012Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -927,7 +536,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.022Z",
+        "created": "2026-11-24T12:00:00.013Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -968,7 +577,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.023Z",
+        "created": "2026-11-24T12:00:00.014Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -981,7 +590,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=134,158"
+                "value": "t=134,154"
             }
         },
         "body": {
@@ -1010,52 +619,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.024Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=145,166"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Fireworks",
-            "frametrail:name": "Fireworks",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/New_Year%27s_Eve_on_Sydney_Harbour.jpg/330px-New_Year%27s_Eve_on_Sydney_Harbour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Fireworks",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Low explosive pyrotechnic devices for entertainment",
-                "extract": "Fireworks are low explosive pyrotechnic devices used for aesthetic and entertainment purposes. They are most commonly used in fireworks displays (also called a fireworks show or pyrotechnics), combining a large number of devices in an outdoor setting. Such displays are the focal point of many cultural and religious celebrations, though mismanagement can lead to fireworks accidents.",
-                "extract_html": "<p><b>Fireworks</b> are low explosive pyrotechnic devices used for aesthetic and entertainment purposes. They are most commonly used in <b>fireworks displays</b> (also called a fireworks show or pyrotechnics), combining a large number of devices in an outdoor setting. Such displays are the focal point of many cultural and religious celebrations, though mismanagement can lead to fireworks accidents.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.025Z",
+        "created": "2026-11-24T12:00:00.015Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1068,7 +632,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=154,178"
+                "value": "t=154,171"
             }
         },
         "body": {
@@ -1097,7 +661,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.026Z",
+        "created": "2026-11-24T12:00:00.016Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1110,7 +674,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=157,180"
+                "value": "t=157,172"
             }
         },
         "body": {
@@ -1139,7 +703,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.027Z",
+        "created": "2026-11-24T12:00:00.017Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1152,52 +716,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=161,184"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Detonation",
-            "frametrail:name": "Detonation",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/TNT_detonation_on_Kaho%27olawe_Island_during_Operation_Sailor_Hat%2C_shot_Bravo%2C_1965.jpg/330px-TNT_detonation_on_Kaho%27olawe_Island_during_Operation_Sailor_Hat%2C_shot_Bravo%2C_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Detonation",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Explosion at supersonic velocity",
-                "extract": "Detonation (from Latin  detonare 'to thunder down/forth') is a type of combustion involving a supersonic exothermic front accelerating through a medium that eventually drives a shock front propagating directly in front of it. Detonations propagate supersonically through shock waves with speeds about 1 km/sec and differ from deflagrations which have subsonic flame speeds about 1 m/sec. Detonation may form from an explosion of fuel-oxidizer mixture. Compared with deflagration, detonation doesn't need to have an external oxidizer. Oxidizers and fuel mix when deflagration occurs. Detonation is more destructive than deflagration. In detonation, the flame front travels through the air-fuel faster than sound; while in deflagration, the flame front travels through the air-fuel slower than sound.",
-                "extract_html": "<p><b>Detonation</b> (from Latin <i> <i lang=\"la\">detonare</i></i> 'to thunder down/forth') is a type of combustion involving a supersonic exothermic front accelerating through a medium that eventually drives a shock front propagating directly in front of it. Detonations propagate supersonically through shock waves with speeds about 1 km/sec and differ from deflagrations which have subsonic flame speeds about 1 m/sec. Detonation may form from an explosion of fuel-oxidizer mixture. Compared with deflagration, detonation doesn't need to have an external oxidizer. Oxidizers and fuel mix when deflagration occurs. Detonation is more destructive than deflagration. In detonation, the flame front travels through the air-fuel faster than sound; while in deflagration, the flame front travels through the air-fuel slower than sound.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.028Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=171,194"
+                "value": "t=171,184"
             }
         },
         "body": {
@@ -1229,7 +748,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.029Z",
+        "created": "2026-11-24T12:00:00.018Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1242,7 +761,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=172,195"
+                "value": "t=172,184"
             }
         },
         "body": {
@@ -1271,7 +790,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.030Z",
+        "created": "2026-11-24T12:00:00.019Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1284,7 +803,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=180,204"
+                "value": "t=180,190"
             }
         },
         "body": {
@@ -1313,7 +832,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.031Z",
+        "created": "2026-11-24T12:00:00.020Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1326,7 +845,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=184,208"
+                "value": "t=184,201"
             }
         },
         "body": {
@@ -1355,7 +874,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.032Z",
+        "created": "2026-11-24T12:00:00.021Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1397,7 +916,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.033Z",
+        "created": "2026-11-24T12:00:00.022Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1439,7 +958,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.034Z",
+        "created": "2026-11-24T12:00:00.023Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1480,7 +999,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.035Z",
+        "created": "2026-11-24T12:00:00.024Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1521,7 +1040,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.036Z",
+        "created": "2026-11-24T12:00:00.025Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1563,7 +1082,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.037Z",
+        "created": "2026-11-24T12:00:00.026Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1608,7 +1127,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.038Z",
+        "created": "2026-11-24T12:00:00.027Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1650,7 +1169,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.039Z",
+        "created": "2026-11-24T12:00:00.028Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1692,7 +1211,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.040Z",
+        "created": "2026-11-24T12:00:00.029Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1737,59 +1256,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.041Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-place"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=366,390"
-            }
-        },
-        "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
-            "frametrail:name": "Where the Rhosus lay, and sank in 2018",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "lat": 33.9059,
-                "lon": 35.5186,
-                "zoom": 15,
-                "tileStyle": "dark",
-                "marker": {
-                    "show": true,
-                    "color": "#e0604f"
-                },
-                "controls": {
-                    "dragging": true,
-                    "scrollWheelZoom": false,
-                    "zoomControl": true
-                }
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.042Z",
+        "created": "2026-11-24T12:00:00.030Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1830,52 +1297,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.043Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=376,400"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Lebanese_Customs_Administration",
-            "frametrail:name": "Lebanese Customs Administration",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Lebanese_Customs_Administration",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Law enforcement agency",
-                "extract": "Lebanese Customs (Arabic: الجمارك اللبنانية Al-Jamarek Al-Lubnaniyah) (French: Douanes Libanaises) is the government authority in Lebanon responsible for collecting customs duties and controlling the flow of goods in and out of the country. It operates under the Ministry of Finance.",
-                "extract_html": "<p><b>Lebanese Customs</b> (Arabic: الجمارك اللبنانية <i>Al-Jamarek Al-Lubnaniyah</i>) (French: Douanes Libanaises) is the government authority in Lebanon responsible for collecting customs duties and controlling the flow of goods in and out of the country. It operates under the Ministry of Finance.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.044Z",
+        "created": "2026-11-24T12:00:00.031Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1888,7 +1310,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=406,430"
+                "value": "t=406,420"
             }
         },
         "body": {
@@ -1916,7 +1338,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.045Z",
+        "created": "2026-11-24T12:00:00.032Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1958,7 +1380,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.046Z",
+        "created": "2026-11-24T12:00:00.033Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2000,7 +1422,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.047Z",
+        "created": "2026-11-24T12:00:00.034Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2045,7 +1467,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.048Z",
+        "created": "2026-11-24T12:00:00.035Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2086,7 +1508,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.049Z",
+        "created": "2026-11-24T12:00:00.036Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2099,52 +1521,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=513,536"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/MTV_(Lebanon)",
-            "frametrail:name": "MTV (Lebanon)",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/MTV_%28Lebanon%29_Logo.svg/330px-MTV_%28Lebanon%29_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/MTV_(Lebanon)",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Television network in Lebanon",
-                "extract": "Murr Television, marketed and known as MTV Lebanon, is a Lebanese television station based in Naccache, Metn District. It was founded in 1991 by businessman Michel El Murr, son of Gabriel Murr (brother of Lebanese politician Michel Murr), as an independent channel emphasizing local programming while also broadcasting Arab and Western content.",
-                "extract_html": "<p><b>Murr Television</b>, marketed and known as <b>MTV Lebanon</b>, is a Lebanese television station based in Naccache, Metn District. It was founded in 1991 by businessman Michel El Murr, son of Gabriel Murr (brother of Lebanese politician Michel Murr), as an independent channel emphasizing local programming while also broadcasting Arab and Western content.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.050Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=521,544"
+                "value": "t=521,535"
             }
         },
         "body": {
@@ -2176,7 +1553,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.051Z",
+        "created": "2026-11-24T12:00:00.037Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2221,7 +1598,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.052Z",
+        "created": "2026-11-24T12:00:00.038Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2266,7 +1643,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.053Z",
+        "created": "2026-11-24T12:00:00.039Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2307,7 +1684,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.054Z",
+        "created": "2026-11-24T12:00:00.040Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2352,142 +1729,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.055Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=583,604"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Texas_City_disaster",
-            "frametrail:name": "Texas City disaster",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Txcitydisasterboat.jpg/330px-Txcitydisasterboat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Texas_City_disaster",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "1947 explosions in Texas City, Texas",
-                "extract": "The Texas City disaster was an industrial accident that occurred on April 16, 1947, in the port of Texas City, Texas, United States, located in Galveston Bay. It was the deadliest industrial accident in U.S. history and one of history's largest non-nuclear explosions. The explosion was triggered by a mid-morning fire on board the French-registered vessel Grandcamp (docked at port), which detonated her cargo of about 2,300 short tons (2,100 metric tons) of ammonium nitrate. This started a chain reaction of fires and explosions aboard other ships and in nearby oil-storage facilities, ultimately killing at least 581 people, including all but one member of Texas City's volunteer fire department.",
-                "extract_html": "<p>The <b>Texas City disaster</b> was an industrial accident that occurred on April 16, 1947, in the port of Texas City, Texas, United States, located in Galveston Bay. It was the deadliest industrial accident in U.S. history and one of history's largest non-nuclear explosions.</p><p>The explosion was triggered by a mid-morning fire on board the French-registered vessel <i>Grandcamp</i> (docked at port), which detonated her cargo of about 2,300 short tons (2,100 metric tons) of ammonium nitrate. This started a chain reaction of fires and explosions aboard other ships and in nearby oil-storage facilities, ultimately killing at least 581 people, including all but one member of Texas City's volunteer fire department.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.056Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=586,606"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/2015_Tianjin_explosions",
-            "frametrail:name": "2015 Tianjin explosions",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2015_Tianjin_explosion_-_Crop.jpg/330px-2015_Tianjin_explosion_-_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/2015_Tianjin_explosions",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Explosions at the Binhai New Area of Tianjin, China",
-                "extract": "On 12 August 2015, a series of explosions at the Port of Tianjin in Tianjin, Northern China, killed 173 people, according to official reports, and injured hundreds of others. The explosions occurred at a container storage station in the Binhai New Area of Tianjin, China. The first two explosions occurred 33 seconds apart. The second explosion was much larger and involved the detonation of about 800 tonnes of ammonium nitrate (approx. 256 tonnes TNT equivalent). Fires caused by the initial explosions continued to burn uncontrolled throughout the weekend, resulting in eight additional explosions on 15 August.",
-                "extract_html": "<p>On 12 August 2015, a series of explosions at the Port of Tianjin in Tianjin, Northern China, killed 173 people, according to official reports, and injured hundreds of others. The explosions occurred at a container storage station in the Binhai New Area of Tianjin, China. The first two explosions occurred 33 seconds apart. The second explosion was much larger and involved the detonation of about 800 tonnes of ammonium nitrate (approx. 256 tonnes TNT equivalent). Fires caused by the initial explosions continued to burn uncontrolled throughout the weekend, resulting in eight additional explosions on 15 August.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.057Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=603,624"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Health_and_Safety_Executive",
-            "frametrail:name": "Health and Safety Executive",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Health_and_Safety_Executive",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Health and safety body in Great Britain",
-                "extract": "The Health and Safety Executive (HSE) is a public body responsible for the encouragement, regulation and enforcement of workplace health, safety and welfare in Great Britain. It has additionally adopted a research role into occupational risks. It is a non-departmental public body with its headquarters in Bootle, England. The HSE was created by the Health and Safety at Work etc. Act 1974, and has since absorbed earlier regulatory bodies such as the Factory Inspectorate and the Railway Inspectorate though the Railway Inspectorate was transferred to the Office of Rail and Road in April 2006. The HSE is sponsored by the Department for Work and Pensions. As part of its work, HSE investigates industrial accidents, small and large, including major incidents such as the explosion and fire at Buncefield in 2005. Though it formerly reported to the Health and Safety Commission, on 1 April 2008, the two bodies merged. It does not operate in Northern Ireland, where the Health and Safety Executive for Northern Ireland carries out such duties.",
-                "extract_html": "<p>The <b>Health and Safety Executive</b> (<b>HSE</b>) is a public body responsible for the encouragement, regulation and enforcement of workplace health, safety and welfare in Great Britain. It has additionally adopted a research role into occupational risks. It is a non-departmental public body with its headquarters in Bootle, England. The HSE was created by the Health and Safety at Work etc. Act 1974, and has since absorbed earlier regulatory bodies such as the Factory Inspectorate and the Railway Inspectorate though the Railway Inspectorate was transferred to the Office of Rail and Road in April 2006. The HSE is sponsored by the Department for Work and Pensions. As part of its work, HSE investigates industrial accidents, small and large, including major incidents such as the explosion and fire at Buncefield in 2005. Though it formerly reported to the Health and Safety Commission, on 1 April 2008, the two bodies merged. It does not operate in Northern Ireland, where the Health and Safety Executive for Northern Ireland carries out such duties.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.058Z",
+        "created": "2026-11-24T12:00:00.041Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2523,7 +1765,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.059Z",
+        "created": "2026-11-24T12:00:00.042Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2564,7 +1806,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.060Z",
+        "created": "2026-11-24T12:00:00.043Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2616,97 +1858,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.061Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=645,666"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Mar_Mikha%C3%ABl",
-            "frametrail:name": "Mar Mikhael",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mar_Mikhael_1966.jpg/330px-Mar_Mikhael_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Mar_Mikha%C3%ABl",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "75th sector of Beirut",
-                "extract": "Mar Mikhaël (Arabic: مار ميخائيل, Lebanese pronunciation: مار مخايل) is a residential and commercial neighborhood (sector 75) in the Medawar district of Beirut, Lebanon. It is a fashionable area with cafes, restaurants, art galleries, bakeries and shops. The neighborhood is named after the Maronite Catholic Church of St. Michael, which is located on Rue Pharoun.",
-                "extract_html": "<p><b>Mar Mikhaël</b> (Arabic: مار ميخائيل, Lebanese pronunciation: مار مخايل) is a residential and commercial neighborhood (sector 75) in the Medawar district of Beirut, Lebanon. It is a fashionable area with cafes, restaurants, art galleries, bakeries and shops. The neighborhood is named after the Maronite Catholic Church of St. Michael, which is located on Rue Pharoun.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.062Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=647,668"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Karantina",
-            "frametrail:name": "Karantina",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Karantina",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Neighborhood in Beirut",
-                "extract": "La Quarantine, which is colloquially referred to as Karantina (Arabic: الكرنتينا) and sometimes spelled Quarantina, is a predominantly low-income, mixed-use residential, commercial, and semi-industrial neighborhood in northeastern Beirut. The neighborhood lies east of the Port of Beirut, which also encircles it from the north, west of the Beirut River and north of the Charles Helou highway and the Achrafieh district of Beirut.",
-                "extract_html": "<p><b>La Quarantine</b>, which is colloquially referred to as <b>Karantina</b> (Arabic: الكرنتينا) and sometimes spelled <b>Quarantina</b>, is a predominantly low-income, mixed-use residential, commercial, and semi-industrial neighborhood in northeastern Beirut. The neighborhood lies east of the Port of Beirut, which also encircles it from the north, west of the Beirut River and north of the Charles Helou highway and the Achrafieh district of Beirut.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.063Z",
+        "created": "2026-11-24T12:00:00.044Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2745,7 +1897,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.064Z",
+        "created": "2026-11-24T12:00:00.045Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2758,93 +1910,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=655,678"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://www.jpl.nasa.gov/images/pia23692-aria-damage-map-beirut-explosion-aftermath",
-            "frametrail:name": "NASA: ARIA damage map of Beirut",
-            "frametrail:thumb": "https://www.jpl.nasa.gov/img/og.png",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "forbidden",
-                "description": "The map as NASA's Jet Propulsion Laboratory published it, made from satellite radar before and after the blast."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.065Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=657,680"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Synthetic-aperture_radar",
-            "frametrail:name": "Synthetic-aperture radar",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TEIDE.JPG/330px-TEIDE.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Synthetic-aperture_radar",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Form of radar used to create images of landscapes",
-                "extract": "Synthetic-aperture radar (SAR) is a form of radar that is used to create two-dimensional images or three-dimensional reconstructions of objects, such as landscapes. SAR uses the motion of the radar antenna over a target region to provide finer spatial resolution than conventional stationary beam-scanning radars. SAR is typically mounted on a moving platform, such as an aircraft or spacecraft, and has its origins in an advanced form of side looking airborne radar (SLAR). The distance the SAR device travels over a target during the period when the target scene is illuminated creates the large synthetic antenna aperture (the size of the antenna). Typically, the larger the aperture, the higher the image resolution will be, regardless of whether the aperture is physical (a large antenna) or synthetic (a moving antenna) – this allows SAR to create high-resolution images with comparatively small physical antennas. For a fixed antenna size and orientation, objects which are further away remain illuminated longer – therefore SAR has the property of creating larger synthetic apertures for more distant objects, which results in a consistent spatial resolution over a range of viewing distances.",
-                "extract_html": "<p><b>Synthetic-aperture radar</b> (<b>SAR</b>) is a form of radar that is used to create two-dimensional images or three-dimensional reconstructions of objects, such as landscapes. SAR uses the motion of the radar antenna over a target region to provide finer spatial resolution than conventional stationary beam-scanning radars. SAR is typically mounted on a moving platform, such as an aircraft or spacecraft, and has its origins in an advanced form of side looking airborne radar (SLAR). The distance the SAR device travels over a target during the period when the target scene is illuminated creates the large <i>synthetic</i> antenna aperture (the <i>size</i> of the antenna). Typically, the larger the aperture, the higher the image resolution will be, regardless of whether the aperture is physical (a large antenna) or synthetic (a moving antenna) – this allows SAR to create high-resolution images with comparatively small physical antennas. For a fixed antenna size and orientation, objects which are further away remain illuminated longer – therefore SAR has the property of creating larger synthetic apertures for more distant objects, which results in a consistent spatial resolution over a range of viewing distances.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.066Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=675,700"
+                "value": "t=675,698"
             }
         },
         "body": {
@@ -2872,7 +1938,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.067Z",
+        "created": "2026-11-24T12:00:00.046Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2917,7 +1983,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.068Z",
+        "created": "2026-11-24T12:00:00.047Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2930,7 +1996,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=684,706"
+                "value": "t=684,704"
             }
         },
         "body": {
@@ -2958,7 +2024,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.069Z",
+        "created": "2026-11-24T12:00:00.048Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2999,52 +2065,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.070Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=702,720"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Blender_(software)",
-            "frametrail:name": "Blender (software)",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Blender_4.5.1_startup_screen.png/330px-Blender_4.5.1_startup_screen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Blender_(software)",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "3D computer graphics software",
-                "extract": "Blender is a free and open-source 3D computer graphics software suite. It runs on Windows, macOS, Linux, BSD, Haiku, and IRIX and is used for general 3D modeling, animation, digital sculpting, visual effects, rendering, compositing, motion tracking, drawing, 2D animation and video editing. It is widely used to create animated films, visual effects, art, 3D-printed models, motion graphics, interactive 3D applications, virtual reality, and 3D models for video games.",
-                "extract_html": "<p><b>Blender</b> is a free and open-source 3D computer graphics software suite. It runs on Windows, macOS, Linux, BSD, Haiku, and IRIX and is used for general 3D modeling, animation, digital sculpting, visual effects, rendering, compositing, motion tracking, drawing, 2D animation and video editing. It is widely used to create animated films, visual effects, art, 3D-printed models, motion graphics, interactive 3D applications, virtual reality, and 3D models for video games.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.071Z",
+        "created": "2026-11-24T12:00:00.049Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3085,7 +2106,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.072Z",
+        "created": "2026-11-24T12:00:00.050Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [

@@ -98,7 +98,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=46,64"
+                "value": "t=46,59"
             }
         },
         "body": {

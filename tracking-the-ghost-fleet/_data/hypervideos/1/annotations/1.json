@@ -22,7 +22,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=0,22"
+                "value": "t=0,18"
             }
         },
         "body": {
@@ -65,51 +65,6 @@
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=1,24"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Sevastopol",
-            "frametrail:name": "Sevastopol",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/1356_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B7%D0%B0%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC_%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8F%D0%BC.jpg/330px-1356_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B7%D0%B0%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC_%D0%BA%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D1%8F%D0%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Sevastopol",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Largest city on the Crimean peninsula",
-                "extract": "Sevastopol ( SEV-ə-STOH-pəl, sə-VAS-tə-pohl), sometimes written Sebastopol, is the largest city in Crimea and a major port on the Black Sea. Due to its strategic location and the navigability of the city's harbours, Sevastopol has been an important port and naval base throughout its history. Since the city's founding by Catherine the Great in 1783, it has been a major base for Russia's Black Sea Fleet. During the Cold War of the 20th century, it was a closed city. The total administrative area is 864 square kilometres (334 sq mi) and includes a significant amount of rural land. The urban population, largely concentrated around Sevastopol Bay, is 479,394, and the total population is 547,820.",
-                "extract_html": "<p><b>Sevastopol</b> ( <i title=\"English pronunciation respelling\">SEV-ə-STOH-pəl, sə-VAS-tə-pohl</i>), sometimes written <b>Sebastopol</b>, is the largest city in Crimea and a major port on the Black Sea. Due to its strategic location and the navigability of the city's harbours, Sevastopol has been an important port and naval base throughout its history. Since the city's founding by Catherine the Great in 1783, it has been a major base for Russia's Black Sea Fleet. During the Cold War of the 20th century, it was a closed city. The total administrative area is 864 square kilometres (334 sq mi) and includes a significant amount of rural land. The urban population, largely concentrated around Sevastopol Bay, is 479,394, and the total population is 547,820.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.003Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
             "ft-source"
         ],
         "frametrail:uri": null,
@@ -147,52 +102,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.004Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=10,32"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Bosporus",
-            "frametrail:name": "Bosphorus",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Turkish_Strait_disambig.svg/330px-Turkish_Strait_disambig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Bosporus",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Narrow strait in northwestern Turkey",
-                "extract": "The Bosporus or Bosphorus Strait is a strait and an internationally significant waterway located in Turkey and straddled by the city of Istanbul. The Bosporus connects the Black Sea to the Sea of Marmara and forms one of the continental boundaries between Asia and Europe. It also divides Turkey by separating Asia Minor from Thrace. It is the world's narrowest strait used for international navigation.",
-                "extract_html": "<p>The <b>Bosporus</b> or <b>Bosphorus Strait</b> is a strait and an internationally significant waterway located in Turkey and straddled by the city of Istanbul. The Bosporus connects the Black Sea to the Sea of Marmara and forms one of the continental boundaries between Asia and Europe. It also divides Turkey by separating Asia Minor from Thrace. It is the world's narrowest strait used for international navigation.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.005Z",
+        "created": "2026-11-24T12:00:00.003Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -205,7 +115,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=18,40"
+                "value": "t=18,30"
             }
         },
         "body": {
@@ -244,7 +154,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.006Z",
+        "created": "2026-11-24T12:00:00.004Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -257,52 +167,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=19,42"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Bandar-e_Emam_Khomeini",
-            "frametrail:name": "Bandar Khomeini",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bandar_Imam_Khomeini_petrochemical_complex.jpg/330px-Bandar_Imam_Khomeini_petrochemical_complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Bandar-e_Emam_Khomeini",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "City in Khuzestan province, Iran",
-                "extract": "Bandar-e Emam Khomeyni (Persian: بندر امام خمینی) is the capital city Bandar-e Emam Khomeyni District of Bandar Mahshahr County, Khuzestan province, Iran. It also serves as the administrative center for Bandar-e Emam Khomeyni Rural District. Bandar-e Imam Khomeyni is a port city on the Persian Gulf. Before the 1979 Iranian Revolution, it was known as Bandar Shahpur. It is named after Ayatollah Ruhollah Khomeini. The city is home to Petrochimi Bandar Imam basketball club, which plays in the Iranian Super League.",
-                "extract_html": "<p><b>Bandar-e Emam Khomeyni</b> (Persian: بندر امام خمینی) is the capital city Bandar-e Emam Khomeyni District of Bandar Mahshahr County, Khuzestan province, Iran. It also serves as the administrative center for Bandar-e Emam Khomeyni Rural District.</p><p>Bandar-e Imam Khomeyni is a port city on the Persian Gulf. Before the 1979 Iranian Revolution, it was known as Bandar Shahpur. It is named after Ayatollah Ruhollah Khomeini. The city is home to Petrochimi Bandar Imam basketball club, which plays in the Iranian Super League.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.007Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=25,48"
+                "value": "t=25,46"
             }
         },
         "body": {
@@ -334,111 +199,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.008Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-place"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=28,52"
-            }
-        },
-        "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
-            "frametrail:name": "Suez Canal, on the ship's way to Iran",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "lat": 30.705,
-                "lon": 32.3442,
-                "zoom": 8,
-                "tileStyle": "dark",
-                "marker": {
-                    "show": true,
-                    "color": "#e0604f"
-                },
-                "controls": {
-                    "dragging": true,
-                    "scrollWheelZoom": false,
-                    "zoomControl": true
-                }
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.009Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-place"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=30,54"
-            }
-        },
-        "body": {
-            "type": "Dataset",
-            "frametrail:type": "location",
-            "format": "application/x-frametrail-location",
-            "source": "",
-            "frametrail:name": "Gulf of Aden, passed on 12 July 2023",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "lat": 12.0,
-                "lon": 48.0,
-                "zoom": 6,
-                "tileStyle": "dark",
-                "marker": {
-                    "show": true,
-                    "color": "#e0604f"
-                },
-                "controls": {
-                    "dragging": true,
-                    "scrollWheelZoom": false,
-                    "zoomControl": true
-                }
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.010Z",
+        "created": "2026-11-24T12:00:00.005Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -451,7 +212,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=30,54"
+                "value": "t=30,52"
             }
         },
         "body": {
@@ -483,224 +244,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.011Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=45,68"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Bellingcat",
-            "frametrail:name": "Bellingcat",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Bellingcat",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Investigative journalism group",
-                "extract": "Bellingcat is a Netherlands-based investigative journalism group that specialises in fact-checking and open-source intelligence (OSINT). It was founded by British citizen journalist and former blogger Eliot Higgins in July 2014. Bellingcat publishes the findings of both professional and citizen journalist investigations into war zones, human rights abuses, and the criminal underworld. The site's contributors also publish guides to their techniques, as well as case studies. In 2025, Bellingcat expanded operations to the United States.",
-                "extract_html": "<p><b>Bellingcat</b> is a Netherlands-based investigative journalism group that specialises in fact-checking and open-source intelligence (OSINT). It was founded by British citizen journalist and former blogger Eliot Higgins in July 2014.</p><p>Bellingcat publishes the findings of both professional and citizen journalist investigations into war zones, human rights abuses, and the criminal underworld. The site's contributors also publish guides to their techniques, as well as case studies. In 2025, Bellingcat expanded operations to the United States.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.012Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=46,70"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Lloyd%27s_List",
-            "frametrail:name": "Lloyd's List",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Lloyd%27s_List",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "British shipping journal",
-                "extract": "Lloyd's List is one of the world's oldest continuously running journals, having provided weekly shipping news in London as early as 1734. It was published daily until 2013 (when the final print issue, number 60,850, was published), and is now published digitally. Also known simply as The List, it was begun by Edward Lloyd, the proprietor of Lloyd's Coffee House, as a source of information for merchants' agents and insurance underwriters who met regularly in his establishment on Lombard Street to negotiate insurance coverage for trading vessels. It continues to provide this information in addition to marine insurance, offshore energy, logistics, market data, research, global trade and law information, and shipping news.",
-                "extract_html": "<p><i><b>Lloyd's List</b></i> is one of the world's oldest continuously running journals, having provided weekly shipping news in London as early as 1734. It was published daily until 2013 (when the final print issue, number 60,850, was published), and is now published digitally.</p><p>Also known simply as <i>The List</i>, it was begun by Edward Lloyd, the proprietor of Lloyd's Coffee House, as a source of information for merchants' agents and insurance underwriters who met regularly in his establishment on Lombard Street to negotiate insurance coverage for trading vessels. It continues to provide this information in addition to marine insurance, offshore energy, logistics, market data, research, global trade and law information, and shipping news.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.013Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=47,72"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Scripps_News",
-            "frametrail:name": "Scripps News",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Scripps_News",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "American television and streaming news network",
-                "extract": "Scripps News is a free ad-supported streaming television (FAST) streaming news channel, and a former digital subchannel network headquartered in Atlanta, Georgia, and owned by the Scripps Networks division of the E. W. Scripps Company. It was previously known as Newsy, from its launch in 2008 until December 31, 2022.",
-                "extract_html": "<p><b>Scripps News</b> is a free ad-supported streaming television (FAST) streaming news channel, and a former digital subchannel network headquartered in Atlanta, Georgia, and owned by the Scripps Networks division of the E. W. Scripps Company. It was previously known as <b>Newsy</b>, from its launch in 2008 until December 31, 2022.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.014Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=48,74"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://www.scrippsnews.com/world/russia-s-ghost-fleet",
-            "frametrail:name": "Scripps News: Russia's Ghost Fleet",
-            "frametrail:thumb": "https://ewscripps.brightspotcdn.com/dims4/default/94d4465/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F86%2F27%2Fc4648a074652a14eb1662de84f37%2F1692469355-1gyqdz.jpg",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "forbidden",
-                "description": "The broadcaster's own page for the film."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.015Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=50,76"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://lloydslist.maritimeintelligence.informa.com/LL1146312/Russias-ghost-ships-and-the-evolution-of-a-grain-smuggling-operation",
-            "frametrail:name": "Lloyd's List: Russia's ghost ships",
-            "frametrail:thumb": "https://www.lloydslist.com/-/media/lloyds-list/images/ukraine-russia-conflict/mikhail_nenashev-bosporus-strait.png?rev=eebf7304c62a471283ef12aee5545438",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "forbidden",
-                "description": "The same investigation as the shipping journal published it."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.016Z",
+        "created": "2026-11-24T12:00:00.006Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -741,52 +285,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.017Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=57,80"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Port_of_Sevastopol",
-            "frametrail:name": "Port of Sevastopol",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/NASA_FIRMS_2024-11-24_Sevastopol.png/330px-NASA_FIRMS_2024-11-24_Sevastopol.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Port_of_Sevastopol",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Main port serving the Crimean Peninsula",
-                "extract": "Sevastopol Marine Trade Port (SMTP) is a port in Sevastopol. It is located mainly at the Bay of Sevastopol, and at smaller bays around the Heracles Peninsula. The port infrastructure is fully integrated with the city of Sevastopol and naval bases of the Russian Navy and the Black Sea Fleet.",
-                "extract_html": "<p><b>Sevastopol Marine Trade Port</b> (<b>SMTP</b>) is a port in Sevastopol. It is located mainly at the Bay of Sevastopol, and at smaller bays around the Heracles Peninsula. The port infrastructure is fully integrated with the city of Sevastopol and naval bases of the Russian Navy and the Black Sea Fleet.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.018Z",
+        "created": "2026-11-24T12:00:00.007Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -828,7 +327,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.019Z",
+        "created": "2026-11-24T12:00:00.008Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -880,7 +379,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.020Z",
+        "created": "2026-11-24T12:00:00.009Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -925,7 +424,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.021Z",
+        "created": "2026-11-24T12:00:00.010Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -970,7 +469,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.022Z",
+        "created": "2026-11-24T12:00:00.011Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1015,7 +514,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.023Z",
+        "created": "2026-11-24T12:00:00.012Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1060,7 +559,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.024Z",
+        "created": "2026-11-24T12:00:00.013Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1105,7 +604,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.025Z",
+        "created": "2026-11-24T12:00:00.014Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1150,7 +649,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.026Z",
+        "created": "2026-11-24T12:00:00.015Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1195,52 +694,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.027Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=183,208"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Wheat",
-            "frametrail:name": "Wheat",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/330px-Vehn%C3%A4pelto_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Wheat",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Genus of grass cultivated for grain",
-                "extract": "Wheat is a group of wild and domesticated grasses of the genus Triticum (). As cereals, they are cultivated for their grains, which are staple foods around the world. Well-known wheat species and hybrids include the most widely grown common wheat (T. aestivum), spelt, durum, emmer, einkorn, and Khorasan or Kamut. The archaeological record suggests that wheat was first cultivated in the regions of the Fertile Crescent around 9600 BC.",
-                "extract_html": "<p><b>Wheat</b> is a group of wild and domesticated grasses of the genus <i><b>Triticum</b></i> (). As cereals, they are cultivated for their grains, which are staple foods around the world. Well-known wheat species and hybrids include the most widely grown common wheat (<i>T. aestivum</i>), spelt, durum, emmer, einkorn, and Khorasan or Kamut. The archaeological record suggests that wheat was first cultivated in the regions of the Fertile Crescent around 9600 BC.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.028Z",
+        "created": "2026-11-24T12:00:00.016Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1285,7 +739,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.029Z",
+        "created": "2026-11-24T12:00:00.017Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1337,7 +791,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.030Z",
+        "created": "2026-11-24T12:00:00.018Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1382,7 +836,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.031Z",
+        "created": "2026-11-24T12:00:00.019Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1427,7 +881,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.032Z",
+        "created": "2026-11-24T12:00:00.020Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1472,7 +926,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.033Z",
+        "created": "2026-11-24T12:00:00.021Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1485,7 +939,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=398,422"
+                "value": "t=398,414"
             }
         },
         "body": {
@@ -1513,7 +967,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.034Z",
+        "created": "2026-11-24T12:00:00.022Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1526,52 +980,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=400,424"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Associated_Press",
-            "frametrail:name": "Associated Press",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Associated_Press_logo_2012.svg/330px-Associated_Press_logo_2012.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Associated_Press",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "American not-for-profit news agency",
-                "extract": "The Associated Press (AP) is an American not-for-profit news agency headquartered in New York City. Founded in 1846, it operates as a cooperative, unincorporated association, and produces news reports that are distributed to its members, major U.S. daily newspapers and radio and television broadcasters. Since the Pulitzer Prize was established in 1917, the AP has earned 60 of them, including 36 for photography. The AP distributes its widely used AP Stylebook, its AP polls tracking NCAA sports, and its election polls and results during U.S. elections. It sponsors the National Football League's annual awards.",
-                "extract_html": "<p>The <b>Associated Press</b> (<b>AP</b>) is an American not-for-profit news agency headquartered in New York City. Founded in 1846, it operates as a cooperative, unincorporated association, and produces news reports that are distributed to its members, major U.S. daily newspapers and radio and television broadcasters. Since the Pulitzer Prize was established in 1917, the AP has earned 60 of them, including 36 for photography. The AP distributes its widely used <i>AP Stylebook</i>, its AP polls tracking NCAA sports, and its election polls and results during U.S. elections. It sponsors the National Football League's annual awards.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.035Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=414,438"
+                "value": "t=414,429"
             }
         },
         "body": {
@@ -1603,7 +1012,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.036Z",
+        "created": "2026-11-24T12:00:00.023Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1616,7 +1025,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=416,440"
+                "value": "t=416,431"
             }
         },
         "body": {
@@ -1648,7 +1057,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.037Z",
+        "created": "2026-11-24T12:00:00.024Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1661,52 +1070,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=421,444"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/TASS",
-            "frametrail:name": "TASS",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/TASS_Logo_%28Latin%29_2022.svg/330px-TASS_Logo_%28Latin%29_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/TASS",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Russian state-owned news agency",
-                "extract": "The Russian News Agency TASS, or simply TASS, is a state-owned news agency. Established in the Russian Empire in 1904 as the Saint Petersburg Telegraph Agency, it is the largest in Russia and one of the largest worldwide. TASS is registered as a Federal State Unitary Enterprise, owned by the Government of Russia. Headquartered in Moscow, it has 70 offices in Russia and in the Commonwealth of Independent States (CIS), \"along with 56 global branches in 53 countries\".",
-                "extract_html": "<p>The <b>Russian News Agency TASS</b>, or simply <b>TASS</b>, is a state-owned news agency. Established in the Russian Empire in 1904 as the Saint Petersburg Telegraph Agency, it is the largest in Russia and one of the largest worldwide.</p><p>TASS is registered as a Federal State Unitary Enterprise, owned by the Government of Russia. Headquartered in Moscow, it has 70 offices in Russia and in the Commonwealth of Independent States (CIS), \"along with 56 global branches in 53 countries\".</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.038Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=429,452"
+                "value": "t=429,444"
             }
         },
         "body": {
@@ -1738,7 +1102,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.039Z",
+        "created": "2026-11-24T12:00:00.025Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1751,7 +1115,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=431,456"
+                "value": "t=431,446"
             }
         },
         "body": {
@@ -1779,97 +1143,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.040Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=433,458"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Radio_Free_Europe/Radio_Liberty",
-            "frametrail:name": "Radio Free Europe/Radio Liberty",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Radio_Free_Europe_%28Radio_Liberty%29_building_in_Prague-Stra%C5%A1nice_02.jpg/330px-Radio_Free_Europe_%28Radio_Liberty%29_building_in_Prague-Stra%C5%A1nice_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Radio_Free_Europe/Radio_Liberty",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "US-funded international media outlet",
-                "extract": "Radio Free Europe/Radio Liberty (RFE/RL) is an American state-funded media organization broadcasting news and analyses in 27 languages to 23 countries across Eastern Europe, Central Asia, the Caucasus, and the Middle East. Headquartered in Prague since 1995, RFE/RL operates 21 local bureaus with over 500 core staff.",
-                "extract_html": "<p><b>Radio Free Europe/Radio Liberty</b> (<b>RFE/RL</b>) is an American state-funded media organization broadcasting news and analyses in 27 languages to 23 countries across Eastern Europe, Central Asia, the Caucasus, and the Middle East. Headquartered in Prague since 1995, RFE/RL operates 21 local bureaus with over 500 core staff.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.041Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=438,462"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-            "frametrail:name": "Vladimir Putin",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Leader of Russia since 1999",
-                "extract": "Vladimir Vladimirovich Putin (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999.",
-                "extract_html": "<p><b>Vladimir Vladimirovich Putin</b> (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the <i>de facto</i> leader of Russia since 1999.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.042Z",
+        "created": "2026-11-24T12:00:00.026Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1882,7 +1156,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=444,468"
+                "value": "t=444,460"
             }
         },
         "body": {
@@ -1921,7 +1195,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.043Z",
+        "created": "2026-11-24T12:00:00.027Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1934,7 +1208,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=446,470"
+                "value": "t=446,460"
             }
         },
         "body": {
@@ -1973,7 +1247,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.044Z",
+        "created": "2026-11-24T12:00:00.028Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -1986,52 +1260,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=448,472"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Sea_of_Azov",
-            "frametrail:name": "Sea of Azov",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Azow_Sea_Sunset.JPG/330px-Azow_Sea_Sunset.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Sea_of_Azov",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Inland sea in eastern Europe",
-                "extract": "The Sea of Azov is an inland shelf sea in Eastern Europe connected to the Black Sea by the narrow (about 4 km (2.5 mi)) Strait of Kerch, and sometimes regarded as a northern extension of the Black Sea. The sea is bounded by Russia on the east, and by Ukraine on the northwest and southwest (the parts of Ukraine bordering the sea have been under Russian occupation since 2022). It is an important access route for Central Asia, from the Caspian Sea via the Volga–Don Canal.",
-                "extract_html": "<p>The <b>Sea of Azov</b> is an inland shelf sea in Eastern Europe connected to the Black Sea by the narrow (about 4 km (2.5 mi)) Strait of Kerch, and sometimes regarded as a northern extension of the Black Sea. The sea is bounded by Russia on the east, and by Ukraine on the northwest and southwest (the parts of Ukraine bordering the sea have been under Russian occupation since 2022). It is an important access route for Central Asia, from the Caspian Sea via the Volga–Don Canal.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.045Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=458,482"
+                "value": "t=458,477"
             }
         },
         "body": {
@@ -2063,7 +1292,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.046Z",
+        "created": "2026-11-24T12:00:00.029Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2076,7 +1305,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=460,484"
+                "value": "t=460,478"
             }
         },
         "body": {
@@ -2104,7 +1333,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.047Z",
+        "created": "2026-11-24T12:00:00.030Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2117,52 +1346,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=463,486"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Istanbul",
-            "frametrail:name": "Istanbul",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Istanbul",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Largest city in Turkey",
-                "extract": "Istanbul, historically known as Constantinople, is the largest city in Turkey, a megacity, constituting the country's economic, cultural, and historical center. With a population of over 15 million, it is home to 18% of the population of Turkey. Istanbul is among the largest cities in Europe and in the world by population. It is a city on two continents; about two-thirds of its population live in Europe and the rest in Asia. Istanbul straddles the Bosphorus – one of the world's busiest waterways – in northwestern Turkey, between the Sea of Marmara and the Black Sea. Its area of 5,461 square kilometers (2,109 mi2) is coterminous with Istanbul Province.",
-                "extract_html": "<p><b>Istanbul</b>, historically known as <b>Constantinople</b>, is the largest city in Turkey, a megacity, constituting the country's economic, cultural, and historical center. With a population of over 15 million, it is home to 18% of the population of Turkey. Istanbul is among the largest cities in Europe and in the world by population. It is a city on two continents; about two-thirds of its population live in Europe and the rest in Asia. Istanbul straddles the Bosphorus – one of the world's busiest waterways – in northwestern Turkey, between the Sea of Marmara and the Black Sea. Its area of 5,461 square kilometers (2,109 mi<sup>2</sup>) is coterminous with Istanbul Province.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.048Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=477,500"
+                "value": "t=477,493"
             }
         },
         "body": {
@@ -2194,7 +1378,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.049Z",
+        "created": "2026-11-24T12:00:00.031Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2207,7 +1391,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=478,502"
+                "value": "t=478,498"
             }
         },
         "body": {
@@ -2235,7 +1419,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.050Z",
+        "created": "2026-11-24T12:00:00.032Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2248,7 +1432,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=493,516"
+                "value": "t=493,506"
             }
         },
         "body": {
@@ -2287,7 +1471,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.051Z",
+        "created": "2026-11-24T12:00:00.033Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2300,7 +1484,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=498,522"
+                "value": "t=498,511"
             }
         },
         "body": {
@@ -2328,7 +1512,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.052Z",
+        "created": "2026-11-24T12:00:00.034Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2341,52 +1525,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=500,524"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Frontline_(American_TV_program)",
-            "frametrail:name": "Frontline",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Frontline_(American_TV_program)",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "PBS investigative journalism program",
-                "extract": "Frontline (stylized in all capital letters) is an investigative documentary program distributed by the Public Broadcasting Service (PBS) in the United States. Episodes are produced at WGBH in Boston, Massachusetts. The series has covered a variety of domestic and international issues, including terrorism, elections, environmental disasters, and other sociopolitical issues. Since its debut in 1983, Frontline has aired in the United States for 42 seasons and has won critical acclaim and awards in broadcast journalism. Frontline has produced over 800 documentaries from both in-house and independent filmmakers, 200 of which are available online.",
-                "extract_html": "<p><i><b>Frontline</b></i> (stylized in all capital letters) is an investigative documentary program distributed by the Public Broadcasting Service (PBS) in the United States. Episodes are produced at WGBH in Boston, Massachusetts. The series has covered a variety of domestic and international issues, including terrorism, elections, environmental disasters, and other sociopolitical issues. Since its debut in 1983, <i>Frontline</i> has aired in the United States for 42 seasons and has won critical acclaim and awards in broadcast journalism. <i>Frontline</i> has produced over 800 documentaries from both in-house and independent filmmakers, 200 of which are available online.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.053Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=506,530"
+                "value": "t=506,527"
             }
         },
         "body": {
@@ -2418,7 +1557,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.054Z",
+        "created": "2026-11-24T12:00:00.035Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2431,7 +1570,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=527,552"
+                "value": "t=527,541"
             }
         },
         "body": {
@@ -2463,7 +1602,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.055Z",
+        "created": "2026-11-24T12:00:00.036Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2476,7 +1615,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=535,560"
+                "value": "t=535,553"
             }
         },
         "body": {
@@ -2515,52 +1654,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.056Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=537,562"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Kerch_Strait",
-            "frametrail:name": "Kerch Strait",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kerch_Strait%2C_Ukraine%2C_Russia%2C_near_natural_colors_satellite_image%2C_LandSat-5%2C_2011-08-30.jpg/330px-Kerch_Strait%2C_Ukraine%2C_Russia%2C_near_natural_colors_satellite_image%2C_LandSat-5%2C_2011-08-30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Kerch_Strait",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Strait connecting the Black Sea and the Sea of Azov",
-                "extract": "The Kerch Strait is a strait in Eastern Europe. It connects the Black Sea and the Sea of Azov, separating the Kerch Peninsula of Crimea in the west from the Taman Peninsula of Russia's Krasnodar Krai in the east. The strait is 3.1 kilometres (1.9 mi) to 15 kilometres (9.3 mi) wide and up to 18 metres (59 ft) deep. The most important harbor, the Crimean city of Kerch, gives its name to the strait, formerly known as the Cimmerian Bosporus or Straits of Taman. It has also been called the Straits of Yenikale after the Yeni-Kale fortress in Kerch.",
-                "extract_html": "<p>The <b>Kerch Strait</b> is a strait in Eastern Europe. It connects the Black Sea and the Sea of Azov, separating the Kerch Peninsula of Crimea in the west from the Taman Peninsula of Russia's Krasnodar Krai in the east. The strait is 3.1 kilometres (1.9 mi) to 15 kilometres (9.3 mi) wide and up to 18 metres (59 ft) deep. The most important harbor, the Crimean city of Kerch, gives its name to the strait, formerly known as the <b>Cimmerian Bosporus</b> or <b>Straits of Taman</b>. It has also been called the <b>Straits of Yenikale</b> after the Yeni-Kale fortress in Kerch.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.057Z",
+        "created": "2026-11-24T12:00:00.037Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2612,7 +1706,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.058Z",
+        "created": "2026-11-24T12:00:00.038Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2657,97 +1751,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.059Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=560,584"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Transponder",
-            "frametrail:name": "Transponder",
-            "frametrail:thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/407_Transponder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Transponder",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Device that emits an identifying signal in response to a received signal",
-                "extract": "In telecommunications, a transponder is a device that, upon receiving a signal, emits a different signal in response. The term is a blend of transmitter and responder. In air navigation or radio frequency identification, a flight transponder is an automated transceiver in an aircraft that emits a coded identifying signal in response to an interrogating received signal.",
-                "extract_html": "<p>In telecommunications, a <b>transponder</b> is a device that, upon receiving a signal, emits a different signal in response. The term is a blend of <i>transmitter</i> and <i>responder</i>.</p><p>In air navigation or radio frequency identification, a flight transponder is an automated transceiver in an aircraft that emits a coded identifying signal in response to an interrogating received signal.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.060Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=586,610"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/UCL_Centre_for_Advanced_Spatial_Analysis",
-            "frametrail:name": "UCL Centre for Advanced Spatial Analysis",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/UCL_Centre_for_Advanced_Spatial_Analysis",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Research centre",
-                "extract": "The Centre for Advanced Spatial Analysis (CASA) is a research centre at University College London (UCL), which specialises in the application and visualisation of spatial analytic techniques and simulation models to cities and regions. It is a constituent department of The Bartlett Faculty of the Built-Environment (The Bartlett School).",
-                "extract_html": "<p>The <b>Centre for Advanced Spatial Analysis</b> (<b>CASA</b>) is a research centre at University College London (UCL), which specialises in the application and visualisation of spatial analytic techniques and simulation models to cities and regions. It is a constituent department of The Bartlett Faculty of the Built-Environment (The Bartlett School).</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.061Z",
+        "created": "2026-11-24T12:00:00.039Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2792,7 +1796,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.062Z",
+        "created": "2026-11-24T12:00:00.040Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2833,48 +1837,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.063Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-source"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=602,628"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "webpage",
-            "format": "text/html",
-            "value": "https://www.bellingcat.com/resources/2023/05/11/peering-beyond-the-clouds-a-guide-to-bellingcats-ship-detection-tool/",
-            "frametrail:name": "Bellingcat: a guide to the Ship Detection Tool",
-            "frametrail:thumb": "https://www.bellingcat.com/app/uploads/2023/05/Screenshot-2023-05-10-at-23.49.31.png",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "embed": "forbidden",
-                "description": "How radar from orbit sees ships through cloud and at night, and how to use the tool."
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.064Z",
+        "created": "2026-11-24T12:00:00.041Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -2919,52 +1882,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.065Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=606,632"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Synthetic-aperture_radar",
-            "frametrail:name": "Synthetic-aperture radar",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TEIDE.JPG/330px-TEIDE.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Synthetic-aperture_radar",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Form of radar used to create images of landscapes",
-                "extract": "Synthetic-aperture radar (SAR) is a form of radar that is used to create two-dimensional images or three-dimensional reconstructions of objects, such as landscapes. SAR uses the motion of the radar antenna over a target region to provide finer spatial resolution than conventional stationary beam-scanning radars. SAR is typically mounted on a moving platform, such as an aircraft or spacecraft, and has its origins in an advanced form of side looking airborne radar (SLAR). The distance the SAR device travels over a target during the period when the target scene is illuminated creates the large synthetic antenna aperture (the size of the antenna). Typically, the larger the aperture, the higher the image resolution will be, regardless of whether the aperture is physical (a large antenna) or synthetic (a moving antenna) – this allows SAR to create high-resolution images with comparatively small physical antennas. For a fixed antenna size and orientation, objects which are further away remain illuminated longer – therefore SAR has the property of creating larger synthetic apertures for more distant objects, which results in a consistent spatial resolution over a range of viewing distances.",
-                "extract_html": "<p><b>Synthetic-aperture radar</b> (<b>SAR</b>) is a form of radar that is used to create two-dimensional images or three-dimensional reconstructions of objects, such as landscapes. SAR uses the motion of the radar antenna over a target region to provide finer spatial resolution than conventional stationary beam-scanning radars. SAR is typically mounted on a moving platform, such as an aircraft or spacecraft, and has its origins in an advanced form of side looking airborne radar (SLAR). The distance the SAR device travels over a target during the period when the target scene is illuminated creates the large <i>synthetic</i> antenna aperture (the <i>size</i> of the antenna). Typically, the larger the aperture, the higher the image resolution will be, regardless of whether the aperture is physical (a large antenna) or synthetic (a moving antenna) – this allows SAR to create high-resolution images with comparatively small physical antennas. For a fixed antenna size and orientation, objects which are further away remain illuminated longer – therefore SAR has the property of creating larger synthetic apertures for more distant objects, which results in a consistent spatial resolution over a range of viewing distances.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.066Z",
+        "created": "2026-11-24T12:00:00.042Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3009,7 +1927,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.067Z",
+        "created": "2026-11-24T12:00:00.043Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3054,7 +1972,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.068Z",
+        "created": "2026-11-24T12:00:00.044Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3099,7 +2017,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.069Z",
+        "created": "2026-11-24T12:00:00.045Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3140,7 +2058,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.070Z",
+        "created": "2026-11-24T12:00:00.046Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3181,7 +2099,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.071Z",
+        "created": "2026-11-24T12:00:00.047Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3233,7 +2151,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.072Z",
+        "created": "2026-11-24T12:00:00.048Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3278,7 +2196,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.073Z",
+        "created": "2026-11-24T12:00:00.049Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3320,7 +2238,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.074Z",
+        "created": "2026-11-24T12:00:00.050Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3365,7 +2283,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.075Z",
+        "created": "2026-11-24T12:00:00.051Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3410,7 +2328,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.076Z",
+        "created": "2026-11-24T12:00:00.052Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3455,7 +2373,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.077Z",
+        "created": "2026-11-24T12:00:00.053Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3500,7 +2418,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.078Z",
+        "created": "2026-11-24T12:00:00.054Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3513,7 +2431,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=860,886"
+                "value": "t=860,883"
             }
         },
         "body": {
@@ -3545,7 +2463,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.079Z",
+        "created": "2026-11-24T12:00:00.055Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3558,7 +2476,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=883,908"
+                "value": "t=883,901"
             }
         },
         "body": {
@@ -3590,52 +2508,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.080Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://www.youtube.com/embed/3KsICByONpI",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=884,908"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Astrakhan",
-            "frametrail:name": "Astrakhan, the ship's home port",
-            "frametrail:thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Astrakhan_-_Russia.jpg/330px-Astrakhan_-_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Astrakhan",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Administrative centre of Astrakhan Oblast, Russia",
-                "extract": "Astrakhan is the largest city and administrative centre of Astrakhan Oblast in southern Russia. The city lies on two banks of the Volga, in the upper part of the Volga Delta, on eleven islands of the Caspian Depression, 100 km (62 mi) from the Caspian Sea, with a population of 475,629 residents at the 2021 Census. At an elevation of 28 meters (92 ft) below sea level, it is the lowest city in Russia.",
-                "extract_html": "<p><b>Astrakhan</b> is the largest city and administrative centre of Astrakhan Oblast in southern Russia. The city lies on two banks of the Volga, in the upper part of the Volga Delta, on eleven islands of the Caspian Depression, 100 km (62 mi) from the Caspian Sea, with a population of 475,629 residents at the 2021 Census. At an elevation of 28 meters (92 ft) below sea level, it is the lowest city in Russia.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.081Z",
+        "created": "2026-11-24T12:00:00.056Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3676,7 +2549,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.082Z",
+        "created": "2026-11-24T12:00:00.057Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3689,7 +2562,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=901,926"
+                "value": "t=901,914"
             }
         },
         "body": {
@@ -3728,7 +2601,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.083Z",
+        "created": "2026-11-24T12:00:00.058Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3741,7 +2614,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=914,938"
+                "value": "t=914,937"
             }
         },
         "body": {
@@ -3769,7 +2642,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.084Z",
+        "created": "2026-11-24T12:00:00.059Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3810,7 +2683,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.085Z",
+        "created": "2026-11-24T12:00:00.060Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3855,7 +2728,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.086Z",
+        "created": "2026-11-24T12:00:00.061Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3900,7 +2773,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.087Z",
+        "created": "2026-11-24T12:00:00.062Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3945,7 +2818,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.088Z",
+        "created": "2026-11-24T12:00:00.063Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -3990,7 +2863,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.089Z",
+        "created": "2026-11-24T12:00:00.064Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
@@ -4031,7 +2904,7 @@
             "type": "Person",
             "id": "1"
         },
-        "created": "2026-11-24T12:00:00.090Z",
+        "created": "2026-11-24T12:00:00.065Z",
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [

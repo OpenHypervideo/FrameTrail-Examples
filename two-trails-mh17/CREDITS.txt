@@ -18,13 +18,13 @@ Materials beside the film
     Videos, embedded from YouTube: four further films of the investigation team (Openbaar Ministerie): an intercepted call of 16 July 2014, the weapon, the forensic investigation, the detonation tests; Bellingcat's copy of the video of the launcher in Zuhres; the video of the launcher in Luhansk as Ukraine's Ministry of Internal Affairs published it; a recording of the Zello radio channel of Torez, Shakhtarsk and Snizhne of 17 July 2014 (torezinfo).
     Post on X: the photograph of the smoke trail as it was posted on the afternoon of 17 July 2014, shown as the post's own embed.
     Pages shown in a frame from their own sites: the District Court of The Hague's MH17 site, Correctiv, Mashable, the blog Ukraine at War.
-    Pages shown as a card with a link: Bellingcat (ten articles and its report; the site announces that it will not allow framing), the Netherlands Public Prosecution Service, the Dutch police, the Dutch Safety Board, Paris Match, The Guardian, BuzzFeed News, The Daily Telegraph, RTL Nieuws.
+    Pages shown as a card with a link: Bellingcat (nine articles; the site announces that it will not allow framing), the Netherlands Public Prosecution Service, the Dutch police, the Dutch Safety Board, Paris Match, The Guardian, The Daily Telegraph, RTL Nieuws.
 
 Maps
     OpenStreetMap, © OpenStreetMap contributors (openstreetmap.org/copyright), drawn by the player when a place is opened. A town or port is marked at its own position, not at the exact spot of a sighting.
 
 Wikipedia
-    Summaries of 40 articles of the English Wikipedia, licensed CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), each with a link to its article and so to its authors. Their pictures are shown from Wikimedia's servers and are not copied here.
+    Summaries of 13 articles of the English Wikipedia, licensed CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), each with a link to its article and so to its authors. Their pictures are shown from Wikimedia's servers and are not copied here.
 
 Data and build scripts
     Written for this example. Public domain (CC0).
