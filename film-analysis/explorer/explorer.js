@@ -5,7 +5,7 @@
      t_<films joined by - | n>_<text>_<w whole words | s>_n
      v_<films joined by - | n>_<value numbers: - is OR, -- is AND>
 
-   It reaches into FrameTrail's internals: the modules HypervideoModel and AnnotationsController (through an extension it registers), the two libraries FrameTrail brings along for sorting and dragging (Sortable, interact.js: see "Letting go of an instance"), and in explorer.css the class names of the player and of Timelines views. Check all of it after an upgrade of the build in ../frametrail/. */
+   It reaches into FrameTrail's internals: the modules HypervideoModel and AnnotationsController (through an extension it registers), and in explorer.css the class names of the player and of Timelines views. Check both after an upgrade of the build in ../frametrail/. */
 
 (function () {
 
@@ -762,113 +762,42 @@
         entry = { hypervideo: hv, annotations: records.map(function (record) { return record.raw; }) };
         if (loaded.vtt && !options.engine) { entry.subtitles = {}; entry.subtitles[loaded.language] = loaded.vtt; }
 
-        // One instance starts at a time: what it adds to the page while starting is noted as its own (see "Letting go of an instance")
-        var started = starting.then(function () {
-            return new Promise(function (resolve, reject) {
-                var inst, done = false, bodyBefore = Array.prototype.slice.call(document.body.children), ledger = [];
-                var finish = function (error) {
-                    if (done) { return; }
-                    done = true;
-                    clearTimeout(timer);
-                    recording = null;
-                    if (error) { reject(error); return; }
-                    resolve({ key: key, inst: inst, ft: modules[key], ledger: ledger,
-                              extras: Array.prototype.slice.call(document.body.children).filter(function (child) { return bodyBefore.indexOf(child) === -1; }) });
-                };
-                // A player is ready when its video is. A streamed film may take long or never come (offline, blocked): its timelines are drawn before that, so the page goes on after a few seconds and the film arrives when it does. A row-drawing instance has no video and must be ready.
-                var timer = setTimeout(function () {
-                    finish(!options.engine && modules[key] && document.querySelector('#' + key + ' .timelineList') ? null : new Error('FrameTrail did not start'));
-                }, options.engine ? 60000 : 6000);
-                recording = ledger;
-                try {
-                    inst = FrameTrail.init({
-                        target: '#' + key, dataPath: DATA, startID: '0',
-                        config: clone(S.config), tagdefinitions: definitions(), users: S.index.users,
-                        contents: [entry],
-                        resources: [{ label: 'Resources', type: 'frametrail', data: S.resources }],
-                        extensions: [{ name: 'explorer', settings: { key: key } }]
-                    }, 'PlayerLauncher');
-                } catch (error) { finish(error); return; }
-                inst.on('ready', function () { finish(); });
+        return new Promise(function (resolve, reject) {
+            // A player is ready when its video is. A streamed film may take long or never come (offline, blocked): its timelines are drawn before that, so the page goes on after a few seconds and the film arrives when it does. A row-drawing instance has no video and must be ready.
+            var inst, timer = setTimeout(function () {
+                if (!options.engine && modules[key] && document.querySelector('#' + key + ' .timelineList')) { resolve({ key: key, inst: inst, ft: modules[key] }); }
+                else { reject(new Error('FrameTrail did not start')); }
+            }, options.engine ? 60000 : 6000);
+            try {
+                inst = FrameTrail.init({
+                    target: '#' + key, dataPath: DATA, startID: '0',
+                    config: clone(S.config), tagdefinitions: definitions(), users: S.index.users,
+                    contents: [entry],
+                    resources: [{ label: 'Resources', type: 'frametrail', data: S.resources }],
+                    extensions: [{ name: 'explorer', settings: { key: key } }]
+                }, 'PlayerLauncher');
+            } catch (error) { clearTimeout(timer); reject(error); return; }
+            inst.on('ready', function () {
+                clearTimeout(timer);
+                resolve({ key: key, inst: inst, ft: modules[key] });
             });
         });
-        starting = started.catch(function () {});
-        return started;
 
     }
 
-
-    /* ------------------------------------------------------------------------------------------------------------
-       Letting go of an instance
-
-       FrameTrail's destroy() (build develop-d07450f) takes a player out of the page but leaves behind what keeps
-       all of it in memory, its elements and its annotations: after ten redraws of a film with 8,000 annotations the
-       page held 2.6 million elements. What it leaves, and what this page therefore takes away itself:
-         1. listeners on window and document (28 per instance: the router's popstate and hashchange, keys, focus,
-            fullscreen, …). They are noted while the instance starts (only one starts at a time) and removed here.
-            Only the kinds of events FrameTrail's modules listen to are noted, so a library's own listener (a video
-            host's "message", say) is never taken for an instance's; Sortable and interact.js are made to add theirs
-            before the first instance starts.
-         2. the sort and drag handlers of its timelines: Sortable and interact.js keep lists of the elements.
-         3. what it put into <body> (the "Choose Resources" dialog).
-         4. the global variable timelineList, which FrameTrail sets to the Timelines view it drew last.
-       When FrameTrail's destroy() does this itself, this section can go (keep the popstate guard in start()).
-       ------------------------------------------------------------------------------------------------------------ */
-
-    var starting = Promise.resolve(),   // the start of the instance before
-        recording = null;               // the listeners the starting instance adds
-    var INSTANCE_EVENTS = /^(scroll|resize|orientationchange|pointerdown|pointermove|mousemove|mouseup|touchend|click|keydown|keyup|input|change|paste|focus|blur|visibilitychange|pagehide|pageshow|beforeunload|popstate|hashchange|(webkit|moz)?fullscreenchange)$/;
-
-    [window, document].forEach(function (target) {
-        var add = target.addEventListener;
-        target.addEventListener = function (type, listener, options) {
-            if (recording && INSTANCE_EVENTS.test(type)) { recording.push({ target: target, type: type, listener: listener, options: options }); }
-            return add.apply(this, arguments);
-        };
-    });
-
-    // The two libraries add listeners of their own to the document when they are first used: now, not while an instance starts
-    try {
-        var probe = document.createElement('div');
-        document.documentElement.appendChild(probe);
-        if (window.Sortable) { window.Sortable.create(probe).destroy(); }
-        if (window.interact) { window.interact(probe).draggable({}).unset(); }
-        probe.parentNode.removeChild(probe);
-    } catch (error) { console.error(error); }
-
-    // The sort and drag handlers of everything inside an element
-    function releaseHandlers(root) {
-        try {
-            if (window.Sortable) {
-                [root].concat($$('*', root)).forEach(function (node) { var sortable = window.Sortable.get(node); if (sortable) { sortable.destroy(); } });
-            }
-            var list = window.interact && window.interact.scope && window.interact.scope.interactables && window.interact.scope.interactables.list;
-            (list || []).slice().forEach(function (interactable) {
-                var target = interactable.target, context = typeof interactable.context === 'function' ? interactable.context() : null;
-                if ((target && target.nodeType === 1 && root.contains(target)) || (context && context.nodeType === 1 && root.contains(context))) { interactable.unset(); }
-            });
-        } catch (error) { console.error(error); }
-    }
-
+    // FrameTrail's destroy() takes the instance's element out of the page and everything the instance added elsewhere (it needs a build that has commit 474d533, "Unload modules on destroy and re-init": before it, a destroyed instance stayed in memory whole)
     function destroyInstance(instance) {
         if (!instance) { return; }
         if (instance.observer) { instance.observer.disconnect(); }
-        var mount = document.getElementById(instance.key);
-        if (mount) { releaseHandlers(mount); }
         try { instance.inst.destroy(); } catch (error) { console.error(error); }
-        (instance.ledger || []).forEach(function (entry) { entry.target.removeEventListener(entry.type, entry.listener, entry.options); });
-        (instance.extras || []).forEach(function (node) { if (node.parentNode) { node.parentNode.removeChild(node); } });
-        if (window.timelineList && window.timelineList.nodeType === 1 && !document.contains(window.timelineList)) { window.timelineList = null; }
         delete modules[instance.key];
-        mount = document.getElementById(instance.key);
-        if (mount) { mount.parentNode.removeChild(mount); }
+        var left = document.getElementById(instance.key);
+        if (left) { left.parentNode.removeChild(left); }
     }
 
     function destroyAll() {
         Object.keys(S.players).forEach(function (i) { destroyInstance(S.players[i]); });
         S.players = {};
-        // The list's rows are drawn by the hidden instances into the page's own element
-        if ($('#xpStage .xpRows')) { releaseHandlers($('#xpStage .xpRows')); }
         S.engines.forEach(destroyInstance);
         S.engines = [];
     }
@@ -1418,7 +1347,7 @@
             setupHeader();
             setupTrees();
             setupExamples();
-            // The address is the page's: a player's router, which listens for the same events after this, would take a step back or forward for a change of its hypervideo and show its overview
+            // The address is the page's: a player's router, which listens for the same events after this one, would take a step back or forward for a change of its hypervideo and show its overview
             window.addEventListener('popstate', function (event) {
                 event.stopImmediatePropagation();
                 if (location.search !== S.address) { applyAddress(location.search); }
@@ -1432,11 +1361,6 @@
     window.annotationExplorer = {
         state: S,
         shown: function () { return union().filter(passes).map(function (record) { return record.raw.id; }); },
-        ledgers: function () {
-            return Object.keys(S.players).map(function (i) { return S.players[i]; }).concat(S.engines).map(function (instance) {
-                return instance.ledger.map(function (entry) { return (entry.target === window ? 'window' : 'document') + ':' + entry.type; }).sort().join(' ');
-            });
-        },
         idle: function () { return $('#xpLoading').hidden; }
     };
 
