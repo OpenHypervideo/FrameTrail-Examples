@@ -321,7 +321,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=34,58"
+                "value": "t=34,57"
             }
         },
         "body": {
@@ -716,7 +716,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=171,184"
+                "value": "t=171,181"
             }
         },
         "body": {
@@ -1393,7 +1393,7 @@
             "selector": {
                 "conformsTo": "http://www.w3.org/TR/media-frags/",
                 "type": "FragmentSelector",
-                "value": "t=413,446"
+                "value": "t=420,446"
             }
         },
         "body": {
@@ -1942,51 +1942,6 @@
         "type": "Annotation",
         "frametrail:type": "Annotation",
         "frametrail:tags": [
-            "ft-background"
-        ],
-        "frametrail:uri": null,
-        "target": {
-            "type": "Video",
-            "source": "https://player.vimeo.com/video/479844049",
-            "selector": {
-                "conformsTo": "http://www.w3.org/TR/media-frags/",
-                "type": "FragmentSelector",
-                "value": "t=678,702"
-            }
-        },
-        "body": {
-            "type": "Text",
-            "frametrail:type": "wikipedia",
-            "format": "text/html",
-            "value": "https://en.wikipedia.org/wiki/Tarek_Bitar",
-            "frametrail:name": "Tarek Bitar",
-            "frametrail:thumb": null,
-            "frametrail:licenseType": null,
-            "frametrail:licenseAttribution": null,
-            "frametrail:attributes": {
-                "articleUrl": "https://en.wikipedia.org/wiki/Tarek_Bitar",
-                "wikiLang": "en",
-                "dir": "ltr",
-                "description": "Lebanese judge (born 1974)",
-                "extract": "Tarek Bitar (Arabic: طارق بيطار, Akkar, born 1974) is a Lebanese judge and the head of Beirut's criminal court, who is the second judge to lead the investigation of the 2020 Beirut Port explosion, succeeding Fadi Sawwan who was dismissed by the Lebanese court after charging two former Amal Party ministers over the blast, which was caused by 2,750 tonnes of ammonium nitrate negligently stored in the port for over six years. Sawwan's dismissal was objected to by the victims’ families because they feared that it would take the case back to zero. In September 2021, Bitar received a threat by Hezbollah.",
-                "extract_html": "<p><b>Tarek Bitar</b> (Arabic: طارق بيطار, Akkar, born 1974) is a Lebanese judge and the head of Beirut's criminal court, who is the second judge to lead the investigation of the 2020 Beirut Port explosion, succeeding Fadi Sawwan who was dismissed by the Lebanese court after charging two former Amal Party ministers over the blast, which was caused by 2,750 tonnes of ammonium nitrate negligently stored in the port for over six years. Sawwan's dismissal was objected to by the victims’ families because they feared that it would take the case back to zero. In September 2021, Bitar received a threat by Hezbollah.</p>"
-            }
-        }
-    },
-    {
-        "@context": [
-            "http://www.w3.org/ns/anno.jsonld",
-            "https://frametrail.org/ns/context.jsonld"
-        ],
-        "creator": {
-            "nickname": "demo",
-            "type": "Person",
-            "id": "1"
-        },
-        "created": "2026-11-24T12:00:00.047Z",
-        "type": "Annotation",
-        "frametrail:type": "Annotation",
-        "frametrail:tags": [
             "ft-source"
         ],
         "frametrail:uri": null,
@@ -2011,6 +1966,51 @@
             "frametrail:attributes": {
                 "embed": "forbidden",
                 "description": "Its report on behalf of the victims carries the witness statements the film shows."
+            }
+        }
+    },
+    {
+        "@context": [
+            "http://www.w3.org/ns/anno.jsonld",
+            "https://frametrail.org/ns/context.jsonld"
+        ],
+        "creator": {
+            "nickname": "demo",
+            "type": "Person",
+            "id": "1"
+        },
+        "created": "2026-11-24T12:00:00.047Z",
+        "type": "Annotation",
+        "frametrail:type": "Annotation",
+        "frametrail:tags": [
+            "ft-background"
+        ],
+        "frametrail:uri": null,
+        "target": {
+            "type": "Video",
+            "source": "https://player.vimeo.com/video/479844049",
+            "selector": {
+                "conformsTo": "http://www.w3.org/TR/media-frags/",
+                "type": "FragmentSelector",
+                "value": "t=696,706"
+            }
+        },
+        "body": {
+            "type": "Text",
+            "frametrail:type": "wikipedia",
+            "format": "text/html",
+            "value": "https://en.wikipedia.org/wiki/Tarek_Bitar",
+            "frametrail:name": "Tarek Bitar",
+            "frametrail:thumb": null,
+            "frametrail:licenseType": null,
+            "frametrail:licenseAttribution": null,
+            "frametrail:attributes": {
+                "articleUrl": "https://en.wikipedia.org/wiki/Tarek_Bitar",
+                "wikiLang": "en",
+                "dir": "ltr",
+                "description": "Lebanese judge (born 1974)",
+                "extract": "Tarek Bitar (Arabic: طارق بيطار, Akkar, born 1974) is a Lebanese judge and the head of Beirut's criminal court, who is the second judge to lead the investigation of the 2020 Beirut Port explosion, succeeding Fadi Sawwan who was dismissed by the Lebanese court after charging two former Amal Party ministers over the blast, which was caused by 2,750 tonnes of ammonium nitrate negligently stored in the port for over six years. Sawwan's dismissal was objected to by the victims’ families because they feared that it would take the case back to zero. In September 2021, Bitar received a threat by Hezbollah.",
+                "extract_html": "<p><b>Tarek Bitar</b> (Arabic: طارق بيطار, Akkar, born 1974) is a Lebanese judge and the head of Beirut's criminal court, who is the second judge to lead the investigation of the 2020 Beirut Port explosion, succeeding Fadi Sawwan who was dismissed by the Lebanese court after charging two former Amal Party ministers over the blast, which was caused by 2,750 tonnes of ammonium nitrate negligently stored in the port for over six years. Sawwan's dismissal was objected to by the victims’ families because they feared that it would take the case back to zero. In September 2021, Bitar received a threat by Hezbollah.</p>"
             }
         }
     },
