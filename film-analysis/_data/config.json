@@ -8,7 +8,7 @@
     "userNeedsConfirmation": true,
     "alwaysForceLogin": false,
     "allowUploads": true,
-    "theme": "dark",
+    "theme": "bright",
     "videoFit": "contain",
     "defaultLanguage": "en",
     "overviewTitle": "Film Analysis: Annotations of the AdA Project"

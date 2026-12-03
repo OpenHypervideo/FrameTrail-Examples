@@ -1,8 +1,21 @@
-/* Film Analysis: the annotations of the AdA project around ten films and a comparison.
-   The rows, colours and legends of the annotation types are FrameTrail's (Timelines views by tags); this file only
-   sets the empty stage of the films that are not shown. */
+/* Film Analysis: the annotations of the AdA project around ten films and a comparison. The rows, colours and legends of the annotation types are FrameTrail's (Timelines views by tags); this file sets the layout (a low player, the timelines below it as high as the rest) and the empty stage of the films that are not shown. It styles FrameTrail's internal class names (.mainContainer, .slideArea, .playerContainer, .areaBottomContainer, .videoContainer), states (.inFullscreen, .editActive, data-edit-mode) and its container ft-root: check it after every version upgrade. */
 
-/* The film card and the scene titles lie on a stage without a picture: a quiet ground instead of black */
+/* The player 250 px high, the timelines below it as high as the rest of the window (they scroll inside): where the bottom area is a Timelines view, outside fullscreen, and outside the editor or in its preview (while editing, the layout is FrameTrail's own). Not in FrameTrail's one-column layout (a player 768 px wide or less), which stacks the side areas under the video inside the player. The bottom area drops FrameTrail's minimum height, which would push it past the window's edge in a low window. */
+@container ft-root (min-width: 769px) {
+
+    .frametrail-body:not(.inFullscreen) > .mainContainer:is(:not(.editActive), [data-edit-mode="preview"]) .slideArea:has(> .areaBottomContainer[data-view-type="Timelines"]) > .playerContainer {
+        flex: 0 0 250px;
+    }
+
+    .frametrail-body:not(.inFullscreen) > .mainContainer:is(:not(.editActive), [data-edit-mode="preview"]) .slideArea > .areaBottomContainer[data-view-type="Timelines"] {
+        flex: 1 1 0;
+        min-height: 0;
+    }
+
+}
+
+/* The film card lies on a stage without a picture: a quiet dark ground, as a screen, also in the bright theme, whose video ground is a light veil that would wash out the card's white text */
 .frametrail-body .hypervideoContainer .videoContainer {
     background: #15171c;
+    --video-background-color: transparent;
 }

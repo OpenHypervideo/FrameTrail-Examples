@@ -19,190 +19,14 @@
             "areaBottom": [
                 {
                     "type": "Timelines",
-                    "name": "Segmentation",
+                    "name": "",
                     "description": "",
                     "icon": "",
                     "cssClass": "",
                     "contentSize": "large",
                     "initClosed": false,
                     "collectionFilter": {
-                        "tags": [
-                            "ada-scene"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Language",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-dialoguetext",
-                            "ada-textdiegetic",
-                            "ada-textnondiegetic"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Camera",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-recordingplaybackspeed",
-                            "ada-cameramovementdirection",
-                            "ada-cameraangle"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Montage",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-shot",
-                            "ada-shotduration",
-                            "ada-montagefiguremacro"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Acoustics",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-volume",
-                            "ada-dialogueemotion",
-                            "ada-musicmood"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Bodily Expressivity",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-bodylanguageemotion"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Motifs",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-setting",
-                            "ada-imagecontent"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Automated Analysis",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-shotdetection",
-                            "ada-motiondynamics",
-                            "ada-deepspeech",
-                            "ada-im2txt",
-                            "ada-densecap",
-                            "ada-soundenvelope",
-                            "ada-yamnetmusic",
-                            "ada-yamnetspeech",
-                            "ada-yamnetsilence",
-                            "ada-yamnetother"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    },
-                    "filterAspect": "tags",
-                    "zoomControls": true
-                },
-                {
-                    "type": "Timelines",
-                    "name": "Image Composition",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "large",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-fieldsize",
-                            "ada-imagebrightness",
-                            "ada-colourrange",
-                            "ada-imageintrinsicmovement",
-                            "ada-dominantmovementdirection"
-                        ],
+                        "tags": [],
                         "types": [],
                         "users": [],
                         "text": ""
@@ -215,7 +39,7 @@
             "areaRight": [
                 {
                     "type": "Transcript",
-                    "name": "Dialogue",
+                    "name": "",
                     "description": "",
                     "icon": "",
                     "cssClass": "",
@@ -223,24 +47,6 @@
                     "initClosed": false,
                     "transcriptSource": "en",
                     "showTranscriptSearch": true
-                },
-                {
-                    "type": "TimedContent",
-                    "name": "Image Captions",
-                    "description": "",
-                    "icon": "",
-                    "cssClass": "",
-                    "contentSize": "medium",
-                    "initClosed": false,
-                    "collectionFilter": {
-                        "tags": [
-                            "ada-im2txt",
-                            "ada-densecap"
-                        ],
-                        "types": [],
-                        "users": [],
-                        "text": ""
-                    }
                 }
             ]
         }
