@@ -2,5 +2,36 @@
     "hypervideo-increment": 1,
     "hypervideos": {
         "1": "./1"
+    },
+    "id": "p-the-weather-in-objects",
+    "variables": {
+        "region": {
+            "label": "Where the viewer is tomorrow",
+            "description": "Asked once, at the start of the forecast. The film tells this region at length and the others in a sentence.",
+            "values": [
+                {
+                    "value": "north",
+                    "label": "North Coast"
+                },
+                {
+                    "value": "highlands",
+                    "label": "Highlands"
+                },
+                {
+                    "value": "harbour",
+                    "label": "Harbour"
+                }
+            ]
+        },
+        "contrast": {
+            "label": "Contrast",
+            "description": "Set by the button on the map. The style sheet draws the same objects with stronger contrast.",
+            "values": [
+                {
+                    "value": "high",
+                    "label": "High"
+                }
+            ]
+        }
     }
 }

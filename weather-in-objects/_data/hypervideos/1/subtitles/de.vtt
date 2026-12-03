@@ -12,39 +12,161 @@ Dahinter klart der Himmel auf.
 00:00:12.657 --> 00:00:19.400
 Die Temperaturen erreichen vierzehn Grad an der Nordküste, elf im Hochland und siebzehn am Hafen.
 
+{"region": "north"}
 00:00:21.900 --> 00:00:25.295
 An der Nordküste weht ein frischer Westwind.
 
-00:00:25.495 --> 00:00:28.986
-Um die Mittagszeit erreichen die Böen sechzig Kilometer pro Stunde.
-
-00:00:29.186 --> 00:00:31.011
-Zum Abend lässt der Wind nach.
-
-00:00:33.900 --> 00:00:38.211
+{"region": "highlands"}
+00:00:21.900 --> 00:00:26.211
 Im Hochland setzt früh Regen ein und hält bis zum Nachmittag an.
 
-00:00:38.411 --> 00:00:40.510
-Gegen Mittag regnet es kräftig.
-
-00:00:40.710 --> 00:00:42.738
-Vorsicht auf den Bergpfaden.
-
-00:00:45.900 --> 00:00:47.548
+{"region": "harbour"}
+00:00:21.900 --> 00:00:23.548
 Am Hafen bleibt es trocken.
 
-00:00:47.748 --> 00:00:51.327
+{"region": null}
+00:00:21.900 --> 00:00:25.295
+An der Nordküste weht ein frischer Westwind.
+
+{"region": "north"}
+00:00:26.411 --> 00:00:29.901
+Um die Mittagszeit erreichen die Böen sechzig Kilometer pro Stunde.
+
+{"region": "highlands"}
+00:00:26.411 --> 00:00:28.510
+Gegen Mittag regnet es kräftig.
+
+{"region": "harbour"}
+00:00:26.411 --> 00:00:29.989
 Nach einem grauen Beginn scheint neun Stunden lang die Sonne.
 
-00:00:51.527 --> 00:00:55.789
+{"region": null}
+00:00:26.411 --> 00:00:29.901
+Um die Mittagszeit erreichen die Böen sechzig Kilometer pro Stunde.
+
+{"region": "north"}
+00:00:30.189 --> 00:00:32.015
+Zum Abend lässt der Wind nach.
+
+{"region": "highlands"}
+00:00:30.189 --> 00:00:32.218
+Vorsicht auf den Bergpfaden.
+
+{"region": "harbour"}
+00:00:30.189 --> 00:00:34.452
 Sonnenaufgang ist um sechs Uhr einundzwanzig, Sonnenuntergang um zwanzig Uhr siebenundvierzig.
 
-00:00:58.900 --> 00:01:00.335
+{"region": null}
+00:00:30.189 --> 00:00:34.500
+Im Hochland setzt früh Regen ein und hält bis zum Nachmittag an.
+
+{"region": "north"}
+00:00:34.700 --> 00:00:37.923
+Ihr Morgen beginnt grau, mit Wolken bis zehn Uhr.
+
+{"region": "highlands"}
+00:00:34.700 --> 00:00:37.944
+Gegen sechzehn Uhr zieht Ihr Regen nach Osten ab.
+
+{"region": "harbour"}
+00:00:34.700 --> 00:00:37.431
+Nach dem Mittag kommt eine leichte Seebrise auf.
+
+{"region": null}
+00:00:34.700 --> 00:00:36.800
+Gegen Mittag regnet es kräftig.
+
+{"region": "north"}
+00:00:38.144 --> 00:00:41.106
+Der Nachmittag ist heiter, bei vierzehn Grad.
+
+{"region": "highlands"}
+00:00:38.144 --> 00:00:41.463
+Der Abend ist trocken und kühl, bei elf Grad.
+
+{"region": "harbour"}
+00:00:38.144 --> 00:00:40.871
+Ihr Nachmittag erreicht siebzehn Grad.
+
+{"region": null}
+00:00:38.144 --> 00:00:39.792
+Am Hafen bleibt es trocken.
+
+{"region": "north"}
+00:00:41.663 --> 00:00:44.011
+Halten Sie auf dem Klippenweg Ihren Hut fest.
+
+{"region": "highlands"}
+00:00:41.663 --> 00:00:44.223
+In der Nacht kann sich in den Tälern Nebel bilden.
+
+{"region": "harbour"}
+00:00:41.663 --> 00:00:44.605
+Das Wasser ist noch kalt, bei zwölf Grad.
+
+{"region": null}
+00:00:41.663 --> 00:00:45.242
+Nach einem grauen Beginn scheint neun Stunden lang die Sonne.
+
+{"region": "north"}
+00:00:47.900 --> 00:00:49.705
+Und anderswo auf der Insel.
+
+{"region": "highlands"}
+00:00:47.900 --> 00:00:49.705
+Und anderswo auf der Insel.
+
+{"region": "harbour"}
+00:00:47.900 --> 00:00:49.705
+Und anderswo auf der Insel.
+
+{"region": null}
+00:00:47.900 --> 00:00:49.521
+Und wo sind Sie morgen?
+
+{"region": "north"}
+00:00:49.905 --> 00:00:52.950
+Im Hochland regnet es bis zum Nachmittag.
+
+{"region": "highlands"}
+00:00:49.905 --> 00:00:53.628
+An der Nordküste ist es windig, mit Böen bis sechzig.
+
+{"region": "harbour"}
+00:00:49.905 --> 00:00:53.628
+An der Nordküste ist es windig, mit Böen bis sechzig.
+
+{"region": "north"}
+00:00:53.828 --> 00:00:55.937
+Am Hafen bleibt es trocken und sonnig.
+
+{"region": "highlands"}
+00:00:53.828 --> 00:00:55.937
+Am Hafen bleibt es trocken und sonnig.
+
+{"region": "harbour"}
+00:00:53.828 --> 00:00:56.873
+Im Hochland regnet es bis zum Nachmittag.
+
+00:00:59.900 --> 00:01:01.335
 Und die Aussichten.
 
-00:01:00.535 --> 00:01:05.059
+00:01:01.535 --> 00:01:06.059
 Schauer am Donnerstag, Sonne am Freitag und ein warmer, windstiller Samstag.
 
-00:01:05.259 --> 00:01:07.388
+{"region": "north"}
+00:01:06.259 --> 00:01:09.395
+Das war das Wetter für die Nordküste. Gute Nacht.
+
+{"region": "highlands"}
+00:01:06.259 --> 00:01:09.162
+Das war das Wetter für das Hochland. Gute Nacht.
+
+{"region": "harbour"}
+00:01:06.259 --> 00:01:09.038
+Das war das Wetter für den Hafen. Gute Nacht.
+
+{"region": null}
+00:01:06.259 --> 00:01:08.388
 Das war das Wetter. Gute Nacht.
 

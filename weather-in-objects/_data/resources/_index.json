@@ -1,5 +1,5 @@
 {
-    "resources-increment": 9,
+    "resources-increment": 12,
     "resources": {
         "1": {
             "name": "The island",
@@ -106,16 +106,55 @@
             "attributes": {}
         },
         "9": {
-            "name": "Narration",
+            "name": "Narration: North Coast",
             "type": "audio",
-            "src": "1_1795300009_narration.mp3",
+            "src": "1_1795300009_narration-north.mp3",
             "thumb": null,
             "description": null,
             "creator": "demo",
             "creatorId": "1",
             "created": 1795300009,
             "licenseType": "CC0",
-            "licenseAttribution": "Made for this example",
+            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
+            "attributes": {}
+        },
+        "10": {
+            "name": "Narration: Highlands",
+            "type": "audio",
+            "src": "1_1795300010_narration-highlands.mp3",
+            "thumb": null,
+            "description": null,
+            "creator": "demo",
+            "creatorId": "1",
+            "created": 1795300010,
+            "licenseType": "CC0",
+            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
+            "attributes": {}
+        },
+        "11": {
+            "name": "Narration: Harbour",
+            "type": "audio",
+            "src": "1_1795300011_narration-harbour.mp3",
+            "thumb": null,
+            "description": null,
+            "creator": "demo",
+            "creatorId": "1",
+            "created": 1795300011,
+            "licenseType": "CC0",
+            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
+            "attributes": {}
+        },
+        "12": {
+            "name": "Narration: no region chosen",
+            "type": "audio",
+            "src": "1_1795300012_narration-none.mp3",
+            "thumb": null,
+            "description": null,
+            "creator": "demo",
+            "creatorId": "1",
+            "created": 1795300012,
+            "licenseType": "CC0",
+            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
             "attributes": {}
         }
     }

@@ -18,29 +18,35 @@
     margin-bottom: 10px;
 }
 
+/* The buttons on the map: what takes clicks reads as a button */
+.overlayContainer .resourceDetail[data-type="hotspot"][data-shape="rounded"] .hotspot-label {
+    font-size: 1.35em;
+    font-weight: 600;
+}
+
 /* "High contrast": the same objects, drawn for viewers who need stronger contrast.
-   The button on the map toggles the class on the player. */
-.highContrast .overlayContainer img[src*="map.svg"] {
+   The button on the map sets the viewer variable "contrast", which the player shows as an attribute. */
+.frametrail-body[data-var-contrast="high"] .overlayContainer img[src*="map.svg"] {
     filter: grayscale(1) brightness(.32) contrast(1.5);
 }
-.highContrast .overlayContainer .textOverlayBody,
-.highContrast .overlayContainer .textOverlayBody span,
-.highContrast .overlayContainer .resourceDetail[data-type="counter"],
-.highContrast .overlayContainer .resourceDetail[data-type="counter"] *,
-.highContrast .overlayContainer .resourceDetail[data-type="chart"] text {
+.frametrail-body[data-var-contrast="high"] .overlayContainer .textOverlayBody,
+.frametrail-body[data-var-contrast="high"] .overlayContainer .textOverlayBody span,
+.frametrail-body[data-var-contrast="high"] .overlayContainer .resourceDetail[data-type="counter"],
+.frametrail-body[data-var-contrast="high"] .overlayContainer .resourceDetail[data-type="counter"] *,
+.frametrail-body[data-var-contrast="high"] .overlayContainer .resourceDetail[data-type="chart"] text {
     color: #ffe600 !important;
     fill: #ffe600 !important;
     text-shadow: none;
 }
-.highContrast .overlayContainer .textOverlayCard[style*="background"]:not([style*="0.55"]) {
+.frametrail-body[data-var-contrast="high"] .overlayContainer .textOverlayCard[style*="background"]:not([style*="0.55"]) {
     background: #000 !important;
     outline: 3px solid #ffe600;
 }
-.highContrast .overlayContainer .resourceDetail[data-type="quiz"] .resourceContent {
+.frametrail-body[data-var-contrast="high"] .overlayContainer .resourceDetail[data-type="quiz"] .resourceContent {
     background: #000;
     outline: 3px solid #ffe600;
 }
-.highContrast .captionContainer,
-.highContrast .videoContainer [class*="caption"] {
+.frametrail-body[data-var-contrast="high"] .captionContainer,
+.frametrail-body[data-var-contrast="high"] .videoContainer [class*="caption"] {
     font-size: 130%;
 }
