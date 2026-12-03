@@ -1,0 +1,957 @@
+{
+    "meta": {
+        "name": "Lehman. Gier frisst Herz",
+        "description": "Automated analyses of a German television docudrama: shots, sound envelope, motion, music and speech.",
+        "thumb": "1_1796256008_thumb_lehman-gier-frisst-herz.png",
+        "creator": "demo",
+        "creatorId": "1",
+        "created": 1796256008000,
+        "lastchanged": 1796256008000
+    },
+    "config": {
+        "slidingMode": "adjust",
+        "slidingTrigger": "key",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "Chapters",
+                    "name": "Scenes",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "small",
+                    "initClosed": false,
+                    "showChapterTime": false
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "Timelines",
+                    "name": "Image Composition",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-fieldsize"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Acoustics",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-musicmood"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Automated Analysis",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-shotdetection",
+                            "ada-motiondynamics",
+                            "ada-soundenvelope",
+                            "ada-yamnetmusic",
+                            "ada-yamnetspeech",
+                            "ada-yamnetother"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": null,
+            "src": null,
+            "duration": 5295.808,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.136Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,5295.808&xywh=percent:6,2,88,74"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "About this film",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 28px;\"&gt;&lt;strong&gt;Lehman. Gier frisst Herz&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 15px;\"&gt;2018 · Directed by Raymond Ley · Written by Dirk Eisfeld&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 15px;\"&gt;With Doris Conrad, Isaak Dentler, Christian Ehrich, Mala Emde&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;Annotated version: ARD mediathek, 1:28:16&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;Broadcaster: ARD&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;The film is protected by copyright and is not shown here. The stage stays empty: the scene titles, the dialogue as captions and the annotations below run on the time of the version named above, which a viewer who has it can play beside this page.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "rgba(255,255,255,0.06)",
+                        "textColor": "#ffffff",
+                        "padding": 22
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.137Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,167.54&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 1: Vorspann",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 1: Vorspann&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.138Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=167.54,462.979&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 2: Twin Win: the times they are a'changin'",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 2: Twin Win: the times they are a'changin'&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.139Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=462.979,617.608&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 3: Gier frisst Herz",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 3: Gier frisst Herz&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.140Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=617.608,775.159&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 4: Lehman braucht schnell Geld",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 4: Lehman braucht schnell Geld&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.141Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=775.159,1250.18&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 5: Alt & Doof",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 5: Alt &amp;amp; Doof&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.142Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1250.18,1586.808&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 6: Lehman braucht Deutschland",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 6: Lehman braucht Deutschland&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.143Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1586.808,1856.087&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 7: Geld-Euphorie",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 7: Geld-Euphorie&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.144Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1856.087,2105.427&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 8: Druckauslass",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 8: Druckauslass&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.145Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2105.427,2484.006&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 9: Unmoralisches Verkaufen",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 9: Unmoralisches Verkaufen&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.146Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2484.006,2662.257&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 10: Die Entfesselungsarie",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 10: Die Entfesselungsarie&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.147Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2662.257,2767.495&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 11: Hauptsache der Laden läuft",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 11: Hauptsache der Laden läuft&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.148Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2767.495,3071.488&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 12: \"We did it our way\"",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 12: \"We did it our way\"&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.149Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3071.488,3361.547&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 13: Bank frisst Ersparnisse",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 13: Bank frisst Ersparnisse&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.150Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3361.547,3604.962&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 14: Schwierigkeiten häufen sich",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 14: Schwierigkeiten häufen sich&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.151Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3604.962,3854.905&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 15:  Lonely Lehman",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 15:  Lonely Lehman&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.152Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3854.905,4077.282&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 16: Kurzschluss",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 16: Kurzschluss&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.153Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4077.282,4433.881&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 17: Lehman meldet Insolvenz an",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 17: Lehman meldet Insolvenz an&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.154Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4433.881,4855.674&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 18: Sparer betrogen?",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 18: Sparer betrogen?&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.155Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=4855.674,5067.25&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 19: Opfer der Pleite",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 19: Opfer der Pleite&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.156Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=5067.25,5245.185&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 20: Epilog | Wer trägt die Schuld?",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 20: Epilog | Wer trägt die Schuld?&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.157Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=5245.185,5295.808&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Szene 21: Abspann",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Szene 21: Abspann&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0.0,
+            "title": "Szene 1: Vorspann"
+        },
+        {
+            "start": 167.54,
+            "title": "Szene 2: Twin Win: the times they are a'changin'"
+        },
+        {
+            "start": 462.979,
+            "title": "Szene 3: Gier frisst Herz"
+        },
+        {
+            "start": 617.608,
+            "title": "Szene 4: Lehman braucht schnell Geld"
+        },
+        {
+            "start": 775.159,
+            "title": "Szene 5: Alt & Doof"
+        },
+        {
+            "start": 1250.18,
+            "title": "Szene 6: Lehman braucht Deutschland"
+        },
+        {
+            "start": 1586.808,
+            "title": "Szene 7: Geld-Euphorie"
+        },
+        {
+            "start": 1856.087,
+            "title": "Szene 8: Druckauslass"
+        },
+        {
+            "start": 2105.427,
+            "title": "Szene 9: Unmoralisches Verkaufen"
+        },
+        {
+            "start": 2484.006,
+            "title": "Szene 10: Die Entfesselungsarie"
+        },
+        {
+            "start": 2662.257,
+            "title": "Szene 11: Hauptsache der Laden läuft"
+        },
+        {
+            "start": 2767.495,
+            "title": "Szene 12: \"We did it our way\""
+        },
+        {
+            "start": 3071.488,
+            "title": "Szene 13: Bank frisst Ersparnisse"
+        },
+        {
+            "start": 3361.547,
+            "title": "Szene 14: Schwierigkeiten häufen sich"
+        },
+        {
+            "start": 3604.962,
+            "title": "Szene 15:  Lonely Lehman"
+        },
+        {
+            "start": 3854.905,
+            "title": "Szene 16: Kurzschluss"
+        },
+        {
+            "start": 4077.282,
+            "title": "Szene 17: Lehman meldet Insolvenz an"
+        },
+        {
+            "start": 4433.881,
+            "title": "Szene 18: Sparer betrogen?"
+        },
+        {
+            "start": 4855.674,
+            "title": "Szene 19: Opfer der Pleite"
+        },
+        {
+            "start": 5067.25,
+            "title": "Szene 20: Epilog | Wer trägt die Schuld?"
+        },
+        {
+            "start": 5245.185,
+            "title": "Szene 21: Abspann"
+        }
+    ],
+    "subtitles": []
+}

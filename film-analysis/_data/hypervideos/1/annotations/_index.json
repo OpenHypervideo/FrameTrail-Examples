@@ -1,0 +1,122 @@
+{
+    "mainAnnotation": "4",
+    "annotationfiles": {
+        "4": {
+            "name": "adatsche",
+            "description": "adatsche",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "adatsche",
+            "ownerId": 4
+        },
+        "7": {
+            "name": "jstratil",
+            "description": "jstratil",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "jstratil",
+            "ownerId": 7
+        },
+        "9": {
+            "name": "parallels",
+            "description": "parallels",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "parallels",
+            "ownerId": 9
+        },
+        "21": {
+            "name": "deepspeech",
+            "description": "deepspeech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "deepspeech",
+            "ownerId": 21
+        },
+        "22": {
+            "name": "densecap",
+            "description": "densecap",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "densecap",
+            "ownerId": 22
+        },
+        "23": {
+            "name": "im2txt",
+            "description": "im2txt",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "im2txt",
+            "ownerId": 23
+        },
+        "24": {
+            "name": "motion_dynamics",
+            "description": "motion_dynamics",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "motion_dynamics",
+            "ownerId": 24
+        },
+        "25": {
+            "name": "shotdetection",
+            "description": "shotdetection",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "shotdetection",
+            "ownerId": 25
+        },
+        "26": {
+            "name": "soundenvelope",
+            "description": "soundenvelope",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "soundenvelope",
+            "ownerId": 26
+        },
+        "27": {
+            "name": "yamnet_music",
+            "description": "yamnet_music",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_music",
+            "ownerId": 27
+        },
+        "28": {
+            "name": "yamnet_other",
+            "description": "yamnet_other",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_other",
+            "ownerId": 28
+        },
+        "29": {
+            "name": "yamnet_silence",
+            "description": "yamnet_silence",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_silence",
+            "ownerId": 29
+        },
+        "30": {
+            "name": "yamnet_speech",
+            "description": "yamnet_speech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_speech",
+            "ownerId": 30
+        }
+    }
+}

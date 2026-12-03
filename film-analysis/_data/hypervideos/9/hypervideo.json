@@ -1,0 +1,919 @@
+{
+    "meta": {
+        "name": "The Last Days of Lehman Brothers",
+        "description": "Automated analyses of a British television film: shots, sound envelope, motion, music and speech.",
+        "thumb": "1_1796256009_thumb_the-last-days-of-lehman-brothers.png",
+        "creator": "demo",
+        "creatorId": "1",
+        "created": 1796256009000,
+        "lastchanged": 1796256009000
+    },
+    "config": {
+        "slidingMode": "adjust",
+        "slidingTrigger": "key",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [
+                {
+                    "type": "Chapters",
+                    "name": "Scenes",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "small",
+                    "initClosed": false,
+                    "showChapterTime": false
+                }
+            ],
+            "areaBottom": [
+                {
+                    "type": "Timelines",
+                    "name": "Image Composition",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-fieldsize"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Acoustics",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-musicmood"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Automated Analysis",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-shotdetection",
+                            "ada-motiondynamics",
+                            "ada-deepspeech",
+                            "ada-soundenvelope",
+                            "ada-yamnetmusic",
+                            "ada-yamnetspeech"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": []
+        }
+    },
+    "clips": [
+        {
+            "resourceId": null,
+            "src": null,
+            "duration": 3112.32,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.158Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,3112.32&xywh=percent:6,2,88,74"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "About this film",
+                "frametrail:attributes": {
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 28px;\"&gt;&lt;strong&gt;The Last Days of Lehman Brothers&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 15px;\"&gt;2009 · Directed by Michael Samuels · Written by Craig Warner&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 15px;\"&gt;With Corey Johnson, James Cromwell, David Annen, James Bolam&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 15px;\"&gt;The heads of Wall Street's biggest investment banks were summoned to an evening meeting by the US Treasury Secretary, Hank Paulson, to discuss the plight of another - Lehman Brothers. After...&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;Annotated version: DVD, EAN 8436540901446, 51:52&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;Production: BBC · Broadcaster: TV&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-size: 12px; color: #c8c8c8;\"&gt;The film is protected by copyright and is not shown here. The stage stays empty: the scene titles, the dialogue as captions and the annotations below run on the time of the version named above, which a viewer who has it can play beside this page.&lt;/span&gt;&lt;/p&gt;",
+                    "box": {
+                        "shape": "rectangle",
+                        "background": "rgba(255,255,255,0.06)",
+                        "textColor": "#ffffff",
+                        "padding": 22
+                    }
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.159Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=0,306.749&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 1: Introducing Dick Fuld",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 1: Introducing Dick Fuld&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.160Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=306.749,534.017&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 2: Why should we save Lehman Brothers?",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 2: Why should we save Lehman Brothers?&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.161Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=534.017,684.834&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 3: Bank of America rejecting Lehman Brothers",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 3: Bank of America rejecting Lehman Brothers&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.162Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=684.834,847.503&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 4: If Lehman Brothers fails, might Merrill Lynch be next?",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 4: If Lehman Brothers fails, might Merrill Lynch be next?&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.163Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=847.503,1003.655&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 5: Just in case - Preparing bankruptcy",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 5: Just in case - Preparing bankruptcy&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.164Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1003.655,1283.003&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 6: Explaining the subprime mortgage crisis",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 6: Explaining the subprime mortgage crisis&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.165Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1283.003,1352.942&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 7: Morning call - We should sell Merrill Lynch",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 7: Morning call - We should sell Merrill Lynch&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.166Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1352.942,1412.81&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 8: Dick Fuld getting attacked",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 8: Dick Fuld getting attacked&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.167Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1412.81,1692.908&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 9: Figuring out a private bailout for Lehman Brothers",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 9: Figuring out a private bailout for Lehman Brothers&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.168Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1692.908,1984.74&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 10: Dick Fuld's call with Hank Paulson",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 10: Dick Fuld's call with Hank Paulson&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.169Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=1984.74,2102.439&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 11: Lights out in the bathroom",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 11: Lights out in the bathroom&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.170Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2102.439,2282.865&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 12: Negotiating a deal for Merrill Lynch - Why banking is like art",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 12: Negotiating a deal for Merrill Lynch - Why banking is like art&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.171Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2282.865,2411.629&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 13: Night at the office",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 13: Night at the office&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.172Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2411.629,2511.506&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 14: Taking Hank Paulson's advice to sell Merrill Lynch",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 14: Taking Hank Paulson's advice to sell Merrill Lynch&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.173Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2511.506,2576.446&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 15: Good news for Lehman Brothers - Barclays is willing to buy",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 15: Good news for Lehman Brothers - Barclays is willing to buy&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.174Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2576.447,2674.916&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 16: Merill Lynch",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 16: Merill Lynch&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.175Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2674.916,2860.038&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 17: Last minute failure - Lehman Brothers filing for bankruptcy",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 17: Last minute failure - Lehman Brothers filing for bankruptcy&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.176Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2860.038,2975.328&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 18: Dick Fuld's final phone calls",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 18: Dick Fuld's final phone calls&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.177Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=2975.328,3077.663&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 19: Last day at Lehman Brothers",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 19: Last day at Lehman Brothers&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T00:00:00.178Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=3077.663,3112.31&xywh=percent:6,77,88,8"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Scene 20: Credits",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-size: 20px; color: #e0e0e0;\"&gt;Scene 20: Credits&lt;/span&gt;&lt;/p&gt;"
+                }
+            },
+            "frametrail:events": {}
+        }
+    ],
+    "chapters": [
+        {
+            "start": 0.0,
+            "title": "Scene 1: Introducing Dick Fuld"
+        },
+        {
+            "start": 306.749,
+            "title": "Scene 2: Why should we save Lehman Brothers?"
+        },
+        {
+            "start": 534.017,
+            "title": "Scene 3: Bank of America rejecting Lehman Brothers"
+        },
+        {
+            "start": 684.834,
+            "title": "Scene 4: If Lehman Brothers fails, might Merrill Lynch be next?"
+        },
+        {
+            "start": 847.503,
+            "title": "Scene 5: Just in case - Preparing bankruptcy"
+        },
+        {
+            "start": 1003.655,
+            "title": "Scene 6: Explaining the subprime mortgage crisis"
+        },
+        {
+            "start": 1283.003,
+            "title": "Scene 7: Morning call - We should sell Merrill Lynch"
+        },
+        {
+            "start": 1352.942,
+            "title": "Scene 8: Dick Fuld getting attacked"
+        },
+        {
+            "start": 1412.81,
+            "title": "Scene 9: Figuring out a private bailout for Lehman Brothers"
+        },
+        {
+            "start": 1692.908,
+            "title": "Scene 10: Dick Fuld's call with Hank Paulson"
+        },
+        {
+            "start": 1984.74,
+            "title": "Scene 11: Lights out in the bathroom"
+        },
+        {
+            "start": 2102.439,
+            "title": "Scene 12: Negotiating a deal for Merrill Lynch - Why banking is like art"
+        },
+        {
+            "start": 2282.865,
+            "title": "Scene 13: Night at the office"
+        },
+        {
+            "start": 2411.629,
+            "title": "Scene 14: Taking Hank Paulson's advice to sell Merrill Lynch"
+        },
+        {
+            "start": 2511.506,
+            "title": "Scene 15: Good news for Lehman Brothers - Barclays is willing to buy"
+        },
+        {
+            "start": 2576.447,
+            "title": "Scene 16: Merill Lynch"
+        },
+        {
+            "start": 2674.916,
+            "title": "Scene 17: Last minute failure - Lehman Brothers filing for bankruptcy"
+        },
+        {
+            "start": 2860.038,
+            "title": "Scene 18: Dick Fuld's final phone calls"
+        },
+        {
+            "start": 2975.328,
+            "title": "Scene 19: Last day at Lehman Brothers"
+        },
+        {
+            "start": 3077.663,
+            "title": "Scene 20: Credits"
+        }
+    ],
+    "subtitles": []
+}

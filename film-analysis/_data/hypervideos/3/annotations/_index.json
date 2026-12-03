@@ -1,0 +1,131 @@
+{
+    "mainAnnotation": "2",
+    "annotationfiles": {
+        "2": {
+            "name": "ada",
+            "description": "ada",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "ada",
+            "ownerId": 2
+        },
+        "3": {
+            "name": "ada207",
+            "description": "ada207",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "ada207",
+            "ownerId": 3
+        },
+        "4": {
+            "name": "adatsche",
+            "description": "adatsche",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "adatsche",
+            "ownerId": 4
+        },
+        "5": {
+            "name": "anton",
+            "description": "anton",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "anton",
+            "ownerId": 5
+        },
+        "7": {
+            "name": "jstratil",
+            "description": "jstratil",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "jstratil",
+            "ownerId": 7
+        },
+        "8": {
+            "name": "name",
+            "description": "name",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "name",
+            "ownerId": 8
+        },
+        "9": {
+            "name": "parallels",
+            "description": "parallels",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "parallels",
+            "ownerId": 9
+        },
+        "11": {
+            "name": "qwer",
+            "description": "qwer",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "qwer",
+            "ownerId": 11
+        },
+        "21": {
+            "name": "deepspeech",
+            "description": "deepspeech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "deepspeech",
+            "ownerId": 21
+        },
+        "24": {
+            "name": "motion_dynamics",
+            "description": "motion_dynamics",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "motion_dynamics",
+            "ownerId": 24
+        },
+        "25": {
+            "name": "shotdetection",
+            "description": "shotdetection",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "shotdetection",
+            "ownerId": 25
+        },
+        "26": {
+            "name": "soundenvelope",
+            "description": "soundenvelope",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "soundenvelope",
+            "ownerId": 26
+        },
+        "27": {
+            "name": "yamnet_music",
+            "description": "yamnet_music",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_music",
+            "ownerId": 27
+        },
+        "30": {
+            "name": "yamnet_speech",
+            "description": "yamnet_speech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_speech",
+            "ownerId": 30
+        }
+    }
+}

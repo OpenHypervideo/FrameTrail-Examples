@@ -1,0 +1,68 @@
+{
+    "mainAnnotation": "2",
+    "annotationfiles": {
+        "2": {
+            "name": "ada",
+            "description": "ada",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "ada",
+            "ownerId": 2
+        },
+        "3": {
+            "name": "ada207",
+            "description": "ada207",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "ada207",
+            "ownerId": 3
+        },
+        "9": {
+            "name": "parallels",
+            "description": "parallels",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "parallels",
+            "ownerId": 9
+        },
+        "10": {
+            "name": "pc-linux",
+            "description": "pc-linux",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "pc-linux",
+            "ownerId": 10
+        },
+        "21": {
+            "name": "deepspeech",
+            "description": "deepspeech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "deepspeech",
+            "ownerId": 21
+        },
+        "27": {
+            "name": "yamnet_music",
+            "description": "yamnet_music",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_music",
+            "ownerId": 27
+        },
+        "30": {
+            "name": "yamnet_speech",
+            "description": "yamnet_speech",
+            "created": 1796256000,
+            "lastchanged": 1796256000,
+            "hidden": false,
+            "owner": "yamnet_speech",
+            "ownerId": 30
+        }
+    }
+}

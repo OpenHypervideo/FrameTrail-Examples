@@ -1,0 +1,21 @@
+Film Analysis
+=============
+
+Annotations, film ontology and corpus metadata
+    AdA project (Affektrhetoriken des Audiovisuellen, BMBF eHumanities Research Group "Audio-Visual Rhetorics of Affect"), Freie Universität Berlin: "AdA Filmontology Annotation Data", https://github.com/ProjectAdA/public, licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License (https://creativecommons.org/licenses/by-sa/3.0/).
+    Authors as the data's citation file names them: Jan-Hendrik Bakels, Matthias Grotkopp, Thomas Scherer, Jasper Stratil (Freie Universität Berlin), Henning Agt-Rickauer (Hasso Plattner Institute, Potsdam), Anton Buzal, Yvonne Pfeilschifter, João Pedro Prado, Rebecca Zorko (Freie Universität Berlin).
+    Taken from the static exports of the AdA Annotation Explorer in that repository (annotations/export samples/queries_annotation explorer): the annotations of ten films, the dialogue transcripts and image captions among them, the scenes, the films' metadata, and the AdA Filmontology (annotation types, their values and descriptions, colours).
+    Used as it is, written in FrameTrail's data format: the ontology's annotation types and values as tags (a type a group of its values) with AdA's names, descriptions, colours and value numbers; each AdA annotation as one annotation with AdA's id, times, text and annotator (AdA's account name, a user of this example); the series of volume, sound envelope and motion with their numbers, drawn as the Annotation Explorer drew them. Added: the dialogue also as subtitles; the scenes also as chapters and as titles on the empty stage. AdA's times of creation are written as ISO times, a millisecond apart where AdA gives one annotator several in the same second. Left out: three speech recognition annotations without any text.
+    The data of this example (film-analysis/_data, apart from the pictures below) is likewise licensed under CC BY-SA 3.0.
+
+Films that are shown
+    Sem Maltsev, "Occupy Wall Street" (2011), https://vimeo.com/30877096, licensed under Creative Commons Attribution (CC BY).
+    Ed David, "Where Do We Go From Here? Occupy Wall St." (2011), produced by Dana Salvatore, cinematography by Ed David and Andrew McMullen, edited by Lily Henderson and Ed David, assistant producer Jillian Mason; music: "I Drive" by Cliff Martinez. https://vimeo.com/30778727, licensed under Creative Commons Attribution (CC BY).
+    Neither film is copied: both play from their makers' uploads through Vimeo's embedded player. Their thumbnails in the overview are Vimeo's, of the same uploads (_data/resources/1_1796256001_thumb_occupy-wall-street.jpg, _data/resources/1_1796256002_thumb_where-do-we-go-from-here-occupy-wall-st.jpg).
+
+Films that are not shown
+    The Company Men (2010, John Wells; The Weinstein Company, Battle Mountain Films, Spring Creek Productions), Capitalism: A Love Story (2009, Michael Moore; Overture Films, Paramount Vantage, The Weinstein Company, Dog Eat Dog Films), Margin Call (2011, J.C. Chandor; Myriad Pictures, Benaroya Pictures, Before the Door Pictures, Washington Square Films, Untitled Entertainment, Sakonnet Capital Partners), The Big Short (2015, Adam McKay; Paramount Pictures, Regency Enterprises, Plan B Entertainment), Too Big to Fail (2011, Curtis Hanson; Spring Creek Productions, Deuce Three Productions for HBO), Lehman. Gier frisst Herz (2018, Raymond Ley; ARD), The Last Days of Lehman Brothers (2009, Michael Samuels; BBC), Der Bankraub (2015, Urs Egger; ZDF).
+    All are protected by copyright and belong to their makers. Nothing of them is shown or copied here: their hypervideos have no video, only the length of the version AdA annotated (named on each film's card), with the annotations, the scene titles and the dialogue on that time. The production companies are those Wikidata and the English Wikipedia name; for the two German television films, the broadcaster AdA recorded.
+
+Pictures of the analysis
+    The overview's pictures of the films that are not shown are drawn from their annotations by the generator (stripes of their most annotated values, or of music and speech; their sound envelope as a curve): part of this example's data, CC BY-SA 3.0.

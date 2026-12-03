@@ -1,0 +1,31 @@
+{
+    "resources-increment": 2,
+    "resources": {
+        "1": {
+            "name": "Occupy Wall Street (Sem Maltsev, 2011)",
+            "type": "vimeo",
+            "src": "https://player.vimeo.com/video/30877096",
+            "thumb": "1_1796256001_thumb_occupy-wall-street.jpg",
+            "description": null,
+            "creator": "demo",
+            "creatorId": "1",
+            "created": 1796256001,
+            "licenseType": "CC-BY",
+            "licenseAttribution": "Sem Maltsev, “Occupy Wall Street” (2011), CC BY, https://vimeo.com/30877096",
+            "attributes": {}
+        },
+        "2": {
+            "name": "Where Do We Go From Here? Occupy Wall St. (Ed David, 2011)",
+            "type": "vimeo",
+            "src": "https://player.vimeo.com/video/30778727",
+            "thumb": "1_1796256002_thumb_where-do-we-go-from-here-occupy-wall-st.jpg",
+            "description": null,
+            "creator": "demo",
+            "creatorId": "1",
+            "created": 1796256002,
+            "licenseType": "CC-BY",
+            "licenseAttribution": "Ed David, “Where Do We Go From Here? Occupy Wall St.” (2011), CC BY, https://vimeo.com/30778727",
+            "attributes": {}
+        }
+    }
+}

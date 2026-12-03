@@ -22,6 +22,7 @@ Demos and Examples of FrameTrail Projects
 - [Companion Screen (2026)](https://openhypervideo.github.io/FrameTrail-Examples/companion-screen/)
 - [DNA Quiz (2026)](https://openhypervideo.github.io/FrameTrail-Examples/dna-quiz/)
 - [Solar System Quiz (2026)](https://openhypervideo.github.io/FrameTrail-Examples/solar-system-quiz/)
+- [Film Analysis (2021)](https://openhypervideo.github.io/FrameTrail-Examples/film-analysis/)
 - [Field Trip (2019)](https://openhypervideo.github.io/FrameTrail-Examples/field-trip/)
 - [Hirmeos (2018)](https://openhypervideo.github.io/FrameTrail-Examples/hirmeos/)
 - [Trump UN Debate (2017)](https://openhypervideo.github.io/FrameTrail-Examples/trump-un-debate/)

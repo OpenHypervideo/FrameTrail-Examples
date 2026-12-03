@@ -1,0 +1,252 @@
+{
+    "meta": {
+        "name": "Where Do We Go From Here? Occupy Wall St.",
+        "description": "A second short documentary of the same protest, annotated in the same 27 types: its film language beside the first one's.",
+        "thumb": "1_1796256002_thumb_where-do-we-go-from-here-occupy-wall-st.jpg",
+        "creator": "demo",
+        "creatorId": "1",
+        "created": 1796256002000,
+        "lastchanged": 1796256002000
+    },
+    "config": {
+        "slidingMode": "adjust",
+        "slidingTrigger": "key",
+        "autohideControls": false,
+        "captionsVisible": false,
+        "clipTimeVisible": false,
+        "layoutArea": {
+            "areaTop": [],
+            "areaBottom": [
+                {
+                    "type": "Timelines",
+                    "name": "Segmentation",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-scene"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Language",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-dialoguetext"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Camera",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-recordingplaybackspeed",
+                            "ada-cameramovementdirection",
+                            "ada-cameraangle"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Montage",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-shot",
+                            "ada-shotduration",
+                            "ada-montagefiguremacro"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Acoustics",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-volume",
+                            "ada-dialogueemotion",
+                            "ada-soundgesturedynamics",
+                            "ada-musicmood"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Motifs",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-setting",
+                            "ada-imagecontent"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Automated Analysis",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-shotdetection",
+                            "ada-motiondynamics",
+                            "ada-im2txt",
+                            "ada-densecap",
+                            "ada-soundenvelope",
+                            "ada-yamnetmusic",
+                            "ada-yamnetspeech",
+                            "ada-yamnetother"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                },
+                {
+                    "type": "Timelines",
+                    "name": "Image Composition",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "large",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-fieldsize",
+                            "ada-imagebrightness",
+                            "ada-colourrange",
+                            "ada-imageintrinsicmovement",
+                            "ada-dominantmovementdirection"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    },
+                    "filterAspect": "tags",
+                    "zoomControls": true
+                }
+            ],
+            "areaLeft": [],
+            "areaRight": [
+                {
+                    "type": "Transcript",
+                    "name": "Dialogue",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "medium",
+                    "initClosed": false,
+                    "transcriptSource": "en",
+                    "showTranscriptSearch": true
+                },
+                {
+                    "type": "TimedContent",
+                    "name": "Image Captions",
+                    "description": "",
+                    "icon": "",
+                    "cssClass": "",
+                    "contentSize": "medium",
+                    "initClosed": false,
+                    "collectionFilter": {
+                        "tags": [
+                            "ada-im2txt",
+                            "ada-densecap"
+                        ],
+                        "types": [],
+                        "users": [],
+                        "text": ""
+                    }
+                }
+            ]
+        }
+    },
+    "clips": [
+        {
+            "resourceId": "2",
+            "src": "https://player.vimeo.com/video/30778727",
+            "duration": 191.584,
+            "start": 0,
+            "end": 0,
+            "in": 0,
+            "out": 0
+        }
+    ],
+    "globalEvents": {
+        "onReady": "",
+        "onPlay": "",
+        "onPause": "",
+        "onEnded": ""
+    },
+    "customCSS": "",
+    "contents": [],
+    "chapters": [],
+    "subtitles": [
+        {
+            "src": "en.vtt",
+            "srclang": "en"
+        }
+    ]
+}

@@ -1,0 +1,1140 @@
+{
+    "ada-scene": {
+        "label": "Scene",
+        "description": "Structural segmentation unit in the viewer perception that is constituted by aesthetic and narrative markers: for example, through plot and figure constellations (beyond a simple unity of plot, place, and time) for the feature film, as well as through argumentative and other units of meaning for non-fictional formats. The marked scenes are provided with a working title and numbered consecutively.",
+        "rank": 3,
+        "color": "#dcdcdc"
+    },
+    "ada-dialoguetext": {
+        "label": "Dialogue Text",
+        "description": "Dialogue Text' refers to the understandable, spoken language on the audio track of a film. This usually refers to dialogue, off-commentary, but also spoken chorus. This annotation type provides a transcript of these utterances. A change of speaker or a pause marks the beginning of a new transcription unit.",
+        "rank": 4,
+        "color": "#9067ff"
+    },
+    "ada-textdiegetic": {
+        "label": "Text Diegetic",
+        "description": "Text Diegetic' refers to written language that is visible in the frame, highlighted in the audiovisual staging, and part of the world the film creates. Examples include text on screens or company logos on buildings – both in fiction films and documentaries. This annotation type provides the transcription of diegetic text.",
+        "rank": 5,
+        "color": "#8a00ed"
+    },
+    "ada-textnondiegetic": {
+        "label": "Text Nondiegetic",
+        "description": "Text Nondiegetic' refers to written language that is visible in the frame and not part of the world the film creates. Examples include fixed subtitles, captions or intertitles. This annotation type provides the transcription of nondiegetic text.",
+        "rank": 6,
+        "color": "#c37cff"
+    },
+    "ada-fieldsize": {
+        "label": "Field Size",
+        "description": "The 'Field Size' is determined by the perceived size relation between a central object and the framing of a shot. This relation can be perceived as the distance towards an object of reference or how much of the centred subject in a shot and its surrounding is visible and thereby establishes the distance/proximity of the spectator to the events. Besides human bodies, reference objects can also be other figures (e.g. animals, machines). The spectrum is divided into 8 different field sizes from wide to near in accordance with Faulstich: Grundkurs Filmanalyse, 2002, Hickethier: Film- und Fernsehanalyse, 2001, Mikos: Film- und Fernsehanalyse, 2003. Additionally, there is a category for shots without a distinct reference object.",
+        "scale": "ordinal",
+        "rank": 8,
+        "color": "#ffff00"
+    },
+    "ada-fieldsize-extreme-long-shot": {
+        "label": "extreme long shot",
+        "description": "In this framing the reference object (most often a human body) is or would be perceived as very small. This framing is used, for example, to show vast landscapes or skylines.",
+        "group": "ada-fieldsize",
+        "rank": 2
+    },
+    "ada-fieldsize-long-shot": {
+        "label": "long shot",
+        "description": "In this framing the reference object (most often a human body) is or would be completely visible (a standing person from head to toe). This field size shows the entire reference object in its surroundings.",
+        "group": "ada-fieldsize",
+        "rank": 3
+    },
+    "ada-fieldsize-medium-long-shot": {
+        "label": "medium long shot",
+        "description": "In this framing the reference object (most often a human body) is or would be visible almost completely (a standing person from the head to the shins).",
+        "group": "ada-fieldsize",
+        "rank": 4
+    },
+    "ada-fieldsize-medium-shot": {
+        "label": "medium shot",
+        "description": "In this framing the reference object (most often a human body) is or would be only half visible (a standing person from the head to the waist/the thighs), so that, for example, the pistol in Western movies would still be visible.",
+        "group": "ada-fieldsize",
+        "rank": 5
+    },
+    "ada-fieldsize-medium-closeup": {
+        "label": "medium closeup",
+        "description": "In this framing only a third of the reference object (most often a human body) is or would be visible (a standing person from the head to the chest).",
+        "group": "ada-fieldsize",
+        "rank": 6
+    },
+    "ada-fieldsize-shoulder-closeup": {
+        "label": "shoulder closeup",
+        "description": "In this framing only a quarter of the reference object (most often a human body) is or would be visible (a standing person from the head to the shoulders). This field size is often used for shot-reverse-shot dialogue sequences.",
+        "group": "ada-fieldsize",
+        "rank": 7
+    },
+    "ada-fieldsize-closeup": {
+        "label": "closeup",
+        "description": "In this framing the reference object (most often a human body) is or would only be partly visible (e.g. only the face of a person). The close-up has a referential relationship to the human face and can also depict other details in 'face-like' framing.",
+        "group": "ada-fieldsize",
+        "rank": 8
+    },
+    "ada-fieldsize-extreme-closeup": {
+        "label": "extreme closeup",
+        "description": "In this framing the reference object (most often a human body) is or would only be visible minimally, i.e. a small detail (e.g. only the eye of a person).",
+        "group": "ada-fieldsize",
+        "rank": 9
+    },
+    "ada-fieldsize-neither": {
+        "label": "neither",
+        "description": "In this framing the reference object is not clear or nonexistent (e.g. the image of a cloudy sky filling up the frame could either be a closeup of a cloud or a long shot of the sky, the composition of the image is abstract or does not create an image space (e.g. the credit sequence of a film).",
+        "group": "ada-fieldsize",
+        "rank": 1
+    },
+    "ada-imagebrightness": {
+        "label": "Image Brightness",
+        "description": "Perceived light intensity of a shot. This annotation type provides a rating scale for image brightness that refers to film-intrinsic variations and not to absolute values.",
+        "scale": "ordinal",
+        "rank": 9,
+        "color": "#f9d92b"
+    },
+    "ada-imagebrightness-dark": {
+        "label": "dark",
+        "description": "There is little light, the general impression is a dark image.",
+        "group": "ada-imagebrightness",
+        "rank": 1
+    },
+    "ada-imagebrightness-medium": {
+        "label": "medium",
+        "description": "The lighting is neither noticeably bright nor noticeably dark.",
+        "group": "ada-imagebrightness",
+        "rank": 2
+    },
+    "ada-imagebrightness-bright": {
+        "label": "bright",
+        "description": "There is a lot of light, the general impression is a bright image.",
+        "group": "ada-imagebrightness",
+        "rank": 3
+    },
+    "ada-imagebrightness-bright-dark": {
+        "label": "bright-dark",
+        "description": "There are noticeably bright and noticeably dark areas in the image.",
+        "group": "ada-imagebrightness",
+        "rank": 4
+    },
+    "ada-colourrange": {
+        "label": "Colour Range",
+        "description": "The perceived range of (main) colours in a sequence. In this annotation type, for the purpose of comparability, colours have to be picked from a reduced set of colours. A description of the colour impression is combined with a hexcode of the corresponding colour value as a reference.",
+        "rank": 14,
+        "color": "#ffe269"
+    },
+    "ada-colourrange-red": {
+        "label": "red",
+        "description": "strong, pure (luminous) red. #ff0000.",
+        "group": "ada-colourrange",
+        "rank": 1,
+        "color": "red"
+    },
+    "ada-colourrange-darkred": {
+        "label": "darkred",
+        "description": "dark, strong red. #8b0000.",
+        "group": "ada-colourrange",
+        "rank": 2,
+        "color": "darkred"
+    },
+    "ada-colourrange-tomato": {
+        "label": "tomato",
+        "description": "light, pale red. #ff6347.",
+        "group": "ada-colourrange",
+        "rank": 3,
+        "color": "tomato"
+    },
+    "ada-colourrange-firebrick": {
+        "label": "firebrick",
+        "description": "dark, pale red. #b22222",
+        "group": "ada-colourrange",
+        "rank": 4,
+        "color": "firebrick"
+    },
+    "ada-colourrange-crimson": {
+        "label": "crimson",
+        "description": "strong red with a tinge of blue. #DC143C.",
+        "group": "ada-colourrange",
+        "rank": 5,
+        "color": "crimson"
+    },
+    "ada-colourrange-blue": {
+        "label": "blue",
+        "description": "strong, pure (luminous) blue. #0000ff.",
+        "group": "ada-colourrange",
+        "rank": 6,
+        "color": "blue"
+    },
+    "ada-colourrange-skyblue": {
+        "label": "skyblue",
+        "description": "light, pale blue. #87ceeb.",
+        "group": "ada-colourrange",
+        "rank": 7,
+        "color": "skyblue"
+    },
+    "ada-colourrange-royalblue": {
+        "label": "royalblue",
+        "description": "dark, pale blue. #4169e1.",
+        "group": "ada-colourrange",
+        "rank": 8,
+        "color": "royalblue"
+    },
+    "ada-colourrange-darkblue": {
+        "label": "darkblue",
+        "description": "dark, strong blue. #00008b.",
+        "group": "ada-colourrange",
+        "rank": 9,
+        "color": "darkblue"
+    },
+    "ada-colourrange-steelblue": {
+        "label": "steelblue",
+        "description": "pale blue with a tinge of grey. #4682b4.",
+        "group": "ada-colourrange",
+        "rank": 10,
+        "color": "steelblue"
+    },
+    "ada-colourrange-cyan": {
+        "label": "cyan",
+        "description": "strong, pure (luminous) cyan. #00ffff.",
+        "group": "ada-colourrange",
+        "rank": 11,
+        "color": "cyan"
+    },
+    "ada-colourrange-darkcyan": {
+        "label": "darkcyan",
+        "description": "dark, strong cyan. #008b8b.",
+        "group": "ada-colourrange",
+        "rank": 12,
+        "color": "darkcyan"
+    },
+    "ada-colourrange-aquamarine": {
+        "label": "aquamarine",
+        "description": "light cyan with a tinge of green. #7FFFD4.",
+        "group": "ada-colourrange",
+        "rank": 13,
+        "color": "aquamarine"
+    },
+    "ada-colourrange-green": {
+        "label": "green",
+        "description": "strong, pure (luminous) green. #00ff00.",
+        "group": "ada-colourrange",
+        "rank": 14,
+        "color": "green"
+    },
+    "ada-colourrange-darkgreen": {
+        "label": "darkgreen",
+        "description": "dark, strong green. #006400.",
+        "group": "ada-colourrange",
+        "rank": 15,
+        "color": "darkgreen"
+    },
+    "ada-colourrange-greenyellow": {
+        "label": "greenyellow",
+        "description": "strong green with a tinge of yellow. #adff2f.",
+        "group": "ada-colourrange",
+        "rank": 16,
+        "color": "greenyellow"
+    },
+    "ada-colourrange-olivedrab": {
+        "label": "olivedrab",
+        "description": "muted olive. #6b8e23.",
+        "group": "ada-colourrange",
+        "rank": 17,
+        "color": "olivedrab"
+    },
+    "ada-colourrange-darkolivegreen": {
+        "label": "darkolivegreen",
+        "description": "dark, muted olive. #556b2f.",
+        "group": "ada-colourrange",
+        "rank": 18,
+        "color": "darkolivegreen"
+    },
+    "ada-colourrange-khaki": {
+        "label": "khaki",
+        "description": "light, pale khaki. #f0e68c.",
+        "group": "ada-colourrange",
+        "rank": 19,
+        "color": "khaki"
+    },
+    "ada-colourrange-darkkhaki": {
+        "label": "darkkhaki",
+        "description": "dark, pale khaki. #bdb76b.",
+        "group": "ada-colourrange",
+        "rank": 20,
+        "color": "darkkhaki"
+    },
+    "ada-colourrange-saddlebrown": {
+        "label": "saddlebrown",
+        "description": "dark, strong brown. #8b4513.",
+        "group": "ada-colourrange",
+        "rank": 21,
+        "color": "saddlebrown"
+    },
+    "ada-colourrange-sandybrown": {
+        "label": "sandybrown",
+        "description": "light, strong brown. #f4a460.",
+        "group": "ada-colourrange",
+        "rank": 22,
+        "color": "sandybrown"
+    },
+    "ada-colourrange-gold": {
+        "label": "gold",
+        "description": "strong, pure gold. #ffd700.",
+        "group": "ada-colourrange",
+        "rank": 23,
+        "color": "gold"
+    },
+    "ada-colourrange-goldenrod": {
+        "label": "goldenrod",
+        "description": "dark, strong gold. #daa520.",
+        "group": "ada-colourrange",
+        "rank": 24,
+        "color": "goldenrod"
+    },
+    "ada-colourrange-yellow": {
+        "label": "yellow",
+        "description": "strong, pure (luminous) yellow. #ffff00.",
+        "group": "ada-colourrange",
+        "rank": 25,
+        "color": "yellow"
+    },
+    "ada-colourrange-orange": {
+        "label": "orange",
+        "description": "strong, pure orange. #ffa500.",
+        "group": "ada-colourrange",
+        "rank": 26,
+        "color": "orange"
+    },
+    "ada-colourrange-darkorange": {
+        "label": "darkorange",
+        "description": "dark, strong orange. #ff8c00.",
+        "group": "ada-colourrange",
+        "rank": 27,
+        "color": "darkorange"
+    },
+    "ada-colourrange-coral": {
+        "label": "coral",
+        "description": "strong orange with a tinge of pink. #ff7f50.",
+        "group": "ada-colourrange",
+        "rank": 28,
+        "color": "coral"
+    },
+    "ada-colourrange-salmon": {
+        "label": "salmon",
+        "description": "light pink with a tinge of orange. #fa8072.",
+        "group": "ada-colourrange",
+        "rank": 29,
+        "color": "salmon"
+    },
+    "ada-colourrange-pink": {
+        "label": "pink",
+        "description": "light, pale pink. #ffc0cb.",
+        "group": "ada-colourrange",
+        "rank": 30,
+        "color": "pink"
+    },
+    "ada-colourrange-deeppink": {
+        "label": "deeppink",
+        "description": "strong, pure (luminous) pink. #ff1493.",
+        "group": "ada-colourrange",
+        "rank": 31,
+        "color": "deeppink"
+    },
+    "ada-colourrange-violet": {
+        "label": "violet",
+        "description": "light, strong purple. #ee82ee.",
+        "group": "ada-colourrange",
+        "rank": 32,
+        "color": "violet"
+    },
+    "ada-colourrange-purple": {
+        "label": "purple",
+        "description": "strong, pure purple. #a020f0.",
+        "group": "ada-colourrange",
+        "rank": 33,
+        "color": "purple"
+    },
+    "ada-colourrange-purple4": {
+        "label": "purple4",
+        "description": "dark, strong purple. #551a8b.",
+        "group": "ada-colourrange",
+        "rank": 34
+    },
+    "ada-colourrange-magenta": {
+        "label": "magenta",
+        "description": "strong, pure (luminous) magenta. #ff00ff.",
+        "group": "ada-colourrange",
+        "rank": 35,
+        "color": "magenta"
+    },
+    "ada-colourrange-wheat1": {
+        "label": "wheat1",
+        "description": "dark, muted beige. #F5DEB3.",
+        "group": "ada-colourrange",
+        "rank": 36
+    },
+    "ada-colourrange-antiquewhite": {
+        "label": "antiquewhite",
+        "description": "light, muted beige. #FAEBD7.",
+        "group": "ada-colourrange",
+        "rank": 37,
+        "color": "antiquewhite"
+    },
+    "ada-colourrange-ivory": {
+        "label": "ivory",
+        "description": "muted white with a tinge of beige. #fffff0.",
+        "group": "ada-colourrange",
+        "rank": 38,
+        "color": "ivory"
+    },
+    "ada-colourrange-white": {
+        "label": "white",
+        "description": "pure white. #ffffff.",
+        "group": "ada-colourrange",
+        "rank": 39,
+        "color": "white"
+    },
+    "ada-colourrange-grey": {
+        "label": "grey",
+        "description": "strong, pure grey. #bebebe.",
+        "group": "ada-colourrange",
+        "rank": 40,
+        "color": "grey"
+    },
+    "ada-colourrange-lightgrey": {
+        "label": "lightgrey",
+        "description": "light, pale grey. #d3d3d3.",
+        "group": "ada-colourrange",
+        "rank": 41,
+        "color": "lightgrey"
+    },
+    "ada-colourrange-dimgrey": {
+        "label": "dimgrey",
+        "description": "dark, strong grey. #696969.",
+        "group": "ada-colourrange",
+        "rank": 42,
+        "color": "dimgrey"
+    },
+    "ada-colourrange-silver": {
+        "label": "silver",
+        "description": "strong, pure silver. #d0d0d0.",
+        "group": "ada-colourrange",
+        "rank": 43,
+        "color": "silver"
+    },
+    "ada-colourrange-black": {
+        "label": "black",
+        "description": "pure black. #000000.",
+        "group": "ada-colourrange",
+        "rank": 44,
+        "color": "black"
+    },
+    "ada-imageintrinsicmovement": {
+        "label": "Image Intrinsic Movement",
+        "description": "Perceived overall degree of movement of all things within the frame. This annotation type provides a scale from static to very dynamic for the rating of image-intrinsic movement.",
+        "scale": "ordinal",
+        "rank": 20,
+        "color": "#ffed52"
+    },
+    "ada-imageintrinsicmovement-0": {
+        "label": "0",
+        "description": "No movement in the image.",
+        "group": "ada-imageintrinsicmovement",
+        "rank": 1
+    },
+    "ada-imageintrinsicmovement-1": {
+        "label": "1",
+        "description": "Little movement in the image.",
+        "group": "ada-imageintrinsicmovement",
+        "rank": 2
+    },
+    "ada-imageintrinsicmovement-2": {
+        "label": "2",
+        "description": "Some movement in the image.",
+        "group": "ada-imageintrinsicmovement",
+        "rank": 3
+    },
+    "ada-imageintrinsicmovement-3": {
+        "label": "3",
+        "description": "A lot of movement in the image.",
+        "group": "ada-imageintrinsicmovement",
+        "rank": 4
+    },
+    "ada-dominantmovementdirection": {
+        "label": "Dominant Movement Direction",
+        "description": "Dominant impression of the direction of movements in the image, e.g. objects or figures. This annotation type provides a basic classification of the movement direction.",
+        "rank": 21,
+        "color": "#ffd700"
+    },
+    "ada-dominantmovementdirection-left": {
+        "label": "left",
+        "description": "Image elements move dominantly to the left.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 1
+    },
+    "ada-dominantmovementdirection-right": {
+        "label": "right",
+        "description": "Image elements move dominantly to the right.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 2
+    },
+    "ada-dominantmovementdirection-up": {
+        "label": "up",
+        "description": "Image elements move dominantly to the top of the image.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 3
+    },
+    "ada-dominantmovementdirection-down": {
+        "label": "down",
+        "description": "Image elements move dominantly to the bottom of the image.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 4
+    },
+    "ada-dominantmovementdirection-towards": {
+        "label": "towards",
+        "description": "Image elements move dominantly towards the camera.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 5
+    },
+    "ada-dominantmovementdirection-away": {
+        "label": "away",
+        "description": "Image elements move dominantly away from the camera.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 6
+    },
+    "ada-dominantmovementdirection-undirected": {
+        "label": "undirected",
+        "description": "Image elements move but without a dominant direction.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 7
+    },
+    "ada-dominantmovementdirection-inward": {
+        "label": "inward",
+        "description": "Image elements move from different directions towards the centre.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 8
+    },
+    "ada-dominantmovementdirection-outward": {
+        "label": "outward",
+        "description": "Image elements move from different directions away from the centre.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 9
+    },
+    "ada-dominantmovementdirection-spin": {
+        "label": "spin",
+        "description": "Image elements move predominantly in spinning motions.",
+        "group": "ada-dominantmovementdirection",
+        "rank": 10
+    },
+    "ada-recordingplaybackspeed": {
+        "label": "Recording/Playback Speed",
+        "description": "Modulation of time perceivable to the viewer that results (potentially) from the relation between recording and playback rate. Basic classification of a selection of these phenomena.",
+        "rank": 28,
+        "color": "#ff0000"
+    },
+    "ada-recordingplaybackspeed-slow-motion": {
+        "label": "slow motion",
+        "description": "Noticeable deceleration of the viewers' time perception. Movements in slow motion effects appear as unnaturally slow in comparison to everyday perception.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 1
+    },
+    "ada-recordingplaybackspeed-timelapse": {
+        "label": "timelapse",
+        "description": "Noticeable acceleration of the viewers' time perception. Movements appear as unnaturally fast. Objects, such as plants, that may otherwise be perceived as static can get animated through this technique in comparison to everyday perception.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 2
+    },
+    "ada-recordingplaybackspeed-still": {
+        "label": "still",
+        "description": "Continued immobilisation of the viewers' time perception. The same static image is shown over a perceivable time span.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 3
+    },
+    "ada-recordingplaybackspeed-freeze": {
+        "label": "freeze",
+        "description": "Noticeable freezing of the viewers' time perception. A moving image is abruptly stopped and the static image is shown over a perceivable time span. 'Freeze' may also apply for a still that starts to move/is set into motion.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 4
+    },
+    "ada-recordingplaybackspeed-backwards": {
+        "label": "backwards",
+        "description": "Noticeable reversal of the viewers' time perception. Motion sequences of objects and figures (such as falling rain) appear reversed and behave opposite to everyday expectations.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 5
+    },
+    "ada-recordingplaybackspeed-normal": {
+        "label": "normal",
+        "description": "The viewers' time perception is not noticeably altered. Playback speed does not show any conspicuous features. Objects and figures move at a 'normal' speed, in accordance with everyday expectations.",
+        "group": "ada-recordingplaybackspeed",
+        "rank": 6
+    },
+    "ada-cameramovementdirection": {
+        "label": "Camera Movement Direction",
+        "description": "Perceived movement direction of the camera. This annotation type provides a basic classification of movement directions. The order of the values describes the temporal succession of the movement. The directions are named in relation to the viewers' perspective in front of the screen/display.",
+        "rank": 34,
+        "color": "#cc3636"
+    },
+    "ada-cameramovementdirection-left": {
+        "label": "left",
+        "description": "The camera moves noticeably to the left.",
+        "group": "ada-cameramovementdirection",
+        "rank": 1
+    },
+    "ada-cameramovementdirection-right": {
+        "label": "right",
+        "description": "The camera moves noticeably to the right.",
+        "group": "ada-cameramovementdirection",
+        "rank": 2
+    },
+    "ada-cameramovementdirection-up": {
+        "label": "up",
+        "description": "The camera moves noticeably upwards.",
+        "group": "ada-cameramovementdirection",
+        "rank": 3
+    },
+    "ada-cameramovementdirection-down": {
+        "label": "down",
+        "description": "The camera moves noticeably downwards.",
+        "group": "ada-cameramovementdirection",
+        "rank": 4
+    },
+    "ada-cameramovementdirection-forward": {
+        "label": "forward",
+        "description": "The camera moves noticeably forwards, i.e. into the depth of the image.",
+        "group": "ada-cameramovementdirection",
+        "rank": 5
+    },
+    "ada-cameramovementdirection-back": {
+        "label": "back",
+        "description": "The camera moves noticeably backwards.",
+        "group": "ada-cameramovementdirection",
+        "rank": 6
+    },
+    "ada-cameramovementdirection-circle": {
+        "label": "circle",
+        "description": "The camera circles around a center, often an object or a figure.",
+        "group": "ada-cameramovementdirection",
+        "rank": 7
+    },
+    "ada-cameramovementdirection-canted": {
+        "label": "canted",
+        "description": "The camera noticeably cants around its axis to the left or right.",
+        "group": "ada-cameramovementdirection",
+        "rank": 8
+    },
+    "ada-cameramovementdirection-undirected": {
+        "label": "undirected",
+        "description": "The camera moves in a complex or subtle way that does not allow the attribution of specific dominant camera directions.",
+        "group": "ada-cameramovementdirection",
+        "rank": 9
+    },
+    "ada-cameraangle": {
+        "label": "Camera Angle",
+        "description": "Perceived vertical angle of (camera) vision. This annotation type provides a scale for camera angles from extreme high angle to extreme low angle.",
+        "scale": "ordinal",
+        "rank": 35,
+        "color": "#ff4505"
+    },
+    "ada-cameraangle-extreme-high-angle": {
+        "label": "extreme high-angle",
+        "description": "The camera is pointed extremely downwards, e.g. in a bird's eye perspective.",
+        "group": "ada-cameraangle",
+        "rank": 6
+    },
+    "ada-cameraangle-high-angle": {
+        "label": "high-angle",
+        "description": "The camera is pointed slightly downwards.",
+        "group": "ada-cameraangle",
+        "rank": 5
+    },
+    "ada-cameraangle-straight-angle": {
+        "label": "straight-angle",
+        "description": "The camera is pointed horizontally, i.e. parallel to the ground.",
+        "group": "ada-cameraangle",
+        "rank": 4
+    },
+    "ada-cameraangle-low-angle": {
+        "label": "low-angle",
+        "description": "The camera is pointed slightly upwards.",
+        "group": "ada-cameraangle",
+        "rank": 3
+    },
+    "ada-cameraangle-extreme-low-angle": {
+        "label": "extreme low-angle",
+        "description": "The camera is pointed extremely upwards, away from the ground, e.g. in a worm's eye perspective.",
+        "group": "ada-cameraangle",
+        "rank": 2
+    },
+    "ada-cameraangle-neither": {
+        "label": "neither",
+        "description": "There is no reference point to account for the camera angle in relation to the ground.",
+        "group": "ada-cameraangle",
+        "rank": 1
+    },
+    "ada-shot": {
+        "label": "Shot",
+        "description": "A shot of a film is a perceivable continuous image and is bound by a \"discontinuation of the entire composition\" (Fuxjäger: Wenn Filmwissenschaftler versuchen, sich Maschinen verständlich zu machen, 2009, own translation). In this annotation type, all shots of a film are numbered sequentially.",
+        "rank": 39,
+        "color": "#00d5ff"
+    },
+    "ada-shotduration": {
+        "label": "Shot Duration",
+        "description": "The temporal duration of a shot. A shot of a film is a perceivable continuous image and is bound by a \"discontinuation of the entire composition\". (Fuxjäger: Wenn Filmwissenschaftler versuchen, sich Maschinen verständlich zu machen, 2009, own translation). In this annotation type, the shot duration is stated in seconds.",
+        "rank": 40,
+        "color": "#00ccf5"
+    },
+    "ada-montagefiguremacro": {
+        "label": "Montage Figure Macro",
+        "description": "Clusters of shots or superordinate shot arrangements, i.e. multiple shots can interrelate graphically, rhythmically, spatially, or temporally. This annotation type provides a selection of macro montage figures, i.e. a classification of different relations between sequences of shots or individual shots with respect to a larger segment of shots.",
+        "rank": 41,
+        "color": "#1a9aff"
+    },
+    "ada-montagefiguremacro-cross-cut": {
+        "label": "cross-cut",
+        "description": "Two or more seperate lines of action, which often refer to each other in some meaningful way and/or take place at the same time, are combined by switching between them. This might be accompanied by a rhythmic culmination, such as a cross-cut of one chasing and the one being chased.",
+        "group": "ada-montagefiguremacro",
+        "rank": 1
+    },
+    "ada-montagefiguremacro-shot-reverse-shot": {
+        "label": "shot-reverse-shot",
+        "description": "In a conversation situation, at least two people are shown alternately. Usually the shots have rather close field sizes and approximately maintain the respective camera angles.",
+        "group": "ada-montagefiguremacro",
+        "rank": 2
+    },
+    "ada-montagefiguremacro-continuity": {
+        "label": "continuity",
+        "description": "Continuity editing according to the rules of temporal and spatial coherence.",
+        "group": "ada-montagefiguremacro",
+        "rank": 3
+    },
+    "ada-montagefiguremacro-montage": {
+        "label": "montage",
+        "description": "A series of comparatively short shots which compress time and/or space in the viewers' perception. The sequence often has a certain rhythm or a connective musical accompaniment. Sometimes a thematic cluster of shots without spatiotemporal connection.",
+        "group": "ada-montagefiguremacro",
+        "rank": 4
+    },
+    "ada-montagefiguremacro-circular": {
+        "label": "circular",
+        "description": "Repeating pattern in the direct succession of shots that not only juxtaposes two types of shots (ABABA...) but develops a more complex pattern, e.g. ABCDABCDA...",
+        "group": "ada-montagefiguremacro",
+        "rank": 5
+    },
+    "ada-montagefiguremacro-framing": {
+        "label": "framing",
+        "description": "Returning, similar, or refering shots which enclose one or more other shots.",
+        "group": "ada-montagefiguremacro",
+        "rank": 6
+    },
+    "ada-montagefiguremacro-sequence-shot": {
+        "label": "sequence shot",
+        "description": "Single comparatively long shot which creates a meaningful unit, often via elaborate/complex figure choreography and/or camera movements.",
+        "group": "ada-montagefiguremacro",
+        "rank": 7
+    },
+    "ada-volume": {
+        "label": "Volume",
+        "description": "Volume dynamics of the entire audio track.",
+        "rank": 48,
+        "color": "#96d639"
+    },
+    "ada-dialogueemotion": {
+        "label": "Dialogue Emotion",
+        "description": "Dialogue Emotion' aims at the emotional timbre/Klangfarbe of human and artificial acoustic utterances (see Köng/Brandt 2006). This annotation type provides a basic classification of these emotional qualities that are communicated through the phonetic qualities of utterances. Two moods (e.g. in the case of simultaneous utterances) can be related as conflicting in the sense of a 'versus' with [VS].",
+        "rank": 49,
+        "color": "#67a140"
+    },
+    "ada-dialogueemotion-neutral": {
+        "label": "neutral",
+        "description": "Qualifying the speaking as neutral when the manner of speaking and/or the tone of voice are comparatively free of identifiable characteristics that hint at any of the other emotion values or appear as too vague.",
+        "group": "ada-dialogueemotion",
+        "rank": 1
+    },
+    "ada-dialogueemotion-angry": {
+        "label": "angry",
+        "description": "Qualifying the speaking as angry based on i. a. manner of speaking and/or the tone of voice that suggest an expression of irritation, anger, aggression or (out-)rage of the speaker. The characteristics include a pressed, hardened or sharpened voice, its pitch and volume might be heightened or lowered, an accentuated style of speech, awkward pauses, shouts or exlamations, and interrupting other speakers. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 2
+    },
+    "ada-dialogueemotion-caring": {
+        "label": "caring",
+        "description": "Qualifying the speaking as caring based on i. a. manner of speaking and/or the tone of voice that suggest an expression of empathy of the speaker or convey a soothing impression. The characteristics include a soft, calm style of speaking, a quieter or deeper voice compared to the usual pitch, warmth in the tone of voice (much chest voice, little head voice), or even purring, murmuring, or whispering. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 3
+    },
+    "ada-dialogueemotion-confident": {
+        "label": "confident",
+        "description": "Qualifying the speaking as confident based on i. a. the manner of speaking and/or the tone of voice that suggest an expression of (self-)confidence of the speaker. The characteristics include a medium to loud voice with a controlled tone, the use of chest voice, as well as emphases. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 4
+    },
+    "ada-dialogueemotion-disgusted": {
+        "label": "disgusted",
+        "description": "Qualifying the speaking as disgusted based on i. a. the manner of speaking and/or the tone of voice that suggest an expression of disgust or (strong) contempt of the speaker. The characteristics include an appalled or disdainful tone of voice, a rough or rude style of speech, a pressed or squeezed pitch of voice, exclamations, or snorting. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 5
+    },
+    "ada-dialogueemotion-insecure": {
+        "label": "insecure",
+        "description": "Qualifying the speaking as insecure based on i. a. the manner of speaking and/or the tone of voice that suggest a timid, cautious or insecure expression of the speaker. The characteristics include a low volume, unclear pronunciation, interruptions or elongiations in the speech melody, the frequent use of head voice, stuttering and stammering in alternation with very fast speech pattern. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 6
+    },
+    "ada-dialogueemotion-joyful": {
+        "label": "joyful",
+        "description": "Qualifying the speaking as joyful based on i. a. the manner of speaking and/or the tone of voice that suggest an expression of joy, happiness, or other positive emotions of the speaker. The characteristics include laughing, cheering, an animated speech melody, exclamations. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 7
+    },
+    "ada-dialogueemotion-relaxed": {
+        "label": "relaxed",
+        "description": "Qualifying the speaking as relaxed based on i. a. the manner of speaking and/or the tone of voice that suggest a relaxed expression of the speaker. The characteristics include low to medium voice volume, a slow speech melody, and soft pronunciations. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 8
+    },
+    "ada-dialogueemotion-sad": {
+        "label": "sad",
+        "description": "Qualifying the speaking as sad based on i. a. the manner of speaking and/or the tone of voice that suggest an expression of sadness, grief, and sorrow of the speaker. The characteristics include sighing or crying, a delayed and hesitant style of speech, taciturnity, or a throaty, breaking, or distorted voice. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 9
+    },
+    "ada-dialogueemotion-scared": {
+        "label": "scared",
+        "description": "Qualifying the speaking as scared based on i. a. the manner of speaking and/or the tone of voice that suggest a timid, frightened, or anxious expression of the speaker. The characteristics include a weak or breaking voice, its pitch might be heightened or distorted, whimpering, gasping, audible breathing, or breathlessness. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 10
+    },
+    "ada-dialogueemotion-suffering": {
+        "label": "suffering",
+        "description": "Qualifying the speaking as suffering based on i. a. the manner of speaking and/or the tone of voice that suggest an expression of pain and suffering of the speaker. The characteristics include repeated interruptions through breathing noises, an increased volume, and repeated screams and moans. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 11
+    },
+    "ada-dialogueemotion-surprised": {
+        "label": "surprised",
+        "description": "Qualifying the speaking as surprised based on i. a. manner of speaking and/or the tone of voice that suggest an expression of surprise of the speaker. The characteristics include an uncontrolled style of speaking, a heightened pitch of voice, exclamations, giggling, laughing, an accelerated, accentuated, or unusual melody of speech, speechlessness, stuttering, or slipping into head voice. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-dialogueemotion",
+        "rank": 12
+    },
+    "ada-soundgesturedynamics": {
+        "label": "Sound Gesture Dynamics",
+        "description": "Temporal gestalt of prominent sound structures that are perceived as sound (noise). This annotation type provides a basic classification of the impression of these sound gestures in the sound design.",
+        "rank": 52,
+        "color": "#43cd80"
+    },
+    "ada-soundgesturedynamics-swell": {
+        "label": "swell",
+        "description": "Noticeable increase of the intensity of sounds (singular as well as a composition of multiple sounds). Examples for this include increasing volume, acceleration of the rhythm, or rising pitch of sound (e.g. an engine noise closing in).",
+        "group": "ada-soundgesturedynamics",
+        "rank": 1
+    },
+    "ada-soundgesturedynamics-subside": {
+        "label": "subside",
+        "description": "Noticeable decrease of the intensity of sounds (singular as well as a composition of multiple sounds). Examples for this include decreasing volume, deceleration of the rhythm, or falling pitch of sound (e.g. an engine noise distancing itself).",
+        "group": "ada-soundgesturedynamics",
+        "rank": 2
+    },
+    "ada-soundgesturedynamics-whirring": {
+        "label": "whirring",
+        "description": "A sound – regarding its pitch and volume – jumps around a constant baseline. This whirring is audible for a couple of moments.",
+        "group": "ada-soundgesturedynamics",
+        "rank": 3
+    },
+    "ada-soundgesturedynamics-explosive": {
+        "label": "explosive",
+        "description": "The sound comes and goes very quickly, thereby setting a noticeable accent.",
+        "group": "ada-soundgesturedynamics",
+        "rank": 4
+    },
+    "ada-soundgesturedynamics-pause": {
+        "label": "pause",
+        "description": "A moment of pause in the sound design, i.e. a noticeable interruption of the preceding sounds for a possibly short but noticeable duration.",
+        "group": "ada-soundgesturedynamics",
+        "rank": 5
+    },
+    "ada-musicmood": {
+        "label": "Music Mood",
+        "description": "Music Mood' refers to the perceived emotional state conveyed in a music piece. This annotation type provides a basic classification of the general mood that is conveyed in a coherent segment of music (either a piece or a part of it).",
+        "rank": 62,
+        "color": "#649f60"
+    },
+    "ada-musicmood-neutral": {
+        "label": "neutral",
+        "description": "The mood of the music cannot be classified by any of the other values.",
+        "group": "ada-musicmood",
+        "rank": 1
+    },
+    "ada-musicmood-tense": {
+        "label": "tense",
+        "description": "The mood of the music is perceived as tense, i.e. it can either be perceived as continually rising tension or as a lasting state of expectation.",
+        "group": "ada-musicmood",
+        "rank": 2
+    },
+    "ada-musicmood-happy": {
+        "label": "happy",
+        "description": "The mood of the music is perceived as happy, often involving upbeat melodies, a major key, and soundscapes that are perceived as pleasant.",
+        "group": "ada-musicmood",
+        "rank": 3
+    },
+    "ada-musicmood-sad": {
+        "label": "sad",
+        "description": "The mood of the music is perceived as sad, often involving stretched and slow rhythms, a minor key, and low tones.",
+        "group": "ada-musicmood",
+        "rank": 4
+    },
+    "ada-musicmood-aggressive": {
+        "label": "aggressive",
+        "description": "The mood of the music is perceived as aggressive, often involving harsh and fast rhythms as well as high intensity and volume.",
+        "group": "ada-musicmood",
+        "rank": 5
+    },
+    "ada-bodylanguageemotion": {
+        "label": "Body Language Emotion",
+        "description": "Perceived emotional quality of the body language (gestures, posture, as well as facial expression) of central figures within the image. This annotation type provides a basic classification of the perceived mood through a selection of emotion words. Two moods (e.g. of different figures in the image) can be related as conflicting in the sense of a 'versus' with [VS].",
+        "rank": 68,
+        "color": "#ff00ff"
+    },
+    "ada-bodylanguageemotion-neutral": {
+        "label": "neutral",
+        "description": "Bodily gestures and facial expression are comparatively free of classifiable emotion or unsuitable for any of the other emotion values.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 1
+    },
+    "ada-bodylanguageemotion-angry": {
+        "label": "angry",
+        "description": "Qualifying the body language as an angry expression, i.e. bodily gestures and facial expression(s) of (an) irritated, angry or aggressive figure(s) in the image. Typical characteristics include clenched hands and jaw, intensified breathing, strong, fast or convulsive movements, tense facial features, narrow eyes, or focused staring. One or several of these characteristics can occur with different levels of intensity and the expression of anger can occur explosively as well as implosively.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 2
+    },
+    "ada-bodylanguageemotion-caring": {
+        "label": "caring",
+        "description": "Qualifying the body language as caring, i.e. bodily gestures and facial expression express the empathy, solicitude, or tenderness of the figure(s) in the image. Typical characteristics include an open focused gaze, soft, harmonic movements which adjust to another figure (or an object), approaching, touching, smiling, and relaxed eye contact. One or several of these characteristics can occur with different levels of intensity. In its extreme form, the label 'caring' can also be used for expressions of lust and longing.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 3
+    },
+    "ada-bodylanguageemotion-confident": {
+        "label": "confident",
+        "description": "Qualifying the body language as confident, i.e. bodily gestures and facial expressions communicate the confidence and self-assuredness of the figure(s) in the image. Typical characteristics include an upright posture, erect chest, raised chin, regular deep breathing, extensive movements, smooth facial features, regular blinking, smiling, and other forms of relating to other figures. One or several of these characteristics can occur with different levels of intensity. At the core of this label is the above-mentioned mode of claiming space within the image space and the choreography of other figures.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 4
+    },
+    "ada-bodylanguageemotion-disgusted": {
+        "label": "disgusted",
+        "description": "Qualifying the body language as disgusted, i.e. bodily gestures and facial expressions communicate disgust or repulsion of the figure(s) in the image. Typical characteristics include a reluctant posture, the gaze turned away, repelling, distancing movements, wrinkled nose, pulled-up brows and lips, shaking of the head. One or several of these characteristics can occur with different levels of intensity. As an extreme form, the label 'disgusted' can also include strong forms of physical repulsion such as regurgitation or gagging.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 5
+    },
+    "ada-bodylanguageemotion-insecure": {
+        "label": "insecure",
+        "description": "Qualifying the body language as insecure, i.e. bodily gestures and facial expression communicate the insecurity of the figure(s) in the image. Typical characteristics include restless posture, irregular breathing, erratic movements, twitching hands, changing facial expressions, movements of the mouth without speaking, frequent blinking, and significant eye movement. Here the restless turning towards oneself as well as the nervous relating to one's environment can be central. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 6
+    },
+    "ada-bodylanguageemotion-joyful": {
+        "label": "joyful",
+        "description": "Qualifying the body language as joyful, i.e. bodily gestures and facial expression communicate joy or happiness of the figure(s) in the image. Typical characteristics include smiling, laughing, deep breathing, big, exuberant movements, wide open shiny eyes, expansive chest. One or several of these characteristics can occur with different levels of intensity. The value 'joyful' can thus refer to subtle as well as excessive forms of joy.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 7
+    },
+    "ada-bodylanguageemotion-relaxed": {
+        "label": "relaxed",
+        "description": "Qualifying the body language as relaxed, i.e. bodily gestures and facial expression communicate a relaxed state of the figure(s) in the image. Typical characteristics include a calm, tensionless posture, regular breathing, harmonic, extensive movements, smooth and tensionless facial expressions, regular to slow blinking, unobtrusive eye movement. One or several of these characteristics can occur with different levels of intensity. Relaxed body language thus refers to a harmonic and tensionless embedding of a figure in its environment.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 8
+    },
+    "ada-bodylanguageemotion-sad": {
+        "label": "sad",
+        "description": "Qualifying the body language as sad, i.e. bodily gestures and facial expression communicate sadness, gloom, or sorrow of the figure(s) in the image. Typical characteristics include limp, weak posture, hanging shoulders, little movement, wrinkled mouth, puckered brows, little blinking and eye movement, undirected or lowered gaze, tears, moaning, and sobbing. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 9
+    },
+    "ada-bodylanguageemotion-scared": {
+        "label": "scared",
+        "description": "Qualifying the body language as scared, i.e. bodily gestures and facial expression communicate different forms of fear of the figure(s) in the image. Typical characteristics are a tense body posture (either crouched or stiff and upright), fast and heavy breathing, either highly dynamic eye movements in various directions or empty gazes or closed eyes. Fear can be expressed in rather different stances towards the figure's environment: avoiding detection, heightening perception, desperate assimilation, or complete loss of control in panic. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 10
+    },
+    "ada-bodylanguageemotion-suffering": {
+        "label": "suffering",
+        "description": "Qualifying the body language as suffering i.e. bodily gestures and facial expression communicate the endurance of physical or psychological pain. Typical characteristics are an extremely tense body posture (often crouched), heavy and interrupted breathing, wide open or closed eyes, extreme facial tensions (from wide open mouth to the contraction of eyes, mouth, and forehead), rough forms of self-touching (beating one's head), or clinging onto an object or person. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 11
+    },
+    "ada-bodylanguageemotion-surprised": {
+        "label": "surprised",
+        "description": "Qualifying the body language as surprised, i.e. bodily gestures and facial expression communicate the surprise of the figure(s) in the image. Typical characteristics include a sudden pausing (or even wincing), a change of direction and intensity of the gaze, change of their way of moving, erratic movements, wide open eyes, open mouth, laughing, or giggling. One or several of these characteristics can occur with different levels of intensity.",
+        "group": "ada-bodylanguageemotion",
+        "rank": 12
+    },
+    "ada-setting": {
+        "label": "Setting",
+        "description": "Places of (narrative) action. This annotation type aims at a basal characterisation of setting along the criteria of time of day, a distinction between inside and outside, a distinction of basal landscape types. Places can be additionally described through freely chosen nominal references, e.g. 'Mos Eisley Cantina'.",
+        "rank": 74,
+        "color": "#ff8700"
+    },
+    "ada-setting-interior": {
+        "label": "interior",
+        "description": "The events are set in an interior space.",
+        "group": "ada-setting",
+        "rank": 1
+    },
+    "ada-setting-exterior": {
+        "label": "exterior",
+        "description": "The events are set in an exterior space.",
+        "group": "ada-setting",
+        "rank": 2
+    },
+    "ada-setting-day": {
+        "label": "day",
+        "description": "The events are set during the day.",
+        "group": "ada-setting",
+        "rank": 3
+    },
+    "ada-setting-night": {
+        "label": "night",
+        "description": "The events are set during the night.",
+        "group": "ada-setting",
+        "rank": 4
+    },
+    "ada-setting-twilight": {
+        "label": "twilight",
+        "description": "The events are set at dusktime/dawntime.",
+        "group": "ada-setting",
+        "rank": 5
+    },
+    "ada-setting-nature": {
+        "label": "nature",
+        "description": "The image focuses on a space of seemingly pristine nature. This can include e.g. forests, the sea, or deserts, but also cultivated forms such as landscape parks or gardens.",
+        "group": "ada-setting",
+        "rank": 6
+    },
+    "ada-setting-rural": {
+        "label": "rural",
+        "description": "The image focuses on a space characterised by nature, agriculturally used areas, and only a few individual houses or small villages.",
+        "group": "ada-setting",
+        "rank": 7
+    },
+    "ada-setting-suburban": {
+        "label": "suburban",
+        "description": "The image focuses on a space characterised as a residential area by detached houses with gardens and clearly separated properties. The impression of a quiet neighborhood may be intensified by only very little movement depicted in the image.",
+        "group": "ada-setting",
+        "rank": 8
+    },
+    "ada-setting-urban": {
+        "label": "urban",
+        "description": "The image focuses on urban space characterised by dense development (e.g. skyscrapers), strong (transport) infrastructure, and mainly commercially used premises.",
+        "group": "ada-setting",
+        "rank": 9
+    },
+    "ada-imagecontent": {
+        "label": "Image Content",
+        "description": "Image Content' refers to the depicted elements (figures, objects, location) of a shot. This annotation type aims at a basic classification of the represented image content that is perceived as central to the shot.",
+        "rank": 75,
+        "color": "#e09500"
+    },
+    "ada-imagecontent-person": {
+        "label": "person",
+        "description": "The image focuses on a single person.",
+        "group": "ada-imagecontent",
+        "rank": 1
+    },
+    "ada-imagecontent-group": {
+        "label": "group",
+        "description": "The image shows two or more persons who evoke an impression of togetherness due to their interaction, proximity, or arrangement in space. This impression is also one of a visually quantifiable number of people.",
+        "group": "ada-imagecontent",
+        "rank": 2
+    },
+    "ada-imagecontent-mass": {
+        "label": "mass",
+        "description": "The image creates the impression of a plurality of people that is difficult or impossible to count visually through simple observation due to their large number, their movement patterns, and/or their arrangement in space.",
+        "group": "ada-imagecontent",
+        "rank": 3
+    },
+    "ada-imagecontent-object": {
+        "label": "object",
+        "description": "The image focuses on a single item or only one part of an object, e.g. a watch or one tyre of a car.",
+        "group": "ada-imagecontent",
+        "rank": 4
+    },
+    "ada-imagecontent-non-human-being": {
+        "label": "non-human being",
+        "description": "The image focuses on a non-human being, e.g. a robot or a dog.",
+        "group": "ada-imagecontent",
+        "rank": 5
+    },
+    "ada-imagecontent-writing": {
+        "label": "writing",
+        "description": "The image focuses predominantly on writings (diegetic or nondiegetic) and thus invites the viewers to read.",
+        "group": "ada-imagecontent",
+        "rank": 6
+    },
+    "ada-imagecontent-location": {
+        "label": "location",
+        "description": "The image focuses predominantly on the location (either as part of the action itself, e.g. when a location is perceived, marvelled at by a character, or when there is no focus on specific actions or events). The attention is thus drawn to the setting.",
+        "group": "ada-imagecontent",
+        "rank": 7
+    },
+    "ada-imagecontent-graphics": {
+        "label": "graphics",
+        "description": "The image focuses on a graphic representation, e.g. a diagram, a chart.",
+        "group": "ada-imagecontent",
+        "rank": 8
+    },
+    "ada-shotdetection": {
+        "label": "Shot Boundary Detector",
+        "description": "Extract shot boundaries in a video media file (uses https://github.com/johmathe/Shotdetect).",
+        "rank": 79,
+        "color": "#cdad00"
+    },
+    "ada-motiondynamics": {
+        "label": "Motion Dynamics Extractor",
+        "description": "Extract the motion vector magnitudes using optical flow.",
+        "rank": 80,
+        "color": "#cdad00"
+    },
+    "ada-deepspeech": {
+        "label": "DeepSpeech ASR",
+        "description": "Transcribes the spoken audio of a video using Mozilla DeepSpeech (uses https://github.com/mozilla/DeepSpeech/). Currently, only English language is supported.",
+        "rank": 81,
+        "color": "#cdad00"
+    },
+    "ada-im2txt": {
+        "label": "im2txt Frame Captioning",
+        "description": "Extracts textual frame descriptions using the Show and Tell deep neural network (uses https://github.com/tensorflow/models/tree/archive/research/im2txt).",
+        "rank": 83,
+        "color": "#cdad00"
+    },
+    "ada-densecap": {
+        "label": "DenseCap Frame Captioning",
+        "description": "Extracts dense captionings from video frames (uses https://github.com/jcjohnson/densecap).",
+        "rank": 84,
+        "color": "#cdad00"
+    },
+    "ada-soundenvelope": {
+        "label": "Sound Envelope Extractor",
+        "description": "Extracts the sound envelope for the audio stream of a video media file (uses Advene https://github.com/oaubert/advene/blob/master/lib/advene/plugins/soundenveloppe.py).",
+        "rank": 85,
+        "color": "#cdad00"
+    },
+    "ada-yamnetmusic": {
+        "label": "YAMNnet Music Extractor",
+        "description": "Extracts audio event class 'music' for the audio stream of a video media file (uses https://github.com/tensorflow/models/tree/archive/research/audioset/yamnet).",
+        "rank": 86,
+        "color": "#cdad00"
+    },
+    "ada-yamnetspeech": {
+        "label": "YAMNnet Speech Extractor",
+        "description": "Extracts audio event class 'speech' for the audio stream of a video media file (uses https://github.com/tensorflow/models/tree/archive/research/audioset/yamnet).",
+        "rank": 87,
+        "color": "#cdad00"
+    },
+    "ada-yamnetsilence": {
+        "label": "YAMNnet Silence Extractor",
+        "description": "Extracts audio event class 'silence' for the audio stream of a video media file (uses https://github.com/tensorflow/models/tree/archive/research/audioset/yamnet).",
+        "rank": 88,
+        "color": "#cdad00"
+    },
+    "ada-yamnetother": {
+        "label": "YAMNnet Other Extractor",
+        "description": "Extracts other audio event classes for the audio stream of a video media file (uses https://github.com/tensorflow/models/tree/archive/research/audioset/yamnet).",
+        "rank": 89,
+        "color": "#cdad00"
+    }
+}

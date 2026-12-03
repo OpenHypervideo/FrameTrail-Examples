@@ -1,0 +1,8 @@
+/* Film Analysis: the annotations of the AdA project around ten films and a comparison.
+   The rows, colours and legends of the annotation types are FrameTrail's (Timelines views by tags); this file only
+   sets the empty stage of the films that are not shown. */
+
+/* The film card and the scene titles lie on a stage without a picture: a quiet ground instead of black */
+.frametrail-body .hypervideoContainer .videoContainer {
+    background: #15171c;
+}
