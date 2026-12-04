@@ -13,7 +13,7 @@ Forecast
 
     The viewer's browser asks for it, for the place they choose, at the address in _data/config.json (extensions → forecast → settings → api). When no forecast comes, the film shows a sample that is stored in it, and says so.
 
-    Changed by this film: the figures are rounded; the rain is summed per three hours from 6 to 21, and the gusts are read every three hours; the sunshine is shown as a share of the daylight; and the figures are sorted into categories (sky, temperature, wind, when it rains, the days after) that pick the symbols, cards and spoken sentences. A day whose weather code says rain or snow while its hours from 6 to 21 bring less than 0.5 mm is shown as cloudy.
+    Changed by this film: the figures are rounded; the rain is summed per three hours from 6 to 21, and the gusts are read every three hours; and the figures are sorted into categories (sky, temperature, wind, when it rains) that pick the symbols, cards and spoken sentences. A day whose weather code says rain or snow while its hours from 6 to 21 bring less than 0.5 mm is shown as cloudy.
 
     Open-Meteo's free service is for non-commercial use only (https://open-meteo.com/en/terms). Using this example commercially (with advertising or subscriptions, for instance) needs one of its paid plans.
 

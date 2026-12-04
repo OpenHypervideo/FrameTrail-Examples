@@ -17,7 +17,7 @@
             "name": "forecast",
             "script": "extensions/forecast/forecast.js",
             "settings": {
-                "api": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&timezone=auto&forecast_days=5&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,sunshine_duration,wind_gusts_10m_max&hourly=precipitation,wind_gusts_10m",
+                "api": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&timezone=auto&forecast_days=2&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_gusts_10m_max&hourly=precipitation,wind_gusts_10m",
                 "places": {
                     "berlin": {
                         "name": "Berlin",

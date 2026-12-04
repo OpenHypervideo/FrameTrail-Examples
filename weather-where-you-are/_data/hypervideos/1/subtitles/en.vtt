@@ -75,21 +75,6 @@ Rain is most likely in the afternoon.
 00:00:23.900 --> 00:00:26.252
 Expect rain on and off, all day.
 
-00:00:29.900 --> 00:00:33.181
-Sunshine, sunrise and sunset are on your screen.
-
-{"forecast.trend": "warmer"}
-00:00:36.900 --> 00:00:38.808
-The days after get warmer.
-
-{"forecast.trend": "cooler"}
-00:00:36.900 --> 00:00:38.751
-The days after get cooler.
-
-{"forecast.trend": "same"}
-00:00:36.900 --> 00:00:39.129
-The days after stay much the same.
-
-00:00:39.329 --> 00:00:41.715
+00:00:29.900 --> 00:00:32.286
 That is your weather. Until tomorrow.
 

@@ -1,5 +1,5 @@
 {
-    "resources-increment": 30,
+    "resources-increment": 26,
     "resources": {
         "1": {
             "name": "The sky",
@@ -327,7 +327,7 @@
             "attributes": {}
         },
         "26": {
-            "name": "Narration: Sunshine, sunrise and sunset are on your screen.",
+            "name": "Narration: That is your weather. Until tomorrow.",
             "type": "audio",
             "src": "1_1796300026_20.mp3",
             "thumb": null,
@@ -335,58 +335,6 @@
             "creator": "demo",
             "creatorId": "1",
             "created": 1796300026,
-            "licenseType": "CC0",
-            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
-            "attributes": {}
-        },
-        "27": {
-            "name": "Narration: The days after get warmer.",
-            "type": "audio",
-            "src": "1_1796300027_21.mp3",
-            "thumb": null,
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1796300027,
-            "licenseType": "CC0",
-            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
-            "attributes": {}
-        },
-        "28": {
-            "name": "Narration: The days after get cooler.",
-            "type": "audio",
-            "src": "1_1796300028_22.mp3",
-            "thumb": null,
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1796300028,
-            "licenseType": "CC0",
-            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
-            "attributes": {}
-        },
-        "29": {
-            "name": "Narration: The days after stay much the same.",
-            "type": "audio",
-            "src": "1_1796300029_23.mp3",
-            "thumb": null,
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1796300029,
-            "licenseType": "CC0",
-            "licenseAttribution": "Synthetic voice, see CREDITS.txt",
-            "attributes": {}
-        },
-        "30": {
-            "name": "Narration: That is your weather. Until tomorrow.",
-            "type": "audio",
-            "src": "1_1796300030_24.mp3",
-            "thumb": null,
-            "description": null,
-            "creator": "demo",
-            "creatorId": "1",
-            "created": 1796300030,
             "licenseType": "CC0",
             "licenseAttribution": "Synthetic voice, see CREDITS.txt",
             "attributes": {}
