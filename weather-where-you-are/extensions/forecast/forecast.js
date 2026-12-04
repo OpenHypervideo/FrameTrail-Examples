@@ -5,7 +5,9 @@
  * question), asks a forecast service for that place, and gives the answer to the film as variables: figures that
  * overlays show through their bindings (forecast.tmax, forecast.gusts, forecast.rain-chart, …) and categories that
  * conditions pick overlays, narration clips and caption cues by (forecast.sky, forecast.wind, …). The thresholds
- * that turn figures into categories are here, so the film's conditions only compare values.
+ * that turn figures into categories are here, so the film's conditions only compare values. A day's sky is its weather
+ * code, but rain or snow only when its hours from 6 to 21 bring 0.5 mm or more (less is a dry day), as the service's
+ * code can say rain over a day its hourly amounts keep dry, and the film tells both.
  *
  * When no forecast comes (no place chosen yet, the service does not answer, the viewer does not share their
  * position), the categories go back to the defaults the film declares and every figure loses its value: the film
@@ -42,6 +44,9 @@
 
     function round(value) { return Math.round(Number(value)); }
 
+    // Less rain than this (mm, from 6 to 21) is a dry day.
+    var DRY = 0.5;
+
     // The hours of one day, by its date, as { <hour>: index }.
     function hoursOf(hourly, date) {
         var found = {};
@@ -49,6 +54,29 @@
             if (String(time).slice(0, 10) === date) { found[parseInt(String(time).slice(11, 13), 10)] = index; }
         });
         return found;
+    }
+
+    // The rain of one day from 6 to 21, in five blocks of three hours; null when the answer has none of its hours.
+    function rainOf(hourly, date) {
+        var hours = hoursOf(hourly, date);
+        if (!Object.keys(hours).length) { return null; }
+        return [6, 9, 12, 15, 18].map(function(hour) {
+            var sum = 0;
+            [0, 1, 2].forEach(function(more) {
+                var at = hours[hour + more];
+                if (at !== undefined) { sum += Number((hourly.precipitation || [])[at]) || 0; }
+            });
+            return Math.round(sum * 10) / 10;
+        });
+    }
+
+    function sum(list) { return list.reduce(function(total, value) { return total + value; }, 0); }
+
+    // The sky of a day: its weather code, but rain or snow only where the day's hours bring some. The service's code
+    // and its hourly amounts do not always agree (a code of rain over a day without a drop), and the film tells both.
+    function skyOf(code, blocks) {
+        var kind = sky(code);
+        return ((kind === 'rain' || kind === 'snow') && blocks && sum(blocks) < DRY) ? 'cloudy' : kind;
     }
 
     /**
@@ -67,6 +95,8 @@
         var day    = 1,
             date   = daily.time[day],
             hours  = hoursOf(hourly, date),
+            rain   = rainOf(hourly, date),
+            blocks = rain || [0, 0, 0, 0, 0],
             tmax   = round(daily.temperature_2m_max[day]),
             gusts  = round((daily.wind_gusts_10m_max || [])[day] || 0),
             values = {};
@@ -74,7 +104,7 @@
         values['forecast.date'] = date;
         values['forecast.tmax'] = tmax;
         values['forecast.tmin'] = round((daily.temperature_2m_min || [])[day]);
-        values['forecast.sky']  = sky((daily.weather_code || [])[day]);
+        values['forecast.sky']  = skyOf((daily.weather_code || [])[day], rain);
         values['forecast.temp'] = (tmax < 5) ? 'cold' : (tmax < 15) ? 'mild' : (tmax < 25) ? 'warm' : 'hot';
 
         // Wind: the strongest gust of the day, and the gusts every three hours
@@ -86,20 +116,12 @@
         }).join('\n');
 
         // Rain: per three hours from 6 to 21, and when most of it falls
-        var blocks = [6, 9, 12, 15, 18].map(function(hour) {
-            var sum = 0;
-            [0, 1, 2].forEach(function(more) {
-                var at = hours[hour + more];
-                if (at !== undefined) { sum += Number((hourly.precipitation || [])[at]) || 0; }
-            });
-            return Math.round(sum * 10) / 10;
-        });
         var morning   = blocks[0] + blocks[1],
             afternoon = blocks[2] + blocks[3] + blocks[4],
             total     = morning + afternoon;
         values['forecast.rain']       = Math.round(total * 10) / 10;
         values['forecast.rain-chart'] = [6, 9, 12, 15, 18].map(function(hour, i) { return hour + 'h: ' + blocks[i]; }).join('\n');
-        values['forecast.rain-time']  = (total < 0.5) ? 'none'
+        values['forecast.rain-time']  = (total < DRY) ? 'none'
                                       : (morning >= total * 0.3 && afternoon >= total * 0.3) ? 'all-day'
                                       : (morning > afternoon) ? 'morning' : 'afternoon';
 
@@ -120,7 +142,7 @@
             var max = round(daily.temperature_2m_max[index]);
             values['forecast.day' + index + '.date'] = daily.time[index];
             values['forecast.day' + index + '.tmax'] = max;
-            values['forecast.day' + index + '.sky']  = sky((daily.weather_code || [])[index]);
+            values['forecast.day' + index + '.sky']  = skyOf((daily.weather_code || [])[index], rainOf(hourly, daily.time[index]));
             after.push(max);
         });
         if (after.length) {
