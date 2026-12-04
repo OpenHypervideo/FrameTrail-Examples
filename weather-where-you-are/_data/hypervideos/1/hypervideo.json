@@ -3448,7 +3448,12 @@
                     "autoSize": "height"
                 }
             },
-            "frametrail:events": {}
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sunhours": {
+                    "not": 1
+                }
+            }
         },
         {
             "@context": [
@@ -3461,6 +3466,59 @@
                 "id": "1"
             },
             "created": "2026-12-03T19:00:00.068Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
+                    "value": "t=30.4,35.6&xywh=percent:3.5,74,33,7"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "One hour of sunshine",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;1 hour of sunshine&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.sunhours": 1
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.069Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3513,7 +3571,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.069Z",
+            "created": "2026-12-03T19:00:00.070Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3563,7 +3621,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.070Z",
+            "created": "2026-12-03T19:00:00.071Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3613,7 +3671,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.071Z",
+            "created": "2026-12-03T19:00:00.072Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3666,7 +3724,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.072Z",
+            "created": "2026-12-03T19:00:00.073Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3718,7 +3776,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.073Z",
+            "created": "2026-12-03T19:00:00.074Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3770,7 +3828,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.074Z",
+            "created": "2026-12-03T19:00:00.075Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3822,7 +3880,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.075Z",
+            "created": "2026-12-03T19:00:00.076Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3874,7 +3932,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.076Z",
+            "created": "2026-12-03T19:00:00.077Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3927,7 +3985,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.077Z",
+            "created": "2026-12-03T19:00:00.078Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3979,7 +4037,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.078Z",
+            "created": "2026-12-03T19:00:00.079Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4031,7 +4089,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.079Z",
+            "created": "2026-12-03T19:00:00.080Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4083,7 +4141,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.080Z",
+            "created": "2026-12-03T19:00:00.081Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4135,7 +4193,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.081Z",
+            "created": "2026-12-03T19:00:00.082Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4188,7 +4246,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.082Z",
+            "created": "2026-12-03T19:00:00.083Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4240,7 +4298,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.083Z",
+            "created": "2026-12-03T19:00:00.084Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4292,7 +4350,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.084Z",
+            "created": "2026-12-03T19:00:00.085Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4344,7 +4402,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.085Z",
+            "created": "2026-12-03T19:00:00.086Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4396,7 +4454,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.086Z",
+            "created": "2026-12-03T19:00:00.087Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
