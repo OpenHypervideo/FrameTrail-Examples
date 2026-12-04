@@ -1379,6 +1379,59 @@
                 "selector": {
                     "conformsTo": "http://www.w3.org/TR/media-frags/",
                     "type": "FragmentSelector",
+                    "value": "t=0,45&xywh=percent:64,14.5,32.5,4.5"
+                }
+            },
+            "body": {
+                "type": "TextualBody",
+                "frametrail:type": "text",
+                "format": "text/html",
+                "value": "",
+                "frametrail:name": "Weather data by Open-Meteo.com",
+                "frametrail:attributes": {
+                    "text": "&lt;p style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;&lt;a href=&quot;https://open-meteo.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; style=&quot;color: inherit;&quot;&gt;Weather data by Open-Meteo.com&lt;/a&gt; · &lt;a href=&quot;https://creativecommons.org/licenses/by/4.0/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; style=&quot;color: inherit;&quot;&gt;CC BY 4.0&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;",
+                    "animation": {
+                        "in": {
+                            "preset": "fadeIn",
+                            "duration": 500
+                        },
+                        "out": {
+                            "preset": "fadeOut",
+                            "duration": 400
+                        }
+                    },
+                    "zIndex": 6,
+                    "box": {
+                        "textColor": "#ffffff"
+                    },
+                    "autoSize": "height"
+                }
+            },
+            "frametrail:events": {},
+            "frametrail:condition": {
+                "forecast.status": "live"
+            }
+        },
+        {
+            "@context": [
+                "http://www.w3.org/ns/anno.jsonld",
+                "https://frametrail.org/ns/context.jsonld"
+            ],
+            "creator": {
+                "nickname": "demo",
+                "type": "Person",
+                "id": "1"
+            },
+            "created": "2026-12-03T19:00:00.032Z",
+            "type": "Annotation",
+            "frametrail:type": "Overlay",
+            "frametrail:tags": [],
+            "target": {
+                "type": "Video",
+                "source": "",
+                "selector": {
+                    "conformsTo": "http://www.w3.org/TR/media-frags/",
+                    "type": "FragmentSelector",
                     "value": "t=1,6.6&xywh=percent:3.5,30,46,40"
                 }
             },
@@ -1422,7 +1475,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.032Z",
+            "created": "2026-12-03T19:00:00.033Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1514,7 +1567,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.033Z",
+            "created": "2026-12-03T19:00:00.034Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1564,7 +1617,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.034Z",
+            "created": "2026-12-03T19:00:00.035Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1621,7 +1674,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.035Z",
+            "created": "2026-12-03T19:00:00.036Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1677,7 +1730,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.036Z",
+            "created": "2026-12-03T19:00:00.037Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1734,7 +1787,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.037Z",
+            "created": "2026-12-03T19:00:00.038Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1790,7 +1843,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.038Z",
+            "created": "2026-12-03T19:00:00.039Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1847,7 +1900,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.039Z",
+            "created": "2026-12-03T19:00:00.040Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1903,7 +1956,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.040Z",
+            "created": "2026-12-03T19:00:00.041Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -1960,7 +2013,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.041Z",
+            "created": "2026-12-03T19:00:00.042Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2016,7 +2069,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.042Z",
+            "created": "2026-12-03T19:00:00.043Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2073,7 +2126,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.043Z",
+            "created": "2026-12-03T19:00:00.044Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2123,7 +2176,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.044Z",
+            "created": "2026-12-03T19:00:00.045Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2173,7 +2226,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.045Z",
+            "created": "2026-12-03T19:00:00.046Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2229,7 +2282,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.046Z",
+            "created": "2026-12-03T19:00:00.047Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2285,7 +2338,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.047Z",
+            "created": "2026-12-03T19:00:00.048Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2341,7 +2394,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.048Z",
+            "created": "2026-12-03T19:00:00.049Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2407,7 +2460,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.049Z",
+            "created": "2026-12-03T19:00:00.050Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2473,7 +2526,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.050Z",
+            "created": "2026-12-03T19:00:00.051Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2539,7 +2592,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.051Z",
+            "created": "2026-12-03T19:00:00.052Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2589,7 +2642,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.052Z",
+            "created": "2026-12-03T19:00:00.053Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2646,7 +2699,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.053Z",
+            "created": "2026-12-03T19:00:00.054Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2700,7 +2753,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.054Z",
+            "created": "2026-12-03T19:00:00.055Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2750,7 +2803,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.055Z",
+            "created": "2026-12-03T19:00:00.056Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2806,7 +2859,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.056Z",
+            "created": "2026-12-03T19:00:00.057Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2863,7 +2916,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.057Z",
+            "created": "2026-12-03T19:00:00.058Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2919,7 +2972,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.058Z",
+            "created": "2026-12-03T19:00:00.059Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -2976,7 +3029,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.059Z",
+            "created": "2026-12-03T19:00:00.060Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3032,7 +3085,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.060Z",
+            "created": "2026-12-03T19:00:00.061Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3089,7 +3142,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.061Z",
+            "created": "2026-12-03T19:00:00.062Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3145,7 +3198,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.062Z",
+            "created": "2026-12-03T19:00:00.063Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3202,7 +3255,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.063Z",
+            "created": "2026-12-03T19:00:00.064Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3252,7 +3305,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.064Z",
+            "created": "2026-12-03T19:00:00.065Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3306,7 +3359,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.065Z",
+            "created": "2026-12-03T19:00:00.066Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3356,7 +3409,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.066Z",
+            "created": "2026-12-03T19:00:00.067Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3410,7 +3463,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.067Z",
+            "created": "2026-12-03T19:00:00.068Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3465,7 +3518,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.068Z",
+            "created": "2026-12-03T19:00:00.069Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3518,7 +3571,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.069Z",
+            "created": "2026-12-03T19:00:00.070Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3571,7 +3624,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.070Z",
+            "created": "2026-12-03T19:00:00.071Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3621,7 +3674,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.071Z",
+            "created": "2026-12-03T19:00:00.072Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3671,7 +3724,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.072Z",
+            "created": "2026-12-03T19:00:00.073Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3724,7 +3777,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.073Z",
+            "created": "2026-12-03T19:00:00.074Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3776,7 +3829,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.074Z",
+            "created": "2026-12-03T19:00:00.075Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3828,7 +3881,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.075Z",
+            "created": "2026-12-03T19:00:00.076Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3880,7 +3933,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.076Z",
+            "created": "2026-12-03T19:00:00.077Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3932,7 +3985,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.077Z",
+            "created": "2026-12-03T19:00:00.078Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -3985,7 +4038,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.078Z",
+            "created": "2026-12-03T19:00:00.079Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4037,7 +4090,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.079Z",
+            "created": "2026-12-03T19:00:00.080Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4089,7 +4142,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.080Z",
+            "created": "2026-12-03T19:00:00.081Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4141,7 +4194,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.081Z",
+            "created": "2026-12-03T19:00:00.082Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4193,7 +4246,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.082Z",
+            "created": "2026-12-03T19:00:00.083Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4246,7 +4299,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.083Z",
+            "created": "2026-12-03T19:00:00.084Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4298,7 +4351,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.084Z",
+            "created": "2026-12-03T19:00:00.085Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4350,7 +4403,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.085Z",
+            "created": "2026-12-03T19:00:00.086Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4402,7 +4455,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.086Z",
+            "created": "2026-12-03T19:00:00.087Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],
@@ -4454,7 +4507,7 @@
                 "type": "Person",
                 "id": "1"
             },
-            "created": "2026-12-03T19:00:00.087Z",
+            "created": "2026-12-03T19:00:00.088Z",
             "type": "Annotation",
             "frametrail:type": "Overlay",
             "frametrail:tags": [],

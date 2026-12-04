@@ -9,7 +9,13 @@ Narration
     Kokoro-82M (Apache License 2.0), voice "af_heart", through kokoro-onnx (MIT).
 
 Forecast
-    Asked for by the viewer's browser, for the place they choose, from the weather service named in
-    _data/config.json (extensions → forecast → settings → api). The place's coordinates are sent to it;
-    for "Where I am now" those are the viewer's own position, rounded to about a kilometre.
-    When no forecast comes, the film shows a sample that is stored in it, and says so.
+    Weather data by Open-Meteo.com (https://open-meteo.com/), under the Creative Commons Attribution 4.0 International licence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Open-Meteo builds it from the open data of national weather services, listed at https://open-meteo.com/en/licence. The film names Open-Meteo, with both links, beside the forecast whenever it shows one.
+
+    The viewer's browser asks for it, for the place they choose, at the address in _data/config.json (extensions → forecast → settings → api). When no forecast comes, the film shows a sample that is stored in it, and says so.
+
+    Changed by this film: the figures are rounded; the rain is summed per three hours from 6 to 21, and the gusts are read every three hours; the sunshine is shown as a share of the daylight; and the figures are sorted into categories (sky, temperature, wind, when it rains, the days after) that pick the symbols, cards and spoken sentences. A day whose weather code says rain or snow while its hours from 6 to 21 bring less than 0.5 mm is shown as cloudy.
+
+    Open-Meteo's free service is for non-commercial use only (https://open-meteo.com/en/terms). Using this example commercially (with advertising or subscriptions, for instance) needs one of its paid plans.
+
+Privacy
+    The place's coordinates are sent to Open-Meteo; for "Where I am now" those are the viewer's own position, rounded to about a kilometre. According to its terms, Open-Meteo's server logs may hold the viewer's IP address and these coordinates; it shares them with no one and deletes them after 90 days.
