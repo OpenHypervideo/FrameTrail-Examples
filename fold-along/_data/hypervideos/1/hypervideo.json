@@ -9,8 +9,7 @@
         "lastchanged": 1795310100000
     },
     "config": {
-        "slidingMode": "adjust",
-        "slidingTrigger": "key",
+        "openAnnotations": "dynamic",
         "autohideControls": false,
         "captionsVisible": true,
         "clipTimeVisible": false,
