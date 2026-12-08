@@ -360,7 +360,7 @@
                 "value": "",
                 "frametrail:name": "What you can do with it",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Add multimedia overlays, annotations or clickable links to any video — or create time-based presentations without video at all. All data is stored as portable JSON files.&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 22px;\"&gt;Add multimedia overlays, annotations or clickable links to any video — or create time-based presentations without video at all. All data is stored as portable files.&lt;/span&gt;&lt;/p&gt;",
                     "autoSize": "height",
                     "animation": {
                         "in": {
@@ -5164,7 +5164,7 @@
                 "value": "",
                 "frametrail:name": "Portable Data: text",
                 "frametrail:attributes": {
-                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;All data is stored as JSON files - no database. Copy the entire data folder to move your instance between servers.&lt;/span&gt;&lt;/p&gt;",
+                    "text": "&lt;p&gt;&lt;span style=\"font-size: 16px;\"&gt;All data is stored as portable files - no database. Copy the entire data folder to move your instance between servers.&lt;/span&gt;&lt;/p&gt;",
                     "autoSize": "height",
                     "animation": {
                         "in": {
