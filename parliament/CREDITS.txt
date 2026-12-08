@@ -1,5 +1,5 @@
-Parliament
-==========
+Open Parliament TV
+==================
 
 Open Parliament TV's player of one speech, rebuilt in FrameTrail: Jan Korte (DIE LINKE) in the Deutscher Bundestag,
 27 January 2021, 19th electoral period, session 205, additional item 1 ("Aktuelle Stunde - Maßnahmen zur Bewältigung

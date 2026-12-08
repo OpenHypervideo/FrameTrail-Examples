@@ -11,7 +11,7 @@
     "theme": "ocean",
     "videoFit": "contain",
     "defaultLanguage": "en",
-    "overviewTitle": "The Weather, Where You Are",
+    "overviewTitle": "Location-based Live Weather",
     "extensions": [
         {
             "name": "forecast",

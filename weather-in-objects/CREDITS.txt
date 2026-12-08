@@ -1,5 +1,5 @@
-The Weather, in Objects
-=======================
+Personalised Weather Report
+===========================
 
 Map and weather symbols
     Drawn in code for this example. Public domain (CC0).

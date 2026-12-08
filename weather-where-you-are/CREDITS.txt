@@ -1,5 +1,5 @@
-The Weather, Where You Are
-==========================
+Location-based Live Weather
+===========================
 
 Sky and weather symbols
     Drawn in code for this example. Public domain (CC0).

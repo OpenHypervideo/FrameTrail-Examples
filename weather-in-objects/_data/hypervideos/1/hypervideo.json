@@ -1,6 +1,6 @@
 {
     "meta": {
-        "name": "The Weather, in Objects",
+        "name": "Personalised Weather Report",
         "description": "A weather forecast without a video file, and one that is yours: say where you are, and the same film shows and says other things, with nothing jumping. The map is a picture; clouds, temperatures, charts and warnings are overlays that the player animates in time, with a narrator and captions in two languages.",
         "thumb": "1_1795300001_map.svg",
         "creator": "demo",
